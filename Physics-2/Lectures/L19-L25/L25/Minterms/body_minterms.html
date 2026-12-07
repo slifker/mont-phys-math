@@ -1,0 +1,484 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>Minterms</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<!-- DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" -->
+<META CONTENT="NetObjects Fusion 5.0.1 for Windows" NAME="Generator">
+<SCRIPT>
+<!--
+function F_loadRollover(){} function F_roll(){}
+//-->
+</SCRIPT>
+<SCRIPT SRC="../../../../rollover.js" LANGUAGE="JavaScript1.2"></SCRIPT>
+
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+<STYLE TYPE="text/css">
+:link {
+	color: rgb(0,0,0);
+}:visited {
+	color: rgb(153,0,51);
+}:active {
+	color: rgb(0,0,0);
+}BODY {
+	color: rgb(0,0,0);
+}</STYLE>
+</HEAD>
+<BODY STYLE="background-color: rgb(255,255,255); margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="570">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="10" WIDTH="564"><IMG SRC="../../../../clearpixel.gif" WIDTH="564" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="6"><IMG SRC="../../../../clearpixel.gif" WIDTH="6" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner2" HEIGHT="40" WIDTH="570" SRC="../../../../Minterms_NBanner.gif" BORDER="0" ALT="Minterms" TITLE="Minterms"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" HEIGHT="15"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD WIDTH="564" ID="Text18696" CLASS="TextObject">
+                <P><SPAN STYLE="color: rgb(0,51,153);">We start off this section by recalling the truth table for the AND gate:</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center">
+                            <TABLE ID="Table1" BORDER="4" CELLSPACING="2" CELLPADDING="4" WIDTH="38" STYLE="background-color: rgb(255,255,204);">
+                                <TR STYLE="height: 29px;">
+                                    <TD COLSPAN="3" ID="Text18700">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">2-Input AND</SPAN></B></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD WIDTH="55" STYLE="background-color: rgb(51,204,153);" ID="Text18702">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">A</SPAN></P>
+                                    </TD>
+                                    <TD WIDTH="55" STYLE="background-color: rgb(51,204,153);" ID="Text18704">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">B</SPAN></P>
+                                    </TD>
+                                    <TD WIDTH="61" STYLE="background-color: rgb(51,204,153);" ID="Text18706">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">A*B</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18708">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18710">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18712">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18714">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18716">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18718">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18720">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18722">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18724">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18726">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18728">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18730">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                            </TABLE>
+                        </TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">This says that, for a 2-input AND gate (an AND gate having <I>two</I> inputs, like all of the AND gates we&#8217;ve been dealing with so far), the output is <I>true</I> only when <I>all</I> of the inputs are <I>true</I>.&nbsp; (This can&nbsp; be thought of as the definition of the AND gate, no matter how many inputs it has!)</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">There are also AND gates having more than two inputs.&nbsp; For example, consider a 3-input AND gate.&nbsp; This 3-input gate has an output of <I>true</I> only when <I>all three </I>of its inputs are <I>true</I>:</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center">
+                            <TABLE ID="Table2" BORDER="6" CELLSPACING="2" CELLPADDING="3" WIDTH="67" STYLE="background-color: rgb(255,255,204);">
+                                <TR STYLE="height: 29px;">
+                                    <TD COLSPAN="4" ID="Text18734">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">3-Input AND</SPAN></B></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD WIDTH="78" STYLE="background-color: rgb(51,204,153);" ID="Text18736">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">A</SPAN></P>
+                                    </TD>
+                                    <TD WIDTH="78" STYLE="background-color: rgb(51,204,153);" ID="Text18738">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">B</SPAN></P>
+                                    </TD>
+                                    <TD WIDTH="81" STYLE="background-color: rgb(51,204,153);" ID="Text18740">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">C</SPAN></P>
+                                    </TD>
+                                    <TD WIDTH="88" STYLE="background-color: rgb(51,204,153);" ID="Text18742">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">A*B*C</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18744">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18746">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18748">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18750">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18752">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18754">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18756">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18758">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18760">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18762">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18764">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18766">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18768">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18770">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18772">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18774">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18776">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18778">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18780">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18782">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18784">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18786">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18788">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18790">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18792">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18794">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18796">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18798">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18800">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18802">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18804">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18806">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                            </TABLE>
+                        </TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Remember from the <I>Associative Property</I> and the <I>Commutative Property </I>that the order in which the AND operations are performed does not make any difference. That is,</SPAN></P>
+                <P STYLE="text-align: center;"><SPAN STYLE="color: rgb(0,51,153);">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; (A*B)*C = A*(B*C) = B*(A*C) = (B*A)*C = (B*C)*A = B*(C*A) = <I>etc.</I> &nbsp; &nbsp; &nbsp; (25.1)</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">It is because of this flexibility that we can, with no ambiguity, simply write a 3-input AND operation&nbsp; in the form A*B*C without having to worry about which operation is performed first (since it doesn&#8217;t matter!).</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">In the truth table for an AND gate (with however many inputs) we can see that the output is <I>true</I> (or <I>1</I>) only when <I>each of the inputs equals 1</I>.&nbsp; All of the other rows in the truth table correspond&nbsp; to an output of <I>0</I> (<I>false</I>). </SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Now consider the following truth table:</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center">
+                            <TABLE ID="Table3" BORDER="6" CELLSPACING="3" CELLPADDING="3" WIDTH="69" STYLE="background-color: rgb(255,255,204);">
+                                <TR STYLE="height: 29px;">
+                                    <TD WIDTH="68" STYLE="background-color: rgb(153,255,204);" ID="Text18810">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">Row</SPAN></B></P>
+                                    </TD>
+                                    <TD WIDTH="64" STYLE="background-color: rgb(51,204,153);" ID="Text18812">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">A</SPAN></B></P>
+                                    </TD>
+                                    <TD WIDTH="64" STYLE="background-color: rgb(51,204,153);" ID="Text18814">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">B</SPAN></B></P>
+                                    </TD>
+                                    <TD WIDTH="64" STYLE="background-color: rgb(51,204,153);" ID="Text18816">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">C</SPAN></B></P>
+                                    </TD>
+                                    <TD WIDTH="64" STYLE="background-color: rgb(51,204,153);" ID="Text18818">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">Y</SPAN></B></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD STYLE="background-color: rgb(153,255,204);" ID="Text18820">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18822">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18824">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18826">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18828">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD STYLE="background-color: rgb(153,255,204);" ID="Text18830">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">2</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18832">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18834">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18836">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18838">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD STYLE="background-color: rgb(153,255,204);" ID="Text18840">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">3</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18842">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18844">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18846">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18848">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD STYLE="background-color: rgb(153,255,204);" ID="Text18850">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">4</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18852">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18854">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18856">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18858">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD STYLE="background-color: rgb(153,255,204);" ID="Text18860">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">5</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18862">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18864">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18866">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18868">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD STYLE="background-color: rgb(153,255,204);" ID="Text18870">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">6</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18872">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18874">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18876">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18878">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD STYLE="background-color: rgb(153,255,204);" ID="Text18880">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">7</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18882">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18884">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18886">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18888">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD STYLE="background-color: rgb(153,255,204);" ID="Text18890">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">8</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18892">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18894">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18896">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18898">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                            </TABLE>
+                        </TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">The <I>Y</I> column is the output column, and the variables <I>A</I>,<I> B</I>, and <I>C</I> are the inputs, as usual. (The&nbsp; table row numbers are shown for reference in the following discussion.)&nbsp; We note that rows 2, 5, and 6 yield an output of <I>1</I>.&nbsp; In particular, we say that each row in which the output equals <I>1</I> is said&nbsp; to generate a <B><I><SPAN STYLE="font-weight: bold;">minterm</SPAN></I></B> in the Boolean algebra expression that corresponds to the given truth table, which in turn will be used to generate the circuit for the problem at hand.&nbsp; For our purposes, we&nbsp; can define a <B><I><SPAN STYLE="font-weight: bold;">minterm</SPAN></I></B> as a logical statement that consists of the <I>conjunction</I> of two or more logical statements (that is, it is the <I>AND</I> of two or more logic statements; see Eq. 25.3 below).&nbsp; Writing down the minterm generated by a row in a truth table whose output equals <I>1</I> is an easy thing to do. Let&#8217;s see how this works.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Let&#8217;s first consider <I>Row 2</I> in the truth table above. We look at each input variable in this row and take either the variable or the <I>NOT</I> of the variable, whichever gives us a value of <I>1</I> for that column.&nbsp;&nbsp; Going across <I>Row 2</I>, we first look at the column for the variable <I>A</I>.&nbsp; The value in this column is <I>1</I>, so we simply have that <I>A = 1</I>.&nbsp; The next entry in <I>Row 2</I> is for the variable <I>B</I>; its value is <I>0</I>, so we&nbsp; can write <I>NOT B = 1</I>.&nbsp; (We always want to write down a logical expression that will give us a <I>1</I> for that column!)&nbsp; The next entry is for the variable <I>C</I>.&nbsp; Since its value is <I>0</I> in <I>Row 2</I>, we write that <I>NOT C = 1</I>.&nbsp; We thus have for <I>Row 2</I> that</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture2" HEIGHT="24" WIDTH="314" SRC="Eq25_01.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">We know that the output for <I>Row 2</I> equals <I>1</I> (this is why we are picking on this row!).&nbsp; Since there are <I>three</I> inputs in this row, we note that we can express the output of <I>Row 2</I> as the (<I>three</I>-input)&nbsp; AND operation</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="29" WIDTH="337" SRC="Eq25_02.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">where we have used <I>R2</I> to denote <I>Row 2</I>.&nbsp; The expression in Eq. (25.3) is the <I>minterm</I> generated by <I>Row 2</I>.&nbsp; Let&#8217;s write out the minterms for the other rows in the truth table given above that have&nbsp; outputs of <I>1</I> (we only write minterms for rows whose outputs equal <I>1</I>!).</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">In <I>Row 5</I>,&nbsp;<I>A = B = 1</I> but <I>C = 0</I>.&nbsp; It then follows for <I>Row 5</I> that <I>A = B = NOT C = 1</I>, so we write the corresponding minterm as</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="29" WIDTH="318" SRC="Eq25_03.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Finally, <I>Row 6</I> has <I>A = C = 1</I> and <I>B = 0</I>, so we can write its minterm as</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture5" HEIGHT="29" WIDTH="322" SRC="Eq25_04.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">This takes care of <I>all</I> of the rows in the truth table that have outputs equal to <I>1</I>.&nbsp; Let&#8217;s now consider the OR combination of the minterms we have for this truth table:</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture6" HEIGHT="21" WIDTH="300" SRC="Eq25_05.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">or, rewriting this expression in terms of the inputs<I> A</I>, <I>B</I>, and <I>C</I> by substituting in for <I>R2</I>, <I>R5</I>, and <I>R6</I> from Eqs. (25.3-5), </SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture7" HEIGHT="29" WIDTH="401" SRC="Eq25_06.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Remember that the <I>OR</I> gate (having any number of inputs) has an output of <I>0</I> only when <I>all</I> of its inputs are equal to <I>0</I>.&nbsp; In all other cases the output of the <I>OR</I> gate equals <I>1</I>.&nbsp; Each of the minterms&nbsp; in Eq. (25.7) equals <I>0</I> (and thus the output of the <I>OR</I> gate will equal <I>0</I>) for all of the rows in the truth table <I>except</I> for rows 2, 5, and 6. For each of these rows only <I>one</I> of the minterms will equal <I>1</I>, but this will be enough to switch the output of the <I>OR</I> gate from <I>0</I> to <I>1</I>.&nbsp; </SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">It therefore follows that the equation producing the output <I>Y</I> for the truth table given above is given from Eq. (25.6) by</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture8" HEIGHT="21" WIDTH="421" SRC="Eq25_07.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">or, from Eq. (25.7), by</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture9" HEIGHT="29" WIDTH="421" SRC="../Eq25_08.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">This may be difficult to follow at this point, but once you work with this a bit it should become&nbsp; obvious. If you don&#8217;t see why this works right now, at least try plugging the input values from a couple of random rows from the truth table above into Eq. (25.9) for the output <I>Y</I> and see if you&nbsp; get the same value listed in the table.&nbsp; As long as the output values produced by Eq. (25.9) match those given in the truth table, it follows that the equation must be at least one way to express in the&nbsp; form of Boolean algebra the actions represented in the truth table.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">The next example builds on this discussion by drawing the circuit diagram for the Boolean expression given in Eq. (25.9) above.</SPAN></P>
+                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">&nbsp;</SPAN></P>
+            </TD>
+            <TD></TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

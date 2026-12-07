@@ -1,0 +1,201 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 4.II</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="579">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="2"><IMG SRC="../../../../clearpixel.gif" WIDTH="2" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="568"><IMG SRC="../../../../clearpixel.gif" WIDTH="568" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="9"><IMG SRC="../../../../clearpixel.gif" WIDTH="9" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-4.II-Examples_NBanner.gif" BORDER="0" ALT="Lecture 4.II Examples" TITLE="Lecture 4.II Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="26"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="577" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Maxima, Minima and Lagrangian Multipliers; Change of Variables; Legendre Transformations</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2>The Method of Lagrangian Multipliers</H2>
+                    <P>To maximize or minimize some function <B><SPAN STYLE="font-weight: bold;">f(x,y,z,...)</SPAN></B> under a constraint among the variables that makes them dependent, <SPAN STYLE="font-size: medium;"><B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-weight: bold;">&#966;</SPAN></B>(x,y,z,...) = constant</SPAN>, we perform the following steps:</P>
+                    <UL>
+                        <P>1. Construct the function F(x,y,z,...) = f + <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#955;&#966;</SPAN>, where <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#955;</SPAN> is the (unknown) Lagrangian multiplier.</P>
+                        <P>2. Compute the partial derivatives of F with respect to each of the variables x,y,z,... and set them equal to zero.</P>
+                        <P>3. Solve the resulting system of simultaneous equations generated in Step 2 above along with the constraint equation <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#966;</SPAN>(x,y,z,...) = constant to determine the critical point (x,y,z,...).&nbsp; (Note: the value of <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#955;</SPAN> is typically not needed.)</P>
+                    </UL>
+                </UL>
+                <H1>Example 4.7&nbsp;&nbsp;&nbsp;&nbsp; <SPAN STYLE="font-weight: normal;">(Boas #4.8.9)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <I>Again!</I></SPAN></H1>
+                <P>An aquarium with rectangular sides and bottom has a fixed volume <B><SPAN STYLE="font-weight: bold;">V</SPAN></B>.&nbsp; Find its proportions so that it will require the least amount of glass for construction.</P>
+                <P><HR ID="HRRule10" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>Change of Variables</H2>
+                    <P>The (single-variable or multi-variable) chain rule can be used to help transform an equation from one set of variables to another.</P>
+                </UL>
+                <H1>Example 4.8&nbsp;&nbsp;&nbsp;&nbsp; <SPAN STYLE="font-weight: normal;">(Boas #4.11.8) </SPAN></H1>
+                <P>The <B><SPAN STYLE="font-weight: bold;">Bessel differential equation</SPAN></B> is given by:</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture10" HEIGHT="53" WIDTH="221" SRC="../../../../EX4_II_0102.gif" BORDER="0" ALT="EX4_II_0102" TITLE="EX4_II_0102"></TD>
+                    </TR>
+                </TABLE>
+                <P>In this equation y = y(x).&nbsp; Find the corresponding equation with the following change 
+                    <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                        <TR>
+                            <TD><A HREF="EX4_08_sol.pdf"><IMG ID="PlugIn1" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                        </TR>
+                    </TABLE>
+                    of variable:
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture11" HEIGHT="30" WIDTH="226" SRC="../../../../EX4_II_0202.gif" BORDER="0" ALT="EX4_II_0202" TITLE="EX4_II_0202"></TD>
+                        </TR>
+                    </TABLE>
+                    <UL>
+                        <H2>Extension to More than One Variable</H2>
+                        <P>Example.:&nbsp; Transform a DE involving z(x,y) to one involving z(u,v), where</P>
+                        <P STYLE="text-align: center;">u = 5x &#8211; 2y&nbsp;&nbsp;&nbsp; and&nbsp;&nbsp;&nbsp; v = 2x + y .</P>
+                        <P STYLE="text-align: left;">The total differential:</P>
+                    </UL>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture12" HEIGHT="48" WIDTH="142" SRC="EX4_II_03.gif" BORDER="0" ALT="EX4_II_03" TITLE="EX4_II_03"></TD>
+                        </TR>
+                    </TABLE>
+                    <UL>
+                        <P STYLE="text-align: left;">Then:</P>
+                    </UL>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture13" HEIGHT="48" WIDTH="414" SRC="EX4_II_04.gif" BORDER="0" ALT="EX4_II_04" TITLE="EX4_II_04"></TD>
+                        </TR>
+                    </TABLE>
+                    <UL>
+                        <P STYLE="text-align: left;">and</P>
+                    </UL>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture14" HEIGHT="50" WIDTH="417" SRC="EX4_II_05.gif" BORDER="0" ALT="EX4_II_05" TITLE="EX4_II_05"></TD>
+                        </TR>
+                    </TABLE>
+                    <UL>
+                        <P STYLE="text-align: left;">so that, for example:</P>
+                    </UL>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture15" HEIGHT="110" WIDTH="341" SRC="EX4_II_06.gif" BORDER="0" ALT="EX4_II_06" TITLE="EX4_II_06"></TD>
+                        </TR>
+                    </TABLE>
+                    <UL>
+                        <P STYLE="text-align: left;">etc.</P>
+                    </UL>
+                    <P><HR ID="HRRule5" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                    <UL>
+                        <H2>Thermodynamic Potentials, the First Law of Thermodynamics, and Legendre Transformations</H2>
+                        <P>As mentioned previously, in thermodynamics we often have many variables to choose from in order to specify the state of a given system, but only a small number of these variables are actually <I>independent</I> variables.&nbsp; So-called <B><SPAN STYLE="font-weight: bold;">thermodynamic potentials</SPAN></B> are functions that result from a transformation of the internal energy function U from one set of variables to another.&nbsp; Such a change of variables is called a <B><SPAN STYLE="font-weight: bold;">Legendre Transformation</SPAN></B>.</P>
+                    </UL>
+                    <H3>Terminology and Notation:</H3>
+                    <H3>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center">
+                                    <TABLE ID="Table3" BORDER="0" CELLSPACING="2" CELLPADDING="2" WIDTH="548" STYLE="height: 82px;">
+                                        <TR STYLE="height: 29px;">
+                                            <TD WIDTH="267" ID="Cell15">
+                                                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: large;">P = pressure</SPAN></P>
+                                            </TD>
+                                            <TD WIDTH="267" ID="Cell16">
+                                                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: large;">V = volume</SPAN></P>
+                                            </TD>
+                                        </TR>
+                                        <TR STYLE="height: 59px;">
+                                            <TD ID="Cell17">
+                                                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: large;">T = temperature (K)</SPAN></P>
+                                            </TD>
+                                            <TD ID="Cell18">
+                                                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: large;">Q = heat energy <I>into</I> system</SPAN></P>
+                                            </TD>
+                                        </TR>
+                                        <TR STYLE="height: 59px;">
+                                            <TD ID="Cell19">
+                                                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: large;">W = work done <I>on</I> system</SPAN></P>
+                                            </TD>
+                                            <TD ID="Cell20">
+                                                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: large;">S = entropy</SPAN></P>
+                                            </TD>
+                                        </TR>
+                                    </TABLE>
+                                </TD>
+                            </TR>
+                        </TABLE>
+                    </H3>
+                    <H3>The First Law of Thermodynamics:</H3>
+                    <H3 STYLE="text-align: center;"><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; color: rgb(204,0,0);">dU = dQ + dW = T dS &#8211; P dV</SPAN></H3>
+                    <H3>Internal Energy and the Thermodynamic Potentials:</H3>
+                    <H3><SPAN STYLE="font-weight: normal;"></SPAN>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center">
+                                    <TABLE ID="Table1" BORDER="0" CELLSPACING="1" CELLPADDING="1" WIDTH="448" STYLE="height: 177px;">
+                                        <TR>
+                                            <TD WIDTH="288" ID="Cell1">
+                                                <H3 STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif;">&nbsp;<SPAN STYLE="font-weight: normal;">U = Internal Energy</SPAN></SPAN></H3>
+                                            </TD>
+                                            <TD WIDTH="152" ID="Cell2">
+                                                <H3 STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; color: rgb(204,0,0);">U = U(S,V)</SPAN></H3>
+                                            </TD>
+                                        </TR>
+                                        <TR>
+                                            <TD ID="Cell3">
+                                                <H3 STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif;"><SPAN STYLE="font-weight: normal;">F = Helmholtz Free Energy</SPAN></SPAN></H3>
+                                            </TD>
+                                            <TD ID="Cell4">
+                                                <H3 STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; color: rgb(204,0,0);">F = F(T,V)</SPAN></H3>
+                                            </TD>
+                                        </TR>
+                                        <TR>
+                                            <TD ID="Cell5">
+                                                <H3 STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif;"><SPAN STYLE="font-weight: normal;">H = Enthalpy</SPAN></SPAN></H3>
+                                            </TD>
+                                            <TD ID="Cell6">
+                                                <H3 STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; color: rgb(204,0,0);">H = H(S,P)</SPAN></H3>
+                                            </TD>
+                                        </TR>
+                                        <TR>
+                                            <TD ID="Cell7">
+                                                <H3 STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif;"><SPAN STYLE="font-weight: normal;">G = Gibbs Free Energy</SPAN></SPAN></H3>
+                                            </TD>
+                                            <TD ID="Cell8">
+                                                <H3 STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; color: rgb(204,0,0);">G = G(T,P)</SPAN></H3>
+                                            </TD>
+                                        </TR>
+                                    </TABLE>
+                                </TD>
+                            </TR>
+                        </TABLE>
+                    </H3>
+                    <H1>Example 4.9</H1>
+                    <P>Demonstrate a Legendre Transformation on the First Law of Thermodynamics by deriving the form of the thermodynamic potential <B><SPAN STYLE="font-weight: bold;">Helmholtz Free Energy</SPAN></B> such that <B><SPAN STYLE="font-weight: bold;">F = F(T,V)</SPAN></B>.</P>
+                    <P>&nbsp;</P>
+                    <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+                </TD>
+            </TR>
+        </TABLE>
+    </BODY>
+    </HTML>
+     

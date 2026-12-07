@@ -1,0 +1,40 @@
+/* CSS definition file containing sitestyle stylesheets */
+BODY { color: rgb(0,0,0); background-color: rgb(255,255,255)}
+ A:link { color: rgb(153,0,0)}
+ A:visited { color: rgb(153,153,51)}
+ 
+.nof_PHYS2020FinalBanners1-Banner1{
+font-family:Arial; font-size:28px; font-weight:700; font-style:normal; color:#0033cc 
+}
+
+.nof_PHYS2020FinalNavbar2-Regular{
+font-family:Arial; font-size:13px; font-weight:400; font-style:normal; color:#00cc99 
+}
+
+.nof_PHYS2020FinalNavbar4-Rollover{
+font-family:Arial; font-size:14px; font-weight:700; font-style:normal; color:#cc0000 
+}
+
+.nof_PHYS2020FinalNavbar6-Highlighted{
+font-family:Arial; font-size:13px; font-weight:700; font-style:normal; color:#0033cc 
+}
+
+.nof_PHYS2020FinalNavbar8-HighlightedRollover{
+font-family:Arial; font-size:14px; font-weight:700; font-style:normal; color:#cc0000 
+}
+
+.nof_PHYS2020FinalNavbar3-Regular{
+font-family:Arial; font-size:13px; font-weight:400; font-style:normal; color:#00cc99 
+}
+
+.nof_PHYS2020FinalNavbar5-Rollover{
+font-family:Arial; font-size:14px; font-weight:700; font-style:normal; color:#cc0000 
+}
+
+.nof_PHYS2020FinalNavbar7-Highlighted{
+font-family:Arial; font-size:13px; font-weight:700; font-style:normal; color:#0033cc 
+}
+
+.nof_PHYS2020FinalNavbar9-HighlightedRollover{
+font-family:Arial; font-size:14px; font-weight:700; font-style:normal; color:#cc0000 
+}

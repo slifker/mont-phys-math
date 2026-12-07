@@ -1,0 +1,122 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 3.IV</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="579">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="2"><IMG SRC="../../../../clearpixel.gif" WIDTH="2" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="568"><IMG SRC="../../../../clearpixel.gif" WIDTH="568" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="9"><IMG SRC="../../../../clearpixel.gif" WIDTH="9" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-3.IV-Examples_NBanner.gif" BORDER="0" ALT="Lecture 3.IV Examples" TITLE="Lecture 3.IV Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="26"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="577" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">The Linear Independence of Vectors</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <H1>Example 3.9</H1>
+                <P>Let&#8217;s try to redo Ex. 3.5, but this time with slightly more explicit instructions.&nbsp; The circuit diagram from Ex. 3.5 is reproduced below, and the circuit element values are <B><SPAN STYLE="font-weight: bold;">R = 1.0 &Omega;</SPAN></B> and <B><SPAN STYLE="font-weight: bold;">&Delta;V = 2.0 V</SPAN></B>.&nbsp; Find the values of the three branch currents <SPAN STYLE="font-size: medium;"><B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-weight: bold;">I</SPAN></B><SUB><SPAN STYLE="font-size: auto;">1</SPAN></SUB></SPAN>, <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">I</SPAN></B><B><SUB><SPAN STYLE="font-size: auto; font-weight: bold;">2</SPAN></SUB></B>, and <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">I</SPAN></B><B><SUB><SPAN STYLE="font-size: auto; font-weight: bold;">3</SPAN></SUB></B> by solving the system of three simultaneous equations obtained <I>by applying Kirchhoff&#8217;s voltage law to three different loops</I>.</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture2" HEIGHT="227" WIDTH="419" SRC="../../../../EX3_2Circuit02.jpg" BORDER="0" ALT="EX3_2Circuit02" TITLE="EX3_2Circuit02"></TD>
+                    </TR>
+                </TABLE>
+                <P>&nbsp;</P>
+                <P><HR ID="HRRule5" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <P>&nbsp;</P>
+                <UL>
+                    <H2>Rank of a (Coefficient or Augmented) Matrix</H2>
+                    <P>The number of non-zero rows remaining after the matrix has been reduced to row-echelon form.</P>
+                </UL>
+                <H3>In general, for <I>n</I> unknowns:</H3>
+                <UL>
+                    <H3>1) If rank(A<SUB><SPAN STYLE="font-size: small;">coef</SPAN></SUB>) &lt; rank(A<SUB><SPAN STYLE="font-size: small;">aug</SPAN></SUB>), then the equations are <I>inconsistent</I> and no solution exists.</H3>
+                    <H3>2) If rank(A<SUB><SPAN STYLE="font-size: small;">coef</SPAN></SUB>) = rank(A<SUB><SPAN STYLE="font-size: small;">aug</SPAN></SUB>) &lt; n, then the system is <I>underspecified</I> and an infinite number of solutions exist.</H3>
+                    <H3>3) If rank(A<SUB><SPAN STYLE="font-size: small;">coef</SPAN></SUB>) = rank(A<SUB><SPAN STYLE="font-size: small;">aug</SPAN></SUB>) = n, then a unique solution exists.</H3>
+                </UL>
+                <H3><HR ID="HRRule6" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H3>
+                <UL>
+                    <H2>Linear Independence of Vectors</H2>
+                </UL>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="42" WIDTH="409" SRC="EX3_IV_01.gif" BORDER="0" ALT="EX3_IV_01" TITLE="EX3_IV_01"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <H2>&nbsp;</H2>
+                <H1>Example 3.10</H1>
+                <P>(a) Consider the set of three mutually orthogonal Cartesian unit vectors.&nbsp; <B><SPAN STYLE="font-weight: bold;">Prove </SPAN></B>that these three unit vectors form a <B><SPAN STYLE="font-weight: bold;">linearly independent set</SPAN></B> of vectors.</P>
+                <P>(b) Re-do part (a) in a more elegant form using summation notation.</P>
+                <P><HR ID="HRRule9" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <P><B><I><SPAN STYLE="color: rgb(153,51,51); font-weight: bold;">In general, any set of linearly independent vectors either is already a mutually orthogonal (&#8220;non-overlapping&#8221;) set of vectors or else the vectors in the set can be combined to form a set of mutually orthogonal vectors (in a process called <SPAN STYLE="color: rgb(0,102,255);">Gram-Schmidt orthogonalization</SPAN>).&nbsp; </SPAN></I></B></P>
+                </UL>
+                <P><HR ID="HRRule7" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <P>&nbsp;</P>
+                <UL>
+                    <H2>A Spanning Set of Vectors</H2>
+                    <H2>A Basis Set of Vectors</H2>
+                    <UL>
+                        <P>&#8211; Note that the number of elements in a basis set for a given space must equal the dimensionality of that space.</P>
+                        <P>&#8211; A simple &#8220;projection operator&#8221;</P>
+                    </UL>
+                    <H2>Function Spaces and Linear Independence of Sets of Functions</H2>
+                </UL>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="70" WIDTH="473" SRC="EX3_IV_02.gif" BORDER="0" ALT="EX3_IV_02" TITLE="EX3_IV_02"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <UL>
+                    <H2>The Wronskian</H2>
+                    <UL>
+                        <P>&#8211; The functions are linearly independent if the Wronskian is not<I> necessarily</I> equal to zero for all values of its argument.</P>
+                    </UL>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture5" HEIGHT="126" WIDTH="278" SRC="EX3_IV_04.gif" BORDER="0" ALT="EX3_IV_04" TITLE="EX3_IV_04"></TD>
+                    </TR>
+                </TABLE>
+                <H1>Example 3.11</H1>
+                <P>Does the set of functions <B><SPAN STYLE="font-weight: bold;">{sin(&omega;t), sin<SPAN STYLE="font-size: auto;"><SUP>2</SUP><SPAN STYLE="font-size: small;">(</SPAN></SPAN>&omega;t)}</SPAN></B> form a linearly independent set?&nbsp; (&omega; = constant)
+                    <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                        <TR>
+                            <TD><A HREF="EX3_IV_03.pdf"><IMG ID="PlugIn1" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                        </TR>
+                    </TABLE>
+                    <P>&nbsp;</P>
+                    <P><HR ID="HRRule8" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                    <P>&nbsp;</P>
+                    <P>&nbsp;</P>
+                    <P>&nbsp;</P>
+                    <P>&nbsp;</P>
+                    <P>&nbsp;</P>
+                    <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+                </TD>
+            </TR>
+        </TABLE>
+    </BODY>
+    </HTML>
+     

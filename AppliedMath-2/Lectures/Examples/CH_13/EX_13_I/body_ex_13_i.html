@@ -1,0 +1,90 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 13.I</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="577">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8"></TD>
+            <TD WIDTH="7"><IMG SRC="../../../../clearpixel.gif" WIDTH="7" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-13.I-Examples_NBanner.gif" BORDER="0" ALT="Lecture 13.I Examples" TITLE="Lecture 13.I Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" HEIGHT="24"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" WIDTH="577" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Introduction to Partial Differential Equations</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2 STYLE="text-align: left;">Recall:</H2>
+                    <UL>
+                        <P>An <B><SPAN STYLE="font-weight: bold;">ordinary differential equation</SPAN></B> (ODE) is an equation in some unknown function, say <I>u</I>, involving possibly different orders of derivatives of that function with respect to a single variable, say <I>x</I>.&nbsp; We solve the physical problem described by the ODE by first obtaining the general solution, and then applying the boundary conditions (BCs) imposed by the physical constraints on the system.</P>
+                        <H2><A HREF="Reminders/reminders.html">Some Important Reminders about Linear Ordinary Differential Equations</A></H2>
+                    </UL>
+                    <H2>Similarly:</H2>
+                    <UL>
+                        <P>A <B><SPAN STYLE="font-weight: bold;">partial differential equation</SPAN></B> (PDE) is an equation in some unknown function of <I>more than</I> one variable, say <I>u = u(x,y,z,t)</I>, involving possibly different orders of <I>partial</I> derivatives of that function.</P>
+                    </UL>
+                    <H2><A HREF="Gauss_Law/gauss_law.html">Example: Gauss&#8217; Law for the Electric Field</A></H2>
+                    <H2>Poisson&#8217;s Equation</H2>
+                </UL>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="52" WIDTH="89" SRC="13_I_18.gif" BORDER="0" ALT="13_I_18" TITLE="13_I_18"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <UL>
+                    <H2>Laplace&#8217;s Equation</H2>
+                </UL>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="28" WIDTH="68" SRC="13_I_22.gif" BORDER="0" ALT="13_I_22" TITLE="13_I_22"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <UL>
+                    <H2>The Technique of Separation of Variables for Solving PDEs</H2>
+                    <ADDRESS>To solve PDEs we shall apply a standard technique called the <B><SPAN STYLE="font-weight: bold;">Separation of Variables</SPAN></B>.&nbsp; As discussed previously, this technique does not always work, but for many applications in physics this technique may be successfully applied.&nbsp; In this technique, we assume that the solution has the form of a <B><SPAN STYLE="font-weight: bold;">product of functions</SPAN></B>, each function depending on <B><SPAN STYLE="font-weight: bold;">only one</SPAN></B> of the independent variables.</ADDRESS>
+                </UL>
+                <ADDRESS><HR ID="HRRule5" WIDTH="77%" ALIGN="CENTER" SIZE="2"></ADDRESS>
+                <H1>Example 13.1<IMG ID="Picture2" HEIGHT="174" WIDTH="231" SRC="../../../../FIG13_I_01.jpg" VSPACE="0" HSPACE="0" ALIGN="right" BORDER="0" ALT="FIG13_I_01" TITLE="FIG13_I_01"></H1>
+                <P>Consider a long, rectangular waveguide of width <B><SPAN STYLE="font-weight: bold;">w</SPAN></B> and height <B><SPAN STYLE="font-weight: bold;">h</SPAN></B> with the top surface held at the constant potential <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#934;</SPAN><B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif;">(y=h)</SPAN> = V<SUB><SPAN STYLE="font-size: auto;">o</SPAN></SUB></SPAN></B>, and with all other sides <B><SPAN STYLE="font-weight: bold;">grounded</SPAN></B>.&nbsp; A vacuum pump has been connected to the waveguide to remove most of the air within it.&nbsp; Find the electrostatic potential <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#934;</SPAN><B><SPAN STYLE="font-weight: bold;">(x,y,z)</SPAN></B> everywhere within the waveguide.</P>
+                <P>&nbsp;</P>
+                <P>Recall: Orthogonality of the Sines</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture5" HEIGHT="54" WIDTH="404" SRC="13_I_23.gif" BORDER="0" ALT="13_I_23" TITLE="13_I_23"></TD>
+                    </TR>
+                </TABLE>
+                <P>&nbsp;</P>
+                <UL>
+                    <P><I><A HREF="Details/details.html">Some details in applying the final boundary condition...</A></I></P>
+                </UL>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+            </TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

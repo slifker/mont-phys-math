@@ -1,0 +1,156 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 4.I</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="579">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="2"><IMG SRC="../../../../clearpixel.gif" WIDTH="2" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="568"><IMG SRC="../../../../clearpixel.gif" WIDTH="568" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="9"><IMG SRC="../../../../clearpixel.gif" WIDTH="9" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-4.I-Examples_NBanner.gif" BORDER="0" ALT="Lecture 4.I Examples" TITLE="Lecture 4.I Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="26"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="577" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Partial Differentiation, the Total Differential, and Implicit Differentiation</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2>The Partial Derivative</H2>
+                </UL>
+                <H1>Example 4.1</H1>
+                <P>Consider the function <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">z(x,y) = x<SUP><SPAN STYLE="font-size: auto;">2</SPAN></SUP> + y<SUP><SPAN STYLE="font-size: auto;">2</SPAN></SUP></SPAN></B>.&nbsp; </P>
+                <UL>
+                    <P>(a) Sketch this function.</P>
+                    <P>(b) Evaluate the following at the point<SPAN STYLE="font-family: 'Times New Roman', Times, Serif;"> <B><SPAN STYLE="font-weight: bold;">(x,y) = (1,0)</SPAN></B></SPAN>:</P>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="56" WIDTH="416" SRC="../../../../EX4_I_0102.gif" BORDER="0" ALT="EX4_I_0102" TITLE="EX4_I_0102"></TD>
+                    </TR>
+                </TABLE>
+                <P><HR ID="HRRule10" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>Some Notes on Notation</H2>
+                </UL>
+                <H1>Example 4.2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <I>The Ideal Gas</I></H1>
+                <P>An <B><SPAN STYLE="font-weight: bold;">ideal gas</SPAN></B> is defined to be a gas that obeys the ideal gas <B><SPAN STYLE="font-weight: bold;">equation of state</SPAN></B>: </P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture9" HEIGHT="24" WIDTH="84" SRC="../../../../EX4_I_0602.gif" BORDER="0" ALT="EX4_I_0602" TITLE="EX4_I_0602"></TD>
+                    </TR>
+                </TABLE>
+                <P STYLE="text-align: left;">The internal energy of <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">n</SPAN></B> moles of an ideal gas is given by</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="46" WIDTH="90" SRC="../../../../EX4_I_0202.gif" BORDER="0" ALT="EX4_I_0202" TITLE="EX4_I_0202"></TD>
+                    </TR>
+                </TABLE>
+                <P>where <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">R</SPAN></B> is the universal gas constant, and <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">T</SPAN></B> is the absolute temperature.&nbsp; Find expressions for the following:</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture5" HEIGHT="126" WIDTH="349" SRC="../../../../EX4_I_0302.gif" BORDER="0" ALT="EX4_I_0302" TITLE="EX4_I_0302"></TD>
+                    </TR>
+                </TABLE>
+                <P><HR ID="HRRule5" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>The Total Differential</H2>
+                    <P>Consider a function f = f(x,y,z,t).&nbsp; The <B><I><SPAN STYLE="font-weight: bold;">total differential of f</SPAN></I></B>, denoted <B><I><SPAN STYLE="font-weight: bold;">df</SPAN></I></B>, is then defined to be:</P>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture10" HEIGHT="50" WIDTH="256" SRC="EX4_I_07.gif" BORDER="0" ALT="EX4_I_07" TITLE="EX4_I_07"></TD>
+                    </TR>
+                </TABLE>
+                <P>&nbsp;</P>
+                <H1>Example 4.3</H1>
+                <P>The height and radius of a right-circular cylinder are measured to be</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture6" HEIGHT="24" WIDTH="441" SRC="EX4_I_040402.gif" BORDER="0" ALT="EX4_I_040402" TITLE="EX4_I_040402"></TD>
+                    </TR>
+                </TABLE>
+                <P>Find an approximate value for the uncertainty in the cylinder&#8217;s volume, <SPAN STYLE="font-size: medium;"><B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-weight: bold;">&#948;</SPAN></B>V</SPAN>.</P>
+                <UL>
+                    <P><SPAN STYLE="color: rgb(128,0,0);">Partial answer:&nbsp; V = 327 cm<SUP><SPAN STYLE="font-size: auto;">3</SPAN></SUP> ;&nbsp; <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#948;</SPAN>V = 43.9 cm<SUP><SPAN STYLE="font-size: auto;">3</SPAN></SUP>&nbsp; (or <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#948;</SPAN>V = 36.4 cm<SUP><SPAN STYLE="font-size: auto;">3</SPAN></SUP> )</SPAN></P>
+                </UL>
+                <P><HR ID="HRRule11" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>The Multivariable Form of the Chain Rule</H2>
+                    <P>For example, for a function f = f(x,y,z,t):</P>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture11" HEIGHT="50" WIDTH="250" SRC="EX4_I_08.gif" BORDER="0" ALT="EX4_I_08" TITLE="EX4_I_08"></TD>
+                    </TR>
+                </TABLE>
+                <P>&nbsp;</P>
+                <H1>Example 4.4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <SPAN STYLE="font-weight: normal;">(Boas #4.5.3)</SPAN></H1>
+                <P>Consider the function</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture8" HEIGHT="34" WIDTH="101" SRC="../../../../EX4_I_0504.gif" BORDER="0" ALT="EX4_I_0504" TITLE="EX4_I_0504"></TD>
+                    </TR>
+                </TABLE>
+                <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                    <TR>
+                        <TD><A HREF="EX4_4_SOL.pdf"><IMG ID="PlugIn3" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                    </TR>
+                </TABLE>
+                where <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">p(s) = e<SUP>s</SUP></SPAN></B> and <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">q(s) = e<SUP>&#8211;s</SUP></SPAN></B>.&nbsp; Find <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">dr/ds</SPAN></B>.&nbsp; Express your answer in terms of the original variables <I>p</I> and <I>q</I>.
+                <P><HR ID="HRRule12" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>Implicit Differentiation</H2>
+                    <P>At times we do not have an explicit expression for a function, say f(x), but rather we may have a somewhat complicated equation involving f(x) in which it is not possible or convenient to solve for f(x).&nbsp; If we would like to find values for one or more derivatives of f(x) with respect to x evaluated at some value of x, this can often easily be obtained by simply taking the derivative of the given equation with respect to x.&nbsp; This is the method of <B><SPAN STYLE="font-weight: bold;">implicit differentiation</SPAN></B>.</P>
+                </UL>
+                <H1>Example 4.5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <SPAN STYLE="font-weight: normal;">(Boas #4.6.7)</SPAN></H1>
+                <P>Consider the equation&nbsp; <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">y<SUP><SPAN STYLE="font-size: auto;">3</SPAN></SUP> &#8211; x<SUP><SPAN STYLE="font-size: auto;">2</SPAN></SUP>y = 8</SPAN></B>.&nbsp; Evaluate <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">dy/dx</SPAN></B> and <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">d<SUP><SPAN STYLE="font-size: auto;">2</SPAN></SUP>y/dx<SUP><SPAN STYLE="font-size: auto;">2</SPAN></SUP></SPAN></B> at the point <B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium; font-weight: bold;">(x,y</SPAN>
+                    <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                        <TR>
+                            <TD><A HREF="EX4_5_SOL.pdf"><IMG ID="PlugIn1" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                        </TR>
+                    </TABLE>
+                    ) = (3,&#8211;1)</B>.
+                    <P><SPAN STYLE="font-size: auto;">Answers:&nbsp; <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: small;">dy/dx = 1 ; d<SUP>2</SUP>y/dx<SUP>2</SUP> = &#8211;8/3</SPAN>.</SPAN></P>
+                    <P><SPAN STYLE="font-size: auto;"></SPAN>&nbsp;</P>
+                    <P><HR ID="HRRule13" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                    <P>&nbsp;</P>
+                    <UL>
+                        <H2>Introduction to Max/Min Problems</H2>
+                    </UL>
+                    <H1>Example 4.6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <SPAN STYLE="font-weight: normal;">(Boas #4.8.9)</SPAN></H1>
+                    <P>An aquarium with rectangular sides and bottom has a fixed volume <B><SPAN STYLE="font-weight: bold;">V</SPAN></B>.&nbsp; Find its 
+                        <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                            <TR>
+                                <TD><A HREF="EX4_6_SOL.pdf"><IMG ID="PlugIn2" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                            </TR>
+                        </TABLE>
+                        proportions so that it will require the least amount of glass for construction.
+                        <P>&nbsp;</P>
+                        <P>&nbsp;</P>
+                        <P>&nbsp;</P>
+                        <UL>
+                            <H2 STYLE="margin-bottom: 0px;">&nbsp;</H2>
+                        </UL>
+                    </TD>
+                </TR>
+            </TABLE>
+        </BODY>
+        </HTML>
+         

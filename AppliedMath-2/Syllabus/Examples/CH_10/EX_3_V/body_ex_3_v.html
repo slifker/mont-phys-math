@@ -1,0 +1,102 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 3.V</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="578">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="3"><IMG SRC="../../../../clearpixel.gif" WIDTH="3" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="567"><IMG SRC="../../../../clearpixel.gif" WIDTH="567" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="8"><IMG SRC="../../../../clearpixel.gif" WIDTH="8" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-3.V-Examples_NBanner.gif" BORDER="0" ALT="Lecture 3.V Examples" TITLE="Lecture 3.V Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="24"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="575" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Introduction to the Eigenvalue Problem</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2><A HREF="Matrix_Rev/matrix_rev.html">A Brief Matrix Review</A></H2>
+                </UL>
+                <H4><SPAN STYLE="font-weight: normal;">From </SPAN>The VNR Concise Encyclopedia of Mathematics <SPAN STYLE="font-weight: normal;">(Van Nostrand Reinhold Co., publishers, 1977):</SPAN></H4>
+                <UL>
+                    <H4><SPAN STYLE="font-size: large; color: rgb(128,0,0);">Eigenvalues:</SPAN></H4>
+                    <H4><SPAN STYLE="color: rgb(128,0,0);"><SPAN STYLE="font-weight: normal;">Eigenvalue problems are important in many branches of physics.&nbsp; They make it possible to find coordinate systems in which the transformations in question take on their simplest forms.&nbsp; In mechanics for instance, the principal moments of a rigid body are found with the help of the eigenvalues of the symmetric matrix representing the inertia tensor....&nbsp; Eigenvalues are of central importance in quantum mechanics, in which the measured values of physical &#8220;observables&#8221; appear as the eigenvalues of certain operators.&nbsp; The term &#8220;transformation&#8221; is used predominantly in pure mathematical (geometrical) context, whereas &#8220;operator&#8221; is more customary in applications (physics, technology).</SPAN></SPAN></H4>
+                    <H2>Statement of the Eigenvalue Problem</H2>
+                    <UL>
+                        <P>- some notation (vectors and matrices)</P>
+                        <P>- a linear transformation</P>
+                        <P>- a very special type of linear transformation</P>
+                        <P>- very special vectors</P>
+                        <P>- some terminology</P>
+                    </UL>
+                    <H2>The General Formalism</H2>
+                    <UL>
+                        <P>- the secular or characteristic equation for the transformation matrix</P>
+                        <P>- how to solve for the eigenvalues and eigenvectors</P>
+                        <P>- dimensionality of the system and the number of eigenvalues and eigenvectors</P>
+                    </UL>
+                </UL>
+                <H1>Example 3.13</H1>
+                <P>Find the eigenvalues and the corresponding eigenvectors of the matrix</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture1" HEIGHT="84" WIDTH="126" SRC="../../../../10_I_02.gif" BORDER="0" ALT="10_I_02" TITLE="10_I_02"></TD>
+                    </TR>
+                </TABLE>
+                <UL>
+                    <UL>
+                        <P>- imposed normalization of the eigenvectors</P>
+                    </UL>
+                </UL>
+                <P><HR ID="HRRule5" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>Hermitian Matrices, their Eigenvalues, and their Eigenvectors</H2>
+                    <UL>
+                        <P>- a <B><SPAN STYLE="font-weight: bold;">Hermitian matrix </SPAN></B>is a matrix that is equal to its conjugate transpose (that is, the matrix equals its Hermitian conjugate)</P>
+                        <P>- Hermitian matrices always have <B><SPAN STYLE="font-weight: bold;">real eigenvalues </SPAN></B>and <B><SPAN STYLE="font-weight: bold;">orthogonal eigenvectors</SPAN></B></P>
+                    </UL>
+                </UL>
+                <P><B><SPAN STYLE="font-weight: bold;"><HR ID="HRRule6" WIDTH="77%" ALIGN="CENTER" SIZE="2"></SPAN></B></P>
+                <UL>
+                    <H2>The Similarity Transformation</H2>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture2" HEIGHT="29" WIDTH="96" SRC="10_I_03.gif" BORDER="0" ALT="10_I_03" TITLE="10_I_03"></TD>
+                    </TR>
+                </TABLE>
+                <UL>
+                    <P><I><A HREF="Similarity/similarity.html">The details...</A></I></P>
+                </UL>
+                <UL>
+                    <P>Two matrices <B><SPAN STYLE="font-weight: bold;">M</SPAN></B> and <B><SPAN STYLE="font-weight: bold;">D</SPAN></B> related by the similarity transformation <B><SPAN STYLE="font-weight: bold;">D</SPAN></B> = <B><SPAN STYLE="font-weight: bold;">C</SPAN></B><SUP><SPAN STYLE="font-size: auto;">&#8211;1</SPAN></SUP><B><SPAN STYLE="font-weight: bold;">MC</SPAN></B>, where <B><SPAN STYLE="font-weight: bold;">C</SPAN></B> is <I>any</I> nonsingular matrix (that is, <B><SPAN STYLE="font-weight: bold;">C</SPAN></B> must have an inverse), have the same eigenvalues, and are therefore said to be <B><I><SPAN STYLE="color: rgb(128,0,0); font-weight: bold;">similar</SPAN></I></B>. </P>
+                    <P>If, however, the matrix <B><SPAN STYLE="font-weight: bold;">C</SPAN></B> is that matrix whose columns consist of the eigenvectors of the matrix <B><SPAN STYLE="font-weight: bold;">M</SPAN></B>, then the resulting matrix <B><SPAN STYLE="font-weight: bold;">D</SPAN></B> is diagonal, and the diagonal elements are the eigenvalues of <B><SPAN STYLE="font-weight: bold;">M</SPAN></B>.</P>
+                </UL>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+            </TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

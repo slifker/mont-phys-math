@@ -1,0 +1,218 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>Sol25.2</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<!-- DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" -->
+<META CONTENT="NetObjects Fusion 5.0.1 for Windows" NAME="Generator">
+<SCRIPT>
+<!--
+function F_loadRollover(){} function F_roll(){}
+//-->
+</SCRIPT>
+<SCRIPT SRC="../../../../../rollover.js" LANGUAGE="JavaScript1.2"></SCRIPT>
+
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../../site.css">
+<STYLE TYPE="text/css">
+:link {
+	color: rgb(0,0,0);
+}:visited {
+	color: rgb(153,0,51);
+}:active {
+	color: rgb(0,0,0);
+}BODY {
+	color: rgb(0,0,0);
+}</STYLE>
+</HEAD>
+<BODY STYLE="background-color: rgb(255,255,255); margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="574">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="13"></TD>
+            <TD WIDTH="4"><IMG SRC="../../../../../clearpixel.gif" WIDTH="4" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" WIDTH="570"><IMG ID="Banner2" HEIGHT="40" WIDTH="570" SRC="../../../../../Solution-to-Example-25.2_NBanner.gif" BORDER="0" ALT="Solution to Example 25.2" TITLE="Solution to Example 25.2"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" HEIGHT="12"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" WIDTH="574" ID="Text18967" CLASS="TextObject">
+                <P><A NAME="top"></A><SPAN STYLE="color: rgb(0,51,255);">Two small children who are just learning how to count play their version of a traditional game.&nbsp; They count to <I>three</I> and then they each toss out their right hand. When tossed, their hand is either bunched up into a fist, or else their index finger is extended. Your neighbor&#8217;s son Aaron is playing with his friend Kayla.&nbsp; If the toss is two of the same entries (two fists or two index fingers) then Aaron wins; if the toss consists of two different entries (one fist and one index finger) then Kayla wins.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,255);">You are keeping track of how Aaron is doing, when it suddenly occurs to you that this game is an ideal set-up for a digital circuit.&nbsp; You decide to design a digital circuit that takes the input from the toss of the two hands, and the output is whether <I>Aaron won</I> that toss.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,255);">Define appropriate variables for this game, build the truth table, and design the digital circuit that would perform this simple task</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">We must start the process of our digital circuit design by defining both input and output variables whose values can have meaning if they are simply <I>true</I> (<I>1</I>) or <I>false</I> (<I>0</I>).&nbsp; We start with the possible outcomes for a hand toss. Each toss of a hand can result in one of <I>two</I> (<I>binary!</I>) possible outcomes: a <I>fist</I> or an <I>index finger</I>.&nbsp; (This tells us that the number of <I>values</I> equals <I>v&nbsp; = 2</I>.) We are also interested in the hand tosses of <I>Aaron</I> and of <I>Kayla</I> (this tells us that the number of inputs or components is <I>c = 2; </I>we thus immediately know that we will have <I>v<SUP>c</SUP> = 2<SUP>2</SUP> = 4</I> rows in the truth table for this system!).&nbsp; </SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Keeping in mind that it is always a good idea to use variables whose names remind us of what they stand for, let&#8217;s say that we will refer to Aaron&#8217;s toss with the variable <I>A</I> and Kayla&#8217;s toss with the variable <I>K</I>.&nbsp; Furthermore, we will say that <I>A = 0</I> when Aaron tosses a <I>fist</I>, and <I>A = 1</I> when Aaron tosses an <I>index finger</I> (the index finger looks like it is counting a <I>1</I>,&nbsp; so again this value&#8217;s meaning should be easy for us to remember!). Similar definitions apply to the values <I>K = 0</I> and <I>K = 1</I>.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">We are interested in having the output of the circuit tell us whether Aaron won that particular toss.&nbsp; We will thus let the output <I>Y</I> equal <I>1</I> if Aaron <I>wins</I> (that is, if both entries in the toss are the <I>same</I>); <I>Y = 0</I> will mean that Aaron <I>lost </I>that particular toss (the two entries in the toss are <I>different</I>).</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">We are now ready to build the truth table for this system. We have two input variables, <I>A</I> and <I>K</I>, and one output variable <I>Y</I>.&nbsp; There are four combinations of input&nbsp; variables we must consider (<I>2<SUP>2</SUP>= 4</I>). Let&#8217;s first draw the truth table without worrying about the output just yet:</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center">
+                            <TABLE ID="Table1" BORDER="6" CELLSPACING="3" CELLPADDING="3" WIDTH="48" STYLE="background-color: rgb(255,255,204);">
+                                <TR STYLE="height: 29px;">
+                                    <TD COLSPAN="3" STYLE="background-color: rgb(153,255,204);" ID="Text18971">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">Does Aaron Win?</SPAN></B></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 29px;">
+                                    <TD WIDTH="77" STYLE="background-color: rgb(51,204,153);" ID="Text18973">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">A</SPAN></B></P>
+                                    </TD>
+                                    <TD WIDTH="77" STYLE="background-color: rgb(51,204,153);" ID="Text18975">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">K</SPAN></B></P>
+                                    </TD>
+                                    <TD WIDTH="77" STYLE="background-color: rgb(51,204,153);" ID="Text18977">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">Y</SPAN></B></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18979">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18981">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18983">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;">&nbsp;</P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18985">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18987">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18989">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;">&nbsp;</P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18991">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18993">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text18995">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;">&nbsp;</P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text18997">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text18999">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text19001">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;">&nbsp;</P>
+                                    </TD>
+                                </TR>
+                            </TABLE>
+                        </TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">We now have to fill in the output column.&nbsp; This is easy if we just keep in mind what the output <I>means</I> (Aaron wins) along with the meanings of the inputs.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Let&#8217;s look at the first row. We have that <I>A = 0</I> and <I>K = 0</I>.&nbsp; This means that both Aaron and&nbsp; Kayla have tossed a fist.&nbsp; Since both entries are the same (two fists) Aaron wins this toss. Thus <I>Y = 1</I> for row 1 (<I>R1</I>). </SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">For rows 2 and 3 we see that Aaron and Kayla toss differently (one tosses a fist and one tosses an index finger), so in these two cases Kayla wins, so that <I>Y = 0</I> for <I>R2</I> and <I>R3</I>.&nbsp; In row 4&nbsp; Aaron and Kayla both toss an index finger, so Aaron wins that toss.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">The updated truth table for this system with the output column completed now looks as follows:</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center">
+                            <TABLE ID="Table2" BORDER="6" CELLSPACING="3" CELLPADDING="3" WIDTH="48" STYLE="background-color: rgb(255,255,204);">
+                                <TR STYLE="height: 29px;">
+                                    <TD COLSPAN="3" STYLE="background-color: rgb(153,255,204);" ID="Text19005">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">Does Aaron Win?</SPAN></B></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 29px;">
+                                    <TD WIDTH="77" STYLE="background-color: rgb(51,204,153);" ID="Text19007">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">A</SPAN></B></P>
+                                    </TD>
+                                    <TD WIDTH="77" STYLE="background-color: rgb(51,204,153);" ID="Text19009">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">K</SPAN></B></P>
+                                    </TD>
+                                    <TD WIDTH="77" STYLE="background-color: rgb(51,204,153);" ID="Text19011">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">Y</SPAN></B></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text19013">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text19015">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text19017">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text19019">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text19021">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text19023">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text19025">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text19027">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text19029">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 22px;">
+                                    <TD ID="Text19031">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text19033">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(51,204,153);" ID="Text19035">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="font-size: medium; color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                            </TABLE>
+                        </TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Now that we have the truth table we can write out the minterms corresponding to the rows whose outputs are equal to <I>1</I>&#8212;this means <I>R1</I> and <I>R4</I>.&nbsp; For row 1 (<I>R1</I>) we have that <I>A = K =&nbsp; 0</I>.&nbsp; To make these quantities equal to <I>1</I> we must thus take the <I>NOT</I> of each input variable: <I>NOT A = NOT K = 1</I>.&nbsp; The minterm for row 1 is thus</SPAN></P>
+                <P STYLE="text-align: center;"><SPAN STYLE="color: rgb(0,51,153);"><IMG ID="Picture2" HEIGHT="21" WIDTH="76" SRC="Eq25_14.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="">&nbsp;</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">For row 4 both input variables already have a value of <I>1</I>, so there is nothing for us to do: <I>A = K = 1</I>.&nbsp; The minterm for this row is therefore</SPAN></P>
+                <P STYLE="text-align: center;"><SPAN STYLE="color: rgb(0,51,153);"><IMG ID="Picture3" HEIGHT="18" WIDTH="78" SRC="Eq25_15.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="">&nbsp;</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">The output of the truth table can thus be represented as the OR combination of rows 1 and 4:</SPAN></P>
+                <P STYLE="text-align: center;"><SPAN STYLE="color: rgb(0,51,153);"><IMG ID="Picture4" HEIGHT="17" WIDTH="84" SRC="Eq25_16.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="">&nbsp;</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">or, using the Boolean algebra expressions for <I>R1</I> and <I>R4</I> given above,</SPAN></P>
+                <P STYLE="text-align: center;"><IMG ID="Picture5" HEIGHT="29" WIDTH="146" SRC="Eq25_17.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT=""></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">We see that we need two inputs for this digital circuit, <I>A</I> and <I>K</I>.&nbsp; Examination of the Boolean expression for the output <I>Y</I> shows us that we will also need the <I>NOT</I> of each of these inputs.&nbsp;&nbsp; We will need two <I>AND</I> gates and one <I>OR</I> gate. A possible circuit diagram for this Boolean equation is shown below. As usual, your circuit may look a bit different than this one, but you&nbsp; should nevertheless see that your circuit is equivalent to the one shown below.</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture1" HEIGHT="108" WIDTH="367" SRC="a_Fig25.30.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">This completes this example. If we had a bread board and the appropriate circuit chips and a good <I>LED</I> (for the final output signal <I>Y</I>) we could easily build this circuit and try it out. For any&nbsp; given toss of hands the <I>LED</I> would light up whenever Aaron won the toss.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Look carefully over this solution. Make sure that you follow what was done and why it was done.&nbsp; If it all seems clear to you then congratulations&#8212;you&#8217;re an official </SPAN><I><SPAN STYLE="color: rgb(0,51,255);">(Junior) Digital&nbsp; Circuit Designer</SPAN></I><SPAN STYLE="color: rgb(0,51,153);">!</SPAN></P>
+                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">&nbsp;</SPAN></P>
+            </TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

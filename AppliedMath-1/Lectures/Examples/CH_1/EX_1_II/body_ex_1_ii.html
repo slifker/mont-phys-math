@@ -1,0 +1,98 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 1.II</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="583">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="13"><IMG SRC="../../../../clearpixel.gif" WIDTH="13" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="557"><IMG SRC="../../../../clearpixel.gif" WIDTH="557" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="13"><IMG SRC="../../../../clearpixel.gif" WIDTH="13" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-1.II-Examples_NBanner.gif" BORDER="0" ALT="Lecture 1.II Examples" TITLE="Lecture 1.II Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="35"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="570" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Series Representations and Applications</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2><SPAN STYLE="font-size: medium;">The Binomial Series and the Binomial Coefficients&nbsp; </SPAN></H2>
+                    <UL>
+                        <P><SPAN STYLE="font-size: medium;">(1 + x)<SUP>n</SUP>&nbsp;&nbsp; <I>vs.</I>&nbsp;&nbsp; (A + B)<SUP>n</SUP> </SPAN></P>
+                    </UL>
+                    <H2>&nbsp;</H2>
+                    <H2><SPAN STYLE="font-size: medium;">Approximations to Power Series Expansions</SPAN></H2>
+                    <UL>
+                        <P><SPAN STYLE="font-size: medium;">Note:&nbsp; If <I>x</I> is small, we can approximate a series by keeping terms in an expansion (Binomial or otherwise) up to the i<SUP>th</SUP> power of x (that is, up to <I>x<SUP>i </SUP></I>).&nbsp; We then say that we are using an &#8220;i<SUP>th</SUP>-order approximation&#8221; to the series.&nbsp; You generally want to start by using the lowest-order approximation that will give you the information that you need.</SPAN></P>
+                    </UL>
+                </UL>
+                <H1>Example 1.3</H1>
+                <P><SPAN STYLE="font-size: medium;">In <B><SPAN STYLE="font-weight: bold;">Special Relativity</SPAN></B> the total relativistic energy of an object of (rest) mass <B><SPAN STYLE="font-weight: bold;">m</SPAN></B> moving with a speed <B><SPAN STYLE="font-weight: bold;">v</SPAN></B> is given by <B><SPAN STYLE="font-weight: bold;">E = <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">&#947;</SPAN>mc<SUP>2</SUP></SPAN></B>, where <B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">&#947;</SPAN> = 1/(1 &#8211; <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">&#946;</SPAN><SUP>2</SUP>)<SUP>1/2</SUP></SPAN></B>, <B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">&#946;</SPAN> = v/c</SPAN></B>, and <B><SPAN STYLE="font-weight: bold;">c = 3.0 x 10<SUP>8</SUP> m/s</SPAN></B> is the speed of light in a vacuum.&nbsp; This total energy is the sum of the <B><SPAN STYLE="font-weight: bold;">kinetic energy T</SPAN></B> and the <B><SPAN STYLE="font-weight: bold;">rest-mass energy E<SUB>o</SUB> = mc<SUP>2</SUP></SPAN></B> (this is the object&#8217;s energy when the object is not moving, so v = 0 and <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">&#947;</SPAN> = 1): </SPAN></P>
+                <P STYLE="text-align: center;"><SPAN STYLE="font-size: medium;"><B><SPAN STYLE="font-weight: bold;">E = T + E<SUB>o</SUB> = T + mc<SUP>2</SUP> = <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">&#947;</SPAN>mc<SUP>2</SUP></SPAN></B>.</SPAN></P>
+                <P><SPAN STYLE="font-size: medium;">Show that the <B><SPAN STYLE="font-weight: bold;">relativistic kinetic energy </SPAN></B>as deduced from these equations reduces to the expected (classical) form in the <I>non-relativistic limit</I>&#8212;that is, for <B><SPAN STYLE="font-weight: bold;">v &lt;&lt; c</SPAN></B>.</SPAN></P>
+                <UL>
+                    <P><SPAN STYLE="font-size: medium; color: rgb(128,0,0);"><B><SPAN STYLE="font-weight: bold;">Note:</SPAN></B>&nbsp; The muzzle speed of an Aguila SuperMax cartridge from a rifle is 1650 ft/s = 500 m/s.&nbsp; It then follows that <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">&#946;</SPAN> = 2 <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">×</SPAN> 10<SUP>&#8211;6</SUP> and thus that&nbsp; <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">&#947;</SPAN> = 1.000000000.&nbsp; A calculator then tells us that&nbsp; <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">&#947;</SPAN>&nbsp; &#8211; 1 = 0.000000000, so that T = 0.&nbsp; This is clearly not true....</SPAN></P>
+                </UL>
+                <P><SPAN STYLE="font-size: medium;"><HR ID="HRRule6" WIDTH="77%" ALIGN="CENTER" SIZE="2"></SPAN></P>
+                <UL>
+                    <H2><B><SPAN STYLE="font-size: medium; color: rgb(204,0,0); font-weight: bold;">The Art of Approximating</SPAN></B></H2>
+                    <UL>
+                        <ADDRESS><B><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: medium; color: rgb(204,0,0); font-weight: bold;"><SPAN STYLE="font-style: normal;">1. </SPAN>Never<SPAN STYLE="font-style: normal;"> expand anything in the denominator!</SPAN></SPAN></B></ADDRESS><ADDRESS><B><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: medium; color: rgb(204,0,0); font-weight: bold; font-style: normal;">2. At least initially only keep the minimum number of terms needed to give you a non-trivial answer.</SPAN></B></ADDRESS><ADDRESS><B><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: medium; color: rgb(204,0,0); font-weight: bold; font-style: normal;">3. Always remember that the purpose of approximations is to make your life <I>easier</I>!</SPAN></B></ADDRESS>
+                    </UL>
+                </UL>
+                <P><HR ID="HRRule2" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <P>&nbsp;</P>
+                <UL>
+                    <H2><SPAN STYLE="font-size: medium;">Taylor Series Expansions</SPAN></H2>
+                    <P><SPAN STYLE="font-size: medium;">Consider a function f(x) whose value at some point x<SUB>ref</SUB> is known: f(x<SUB>ref</SUB>).&nbsp; We wish to find an approximate value for the function at a point that is close to x<SUB>ref</SUB>.&nbsp; That is, we wish to find the value of the function at some point x = x<SUB>ref</SUB> + <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">&#916;</SPAN>x, where <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">&#916;</SPAN>x is small (compared to x).</SPAN></P>
+                </UL>
+                <P><SPAN STYLE="font-size: medium;"></SPAN>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="241" WIDTH="236" SRC="EX1_II_0105.gif" BORDER="0" ALT="EX1_II_0105" TITLE="EX1_II_0105"></TD>
+                        </TR>
+                    </TABLE>
+                    <UL>
+                        <P><SPAN STYLE="font-size: medium;">Note:&nbsp; The case of small angles...</SPAN></P>
+                    </UL>
+                    <P>&nbsp;</P>
+                    <H1>Example 1.4</H1>
+                    <P><SPAN STYLE="font-size: medium;">Two identical small balls of charge <B><SPAN STYLE="font-weight: bold;">Q</SPAN></B> and mass <B><SPAN STYLE="font-weight: bold;">m</SPAN></B> are hung from two silk threads of length <B><SPAN STYLE="font-weight: bold;">L</SPAN></B>.&nbsp; The threads are attached at a common point on the ceiling.&nbsp; The balls hang in equilibrium separated by a distance <B><SPAN STYLE="font-weight: bold;">d</SPAN></B>.&nbsp; Show that, for small charges Q and large lengths L,</SPAN></P>
+                    <P><SPAN STYLE="font-size: medium;"></SPAN>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="65" WIDTH="138" SRC="EX1_II_0202.gif" BORDER="0" ALT="EX1_II_0202" TITLE="EX1_II_0202"></TD>
+                            </TR>
+                        </TABLE>
+                        <P><SPAN STYLE="font-size: medium;"><HR ID="HRRule5" WIDTH="77%" ALIGN="CENTER" SIZE="2"></SPAN></P>
+                        <P><SPAN STYLE="font-size: medium;"></SPAN>&nbsp;</P>
+                        <UL>
+                            <H2><SPAN STYLE="font-size: medium;"><A HREF="Proof/proof.html">The Uniqueness of Power Series Expansions</A></SPAN></H2>
+                        </UL>
+                        <P><SPAN STYLE="font-size: medium;">The power series expansion of a given function is <B><SPAN STYLE="font-weight: bold;">unique</SPAN></B>.&nbsp; That is, if you use one method for finding a power-series expansion of a function, and then you use another method to find another power-series expansion of the same function, then the two series that you obtained must be identical.&nbsp; That is, they must be the same term by term.&nbsp; (The coefficient of the cubed term must be the same in the two series, for example.)&nbsp; <B><I><SPAN STYLE="font-weight: bold;">A</SPAN></I></B> power series expansion for a given function must therefore be <B><I><SPAN STYLE="font-weight: bold;">the</SPAN></I></B> power series expansion for that function!</SPAN></P>
+                        <P>&nbsp;</P>
+                        <P>&nbsp;</P>
+                        <P><B><SPAN STYLE="font-weight: bold;"></SPAN></B>&nbsp;</P>
+                        <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+                    </TD>
+                </TR>
+            </TABLE>
+        </BODY>
+        </HTML>
+         

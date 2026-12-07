@@ -1,0 +1,180 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 3.II</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="578">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="1"><IMG SRC="../../../../clearpixel.gif" WIDTH="1" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="569"><IMG SRC="../../../../clearpixel.gif" WIDTH="569" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="8"><IMG SRC="../../../../clearpixel.gif" WIDTH="8" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-3.II-Examples_NBanner.gif" BORDER="0" ALT="Lecture 3.II Examples" TITLE="Lecture 3.II Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="24"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="577" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Systems of Equations and Determinants</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2>Matrices and Systems of Equations, the Coefficient and Augmented matrices</H2>
+                    <UL>
+                        <P>By a <B><SPAN STYLE="font-weight: bold;">matrix</SPAN></B> we mean an ordered array of quantities arranged in a series of rows and columns.&nbsp; A <B><SPAN STYLE="font-weight: bold;">B x C</SPAN></B> (&#8220;B by C&#8221;) matrix is a matrix having <B><SPAN STYLE="font-weight: bold;">B</SPAN></B> complete rows and <B><SPAN STYLE="font-weight: bold;">C</SPAN></B> complete columns.</P>
+                        <P>Systems of simultaneous equations in terms of a set of unknown variables can be represented in matrix form, as shown below in a generic example of 3 equations in 3 unknowns:</P>
+                        <P><B><SPAN STYLE="font-weight: bold;">The System of Equations:</SPAN></B> </P>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center"><IMG ID="Picture9" HEIGHT="80" WIDTH="129" SRC="EX3_II_03.gif" BORDER="0" ALT="EX3_II_03" TITLE="EX3_II_03"></TD>
+                            </TR>
+                        </TABLE>
+                        <P><B><SPAN STYLE="font-weight: bold;">The Coefficient Matrix:</SPAN></B></P>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center"><IMG ID="Picture10" HEIGHT="84" WIDTH="141" SRC="EX3_II_04.gif" BORDER="0" ALT="EX3_II_04" TITLE="EX3_II_04"></TD>
+                            </TR>
+                        </TABLE>
+                        <P><B><SPAN STYLE="font-weight: bold;">The Augmented Matrix:</SPAN></B></P>
+                        <P><B><SPAN STYLE="font-weight: bold;"></SPAN>
+                            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                <TR>
+                                    <TD ALIGN="center"><IMG ID="Picture11" HEIGHT="84" WIDTH="172" SRC="EX3_II_05.gif" BORDER="0" ALT="EX3_II_05" TITLE="EX3_II_05"></TD>
+                                </TR>
+                            </TABLE>
+                            </B>
+                            <P>Such a system can be effectively solved for the unknown variables <I>x</I>, <I>y</I>, and <I>z</I> (assuming a solution exists) using <B><SPAN STYLE="font-weight: bold;">Gaussian elimination</SPAN></B>.</P>
+                        </UL>
+                    </UL>
+                    <H1>Example 3.4</H1>
+                    <P>Find the coefficient and augmented matrices corresponding to the following system of three simultaneous equations in the three unknowns <B><SPAN STYLE="font-weight: bold;">S</SPAN></B>, <B><SPAN STYLE="font-weight: bold;">T</SPAN></B>, and <B><SPAN STYLE="font-weight: bold;">R:</SPAN></B></P>
+                    <P><B><SPAN STYLE="font-weight: bold;"></SPAN>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center"><IMG ID="Picture1" HEIGHT="76" WIDTH="101" SRC="../../../../EX3_I_0102.gif" BORDER="0" ALT="EX3_I_0102" TITLE="EX3_I_0102"></TD>
+                            </TR>
+                        </TABLE>
+                        </B>
+                        <P><B><SPAN STYLE="font-weight: bold;"><HR ID="HRRule5" WIDTH="77%" ALIGN="CENTER" SIZE="2"></SPAN></B></P>
+                        <UL>
+                            <H2>Solving Systems of Equations: Row Echelon Form and Gaussian Elimination</H2>
+                            <UL>
+                                <P><B><SPAN STYLE="font-weight: bold;">Row Echelon Form</SPAN></B>:</P>
+                                <P>When a matrix is in row-echelon form it has a lower-left triangle of zero entries and a diagonal of non-zero entries.</P>
+                            </UL>
+                        </UL>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center"><IMG ID="Picture7" HEIGHT="140" WIDTH="180" SRC="EX3_II_01.gif" BORDER="0" ALT="EX3_II_01" TITLE="EX3_II_01"></TD>
+                            </TR>
+                        </TABLE>
+                        <UL>
+                            <UL>
+                                <P>An n x (n+1) (augmented) matrix can be put in row-echelon form (<I>if possible!</I>) by applying the following rules of <B><SPAN STYLE="font-weight: bold;">Gaussian Elimination </SPAN></B>(<I>not all matrices can be put in row-echelon form!</I>):</P>
+                                <LI>Any row of the matrix can be multiplied by a non-zero constant.</LI>
+                                <LI>Any two rows can be interchanged.</LI>
+                                <LI>Any row can be replaced by a <I>linear combination</I> of the rows of the matrix (as long as the linear combination includes the row being replaced).</LI>
+                                <P><SPAN STYLE="color: rgb(255,0,0);"><B><I><SPAN STYLE="font-weight: bold;">Be sure to clearly and unambiguously show the steps you are following when doing Gaussian elimination (as shown below)!</SPAN></I></B></SPAN></P>
+                            </UL>
+                        </UL>
+                        <P><B><I><SPAN STYLE="font-weight: bold;"></SPAN>
+                            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                <TR>
+                                    <TD ALIGN="center"><IMG ID="Picture8" HEIGHT="132" WIDTH="283" SRC="EX3_II_02.jpg" BORDER="0" ALT="EX3_II_02" TITLE="EX3_II_02"></TD>
+                                </TR>
+                            </TABLE>
+                            </I></B>
+                            <UL>
+                                <P><B><I><SPAN STYLE="font-weight: bold;"></SPAN></I></B>&nbsp;</P>
+                            </UL>
+                            <H1>
+                                <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                                    <TR>
+                                        <TD><A HREF="EX3_5_sol.pdf"><IMG ID="PlugIn1" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                                    </TR>
+                                </TABLE>
+                                Example 3.5</H1>
+                            <P>Consider the circuit shown.&nbsp; The circuit element values are <B><SPAN STYLE="font-weight: bold;">R = 1.0 &Omega;</SPAN></B> and &Delta;<B><SPAN STYLE="font-weight: bold;">V = 2.0 V</SPAN></B>.&nbsp; Find the values of the three branch currents <B><SPAN STYLE="font-weight: bold;">I<SUB><SPAN STYLE="font-size: auto;">1</SPAN></SUB></SPAN></B>, <B><SPAN STYLE="font-weight: bold;">I<SUB><SPAN STYLE="font-size: auto;">2</SPAN></SUB></SPAN></B>, and <B><SPAN STYLE="font-weight: bold;">I<SUB><SPAN STYLE="font-size: auto;">3</SPAN></SUB></SPAN></B>.&nbsp; </P>
+                            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                <TR>
+                                    <TD ALIGN="center"><IMG ID="Picture2" HEIGHT="227" WIDTH="419" SRC="../../../../EX3_2Circuit02.jpg" BORDER="0" ALT="EX3_2Circuit02" TITLE="EX3_2Circuit02"></TD>
+                                </TR>
+                            </TABLE>
+                            <P><HR ID="HRRule6" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                            <UL>
+                                <H2>Determinants</H2>
+                                <UL>
+                                    <ADDRESS><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: small; font-style: normal;">&#8211; Only defined for a <B><SPAN STYLE="font-weight: bold;">square </SPAN></B>matrix (n x n)</SPAN></ADDRESS><ADDRESS><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: small; font-style: normal;">&#8211; Denoted <B><SPAN STYLE="font-weight: bold;">| A |</SPAN></B> or <B><SPAN STYLE="font-weight: bold;">det(A)</SPAN></B></SPAN></ADDRESS><ADDRESS><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: small; font-style: normal;">&#8211; Element of matrix A in i<SUP><SPAN STYLE="font-size: auto;">th</SPAN></SUP> row and j<SUP><SPAN STYLE="font-size: auto;">th</SPAN></SUP> column: A<SUB><SPAN STYLE="font-size: auto;">ij</SPAN></SUB> or a<SUB><SPAN STYLE="font-size: auto;">ij</SPAN></SUB></SPAN></ADDRESS><ADDRESS><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: small; font-style: normal;">&#8211; <B><SPAN STYLE="font-weight: bold;">Minor</SPAN></B> of matrix element a<SUB><SPAN STYLE="font-size: auto;">ij</SPAN> </SUB>: <B><SPAN STYLE="font-weight: bold;">M<SUB><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: small; font-style: normal;">ij</SPAN></SUB> </SPAN></B>= det. of A with row i and column j removed</SPAN></ADDRESS><ADDRESS><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: small; font-style: normal;">&#8211; <B><SPAN STYLE="font-weight: bold;">Cofactor</SPAN></B> of a matrix element a<SUB>ij </SUB>: <B><SPAN STYLE="font-weight: bold;">cof(a<SUB><SPAN STYLE="font-size: auto;">ij</SPAN></SUB>)</SPAN></B> = (&#8211;1)<SUP><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: auto; font-style: normal;">i+j</SPAN></SUP> M<SUB><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: auto; font-style: normal;">ij</SPAN></SUB> </SPAN></ADDRESS><ADDRESS><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: small; font-style: normal;">&#8211;<SUB> </SUB>Definition of a (2x2) determinant</SPAN></ADDRESS>
+                                </UL>
+                                <H2>&nbsp;</H2>
+                                <H2>Finding Determinants: Laplace&#8217;s Development</H2>
+                            </UL>
+                            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                <TR>
+                                    <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="61" WIDTH="330" SRC="../../../../EX3_I_0202.gif" BORDER="0" ALT="EX3_I_0202" TITLE="EX3_I_0202"></TD>
+                                </TR>
+                            </TABLE>
+                            <P>&nbsp;</P>
+                            <H1>Example 3.6</H1>
+                            <P>Evaluate the determinant of the matrix <B><SPAN STYLE="font-weight: bold;">A</SPAN></B>:</P>
+                            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                <TR>
+                                    <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="84" WIDTH="144" SRC="../../../../EX3_I_0302.gif" BORDER="0" ALT="EX3_I_0302" TITLE="EX3_I_0302"></TD>
+                                </TR>
+                            </TABLE>
+                            <UL>
+                                <ADDRESS>** See page 91 in Boas for useful properties of determinants.</ADDRESS>
+                            </UL>
+                            <ADDRESS><HR ID="HRRule7" WIDTH="77%" ALIGN="CENTER" SIZE="2"></ADDRESS>
+                            <UL>
+                                <H2>Solving Systems of Equations: Cramer&#8217;s Rule</H2>
+                                <UL>
+                                    <H3><SPAN STYLE="font-weight: normal;">Let a system of simultaneous equations be represented by the augmented matrix </SPAN>A<SUB><SPAN STYLE="font-size: small;">aug</SPAN></SUB><SPAN STYLE="font-weight: normal;">, and let </SPAN>A<SUB><SPAN STYLE="font-size: small;">coef</SPAN></SUB><SPAN STYLE="font-weight: normal;"> be the corresponding coefficient matrix.&nbsp; Also, let </SPAN>A<SUB><SPAN STYLE="font-size: small;">j</SPAN></SUB><SPAN STYLE="font-weight: normal;"> be the coefficient matrix with its j<SUP><SPAN STYLE="font-size: small;">th</SPAN></SUP> column replaced by the constant column (the last column) from A</SPAN><SUB><SPAN STYLE="font-size: small;">aug</SPAN></SUB><SPAN STYLE="font-weight: normal;">.&nbsp; We define the following determinants:</SPAN></H3>
+                                </UL>
+                                <H3><SPAN STYLE="font-weight: normal;"></SPAN>
+                                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                        <TR>
+                                            <TD ALIGN="center"><IMG ID="Picture5" HEIGHT="33" WIDTH="225" SRC="../../../../EX3_I_0402.gif" BORDER="0" ALT="EX3_I_0402" TITLE="EX3_I_0402"></TD>
+                                        </TR>
+                                    </TABLE>
+                                </H3>
+                                <UL>
+                                    <H3><SPAN STYLE="font-weight: normal;">The value of the j<SUP><SPAN STYLE="font-size: auto;">th</SPAN></SUP> unknown, </SPAN>x<SUB><SPAN STYLE="font-size: small;">j</SPAN></SUB><SPAN STYLE="font-weight: normal;">, is then equal to</SPAN></H3>
+                                </UL>
+                                <H3><SPAN STYLE="font-weight: normal;"></SPAN>
+                                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                        <TR>
+                                            <TD ALIGN="center"><IMG ID="Picture6" HEIGHT="49" WIDTH="69" SRC="../../../../EX3_I_0502.gif" BORDER="0" ALT="EX3_I_0502" TITLE="EX3_I_0502"></TD>
+                                        </TR>
+                                    </TABLE>
+                                </H3>
+                                <UL>
+                                    <H3><SPAN STYLE="font-weight: normal;">(No solutions exist if D = 0.)</SPAN></H3>
+                                </UL>
+                            </UL>
+                            <H1>Example 3.7</H1>
+                            <P>Solve the system of equations from <B><SPAN STYLE="font-weight: bold;">Ex. 3.5</SPAN></B> using Cramer&#8217;s rule.&nbsp; (Get:&nbsp; D = 12, D<SUB><SPAN STYLE="font-size: auto;">1</SPAN></SUB> = 8, D<SUB><SPAN STYLE="font-size: auto;">2</SPAN></SUB> = 4, and D<SUB><SPAN STYLE="font-size: auto;">3</SPAN></SUB> = 4.)</P>
+                            <P>&nbsp;</P>
+                            <P>&nbsp;</P>
+                            <P>&nbsp;</P>
+                            <P>&nbsp;</P>
+                            <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+                        </TD>
+                    </TR>
+                </TABLE>
+            </BODY>
+            </HTML>
+             

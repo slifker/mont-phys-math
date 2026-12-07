@@ -1,0 +1,192 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 8.VI</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="580">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="3"><IMG SRC="../../../../clearpixel.gif" WIDTH="3" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="567"><IMG SRC="../../../../clearpixel.gif" WIDTH="567" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="10"><IMG SRC="../../../../clearpixel.gif" WIDTH="10" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-8.VI-Examples_NBanner.gif" BORDER="0" ALT="Lecture 8.VI Examples" TITLE="Lecture 8.VI Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="28"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="577" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Laplace Transforms</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2>Generic Integral transform</H2>
+                </UL>
+                <H1>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="60" WIDTH="269" SRC="15_I_0102.gif" BORDER="0" ALT="15_I_0102" TITLE="15_I_0102"></TD>
+                        </TR>
+                    </TABLE>
+                </H1>
+                <UL>
+                    <P>Different integral transforms are characterized by different weighting functions g(t,p) and different limits t<SUB><SPAN STYLE="font-size: auto;">1</SPAN></SUB> and t<SUB><SPAN STYLE="font-size: auto;">2</SPAN></SUB>.&nbsp; Note that the result is a function of p only.</P>
+                </UL>
+                <P><HR ID="HRRule6" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>The Laplace transform</H2>
+                </UL>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture5" HEIGHT="57" WIDTH="230" SRC="15_I_0202.gif" BORDER="0" ALT="15_I_0202" TITLE="15_I_0202"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <H2>&nbsp;</H2>
+                <H1>Example 8.17</H1>
+                <P>Evaluate</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture1" HEIGHT="33" WIDTH="60" SRC="15_I_0302.gif" BORDER="0" ALT="15_I_0302" TITLE="15_I_0302"></TD>
+                    </TR>
+                </TABLE>
+                <P>where <I>a</I> is a constant.</P>
+                <H1>Example 8.18</H1>
+                <P>Show that the Laplace transform is a linear operator.</P>
+                <UL>
+                    <ADDRESS><A HREF="Ex8_18_Soln/ex8_18_soln.html">Solution</A></ADDRESS>
+                </UL>
+                <H1>Example 8.19</H1>
+                <P>Evaluate the following Laplace transforms, where <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#969;</SPAN> is a constant.</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="30" WIDTH="288" SRC="15_I_0402.gif" BORDER="0" ALT="15_I_0402" TITLE="15_I_0402"></TD>
+                    </TR>
+                </TABLE>
+                <H1>Example 8.20</H1>
+                <P>The <B><SPAN STYLE="font-weight: bold;">unit step function</SPAN></B>, also called the <B><SPAN STYLE="font-weight: bold;">Heaviside function</SPAN></B>, is defined such that</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture6" HEIGHT="57" WIDTH="185" SRC="15_I_0502.gif" BORDER="0" ALT="15_I_0502" TITLE="15_I_0502"></TD>
+                    </TR>
+                </TABLE>
+                <P>Find</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture7" HEIGHT="30" WIDTH="108" SRC="15_I_0602.gif" BORDER="0" ALT="15_I_0602" TITLE="15_I_0602"></TD>
+                    </TR>
+                </TABLE>
+                <H1>Example 8.21</H1>
+                <P>Evaluate</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture8" HEIGHT="57" WIDTH="180" SRC="15_I_0702.gif" BORDER="0" ALT="15_I_0702" TITLE="15_I_0702"></TD>
+                    </TR>
+                </TABLE>
+                <H1>Example 8.22</H1>
+                <P>Evaluate</P>
+                <UL>
+                    <ADDRESS>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture9" HEIGHT="30" WIDTH="86" SRC="15_I_0802.gif" BORDER="0" ALT="15_I_0802" TITLE="15_I_0802"></TD>
+                        </TR>
+                    </TABLE>
+                    <A HREF="Ex8_22_Soln/ex8_22_soln.html">Solution</A></ADDRESS>
+                </UL>
+                <P>&nbsp;</P>
+                <UL>
+                    <H2>General Relation</H2>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture10" HEIGHT="57" WIDTH="560" SRC="15_I_0903.gif" BORDER="0" ALT="15_I_0903" TITLE="15_I_0903"></TD>
+                    </TR>
+                </TABLE>
+                <P><HR ID="HRRule5" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>Inverse Laplace Transforms</H2>
+                </UL>
+                <H2>&nbsp;</H2>
+                <H3>Summary of Laplace transforms</H3>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center">
+                            <TABLE ID="Table1" BORDER="1" CELLSPACING="2" CELLPADDING="2" WIDTH="545" STYLE="height: 101px;">
+                                <TR STYLE="height: 28px;">
+                                    <TD WIDTH="82" ID="Cell1">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture11" HEIGHT="28" WIDTH="36" SRC="15_I_1002.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="15_I_1002" TITLE="15_I_1002"></P>
+                                    </TD>
+                                    <TD WIDTH="137" ID="Cell2">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture13" HEIGHT="24" WIDTH="24" SRC="15_I_1202.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="15_I_1202" TITLE="15_I_1202"></P>
+                                    </TD>
+                                    <TD WIDTH="94" ID="Cell3">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture15" HEIGHT="28" WIDTH="64" SRC="15_I_1402.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="15_I_1402" TITLE="15_I_1402"></P>
+                                    </TD>
+                                    <TD WIDTH="96" ID="Cell4">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture17" HEIGHT="28" WIDTH="61" SRC="15_I_1602.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="15_I_1602" TITLE="15_I_1602"></P>
+                                    </TD>
+                                    <TD WIDTH="92" ID="Cell5">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture19" HEIGHT="28" WIDTH="68" SRC="15_I_1802.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="15_I_1802" TITLE="15_I_1802"></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 53px;">
+                                    <TD ID="Cell6">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture12" HEIGHT="30" WIDTH="72" SRC="15_I_1102.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="15_I_1102" TITLE="15_I_1102"></P>
+                                    </TD>
+                                    <TD ID="Cell7">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture14" HEIGHT="50" WIDTH="108" SRC="15_I_1302.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="15_I_1302" TITLE="15_I_1302"></P>
+                                    </TD>
+                                    <TD ID="Cell8">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture16" HEIGHT="50" WIDTH="62" SRC="15_I_1502.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="15_I_1502" TITLE="15_I_1502"></P>
+                                    </TD>
+                                    <TD ID="Cell9">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture18" HEIGHT="50" WIDTH="62" SRC="15_I_1702.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="15_I_1702" TITLE="15_I_1702"></P>
+                                    </TD>
+                                    <TD ID="Cell10">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture20" HEIGHT="53" WIDTH="37" SRC="15_I_1902.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="15_I_1902" TITLE="15_I_1902"></P>
+                                    </TD>
+                                </TR>
+                            </TABLE>
+                        </TD>
+                    </TR>
+                </TABLE>
+                <P>&nbsp;</P>
+                <H1>Example 8.23</H1>
+                <P>Evaluate</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture21" HEIGHT="57" WIDTH="96" SRC="15_I_2002.gif" BORDER="0" ALT="15_I_2002" TITLE="15_I_2002"></TD>
+                    </TR>
+                </TABLE>
+                <H1>Example 8.24</H1>
+                <P>Evaluate</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture22" HEIGHT="57" WIDTH="104" SRC="15_I_2102.gif" BORDER="0" ALT="15_I_2102" TITLE="15_I_2102"></TD>
+                    </TR>
+                </TABLE>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P><B><SPAN STYLE="font-weight: bold;"></SPAN></B>&nbsp;</P>
+                <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+            </TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

@@ -1,0 +1,201 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 24.2 Solution</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<!-- DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" -->
+<META CONTENT="NetObjects Fusion 5.0.1 for Windows" NAME="Generator">
+<SCRIPT>
+<!--
+function F_loadRollover(){} function F_roll(){}
+//-->
+</SCRIPT>
+<SCRIPT SRC="../../../../../rollover.js" LANGUAGE="JavaScript1.2"></SCRIPT>
+
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../../site.css">
+<STYLE TYPE="text/css">
+:link {
+	color: rgb(0,0,0);
+}:visited {
+	color: rgb(153,0,51);
+}:active {
+	color: rgb(0,0,0);
+}BODY {
+	color: rgb(0,0,0);
+}</STYLE>
+</HEAD>
+<BODY STYLE="background-color: rgb(255,255,255); margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="582">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="13"></TD>
+            <TD WIDTH="12"><IMG SRC="../../../../../clearpixel.gif" WIDTH="12" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" WIDTH="570"><IMG ID="Banner2" HEIGHT="40" WIDTH="570" SRC="../../../../../Solution-to-Example-24.2_NBanner.gif" BORDER="0" ALT="Solution to Example 24.2" TITLE="Solution to Example 24.2"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" HEIGHT="12"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" WIDTH="582" ID="Text18319" CLASS="TextObject">
+                <P><A NAME="top"></A><SPAN STYLE="color: rgb(0,51,255);">Apply reverse design to the circuit shown below to find the truth table representing the inputs and output of the circuit.</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture1" HEIGHT="120" WIDTH="516" SRC="a_Fig24.08_1.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P STYLE="text-align: left;"><SPAN STYLE="color: rgb(0,51,153);">We have labeled several intermediate points between the inputs and the output in the circuit diagram with the letters <I>P, Q, R</I> and <I>S</I>.&nbsp; The output of the circuit is labeled <I>Y</I>.</SPAN></P>
+                <P STYLE="text-align: left;"><SPAN STYLE="color: rgb(0,51,153);">We first note from the circuit diagram following from the input point <I>A </I>to the label <I>P</I> that <I>P = NOT A</I>.&nbsp; Following the circuit diagram further, we see that the intermediate result <I>Q</I> is then <I>Q =&nbsp; P + B. </I>The point <I>R</I> is then seen to be <I>NOT Q</I>, and <I>S</I> is <I>A + R</I>.&nbsp; Finally, we get that <I>Y = S * Q</I>.</SPAN></P>
+                <P STYLE="text-align: left;"><SPAN STYLE="color: rgb(0,51,153);">Summarizing, we have the following:</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture8" HEIGHT="144" WIDTH="318" SRC="Eq24_11.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P STYLE="text-align: left;"><SPAN STYLE="color: rgb(0,51,153);">Let&#8217;s build a truth table for this circuit, including the intermediate points <I>P, Q, R</I> and <I>S</I>.&nbsp; We&#8217;ll&nbsp; discuss the first row in detail, and then simply write out the full table. Make sure you can explain or duplicate <I>all</I> of the rows in the truth table below!</SPAN></P>
+                <P STYLE="text-align: left;"><B><SPAN STYLE="font-size: medium; color: rgb(0,51,255); font-weight: bold;">First row in the truth table:</SPAN></B></P>
+                <P STYLE="text-align: left;"><SPAN STYLE="color: rgb(0,51,153);">We pick the inputs of the first row in our truth table to be <I>A = 0</I> and <I>B = 0</I>.&nbsp; Then <I>P = NOT A = 1</I> and <I>Q = P + B = 1 + 0 = 1</I>.&nbsp; We then get that <I>R = NOT Q = 0</I> so that <I>S = A + R = 0 +&nbsp; 0 = 0</I>.&nbsp; We therefore finally that the output for row one is <I>Y = S * Q = 0 * 1 = 0</I>.&nbsp; </SPAN></P>
+                <P STYLE="text-align: left;"><I><SPAN STYLE="color: rgb(0,51,153);">Do you follow that?</SPAN></I></P>
+                <P STYLE="text-align: left;"><SPAN STYLE="color: rgb(0,51,153);">Go back through the reasoning one step at a time if you have trouble seeing how we did this. If&nbsp; you understand how we got this, then you should be able to go ahead and fill out the rest of the truth table for the other possible combinations of <I>A</I> and <I>B</I>.&nbsp; (The order of the rows doesn&#8217;t&nbsp; matter, but it&#8217;s a good idea to always have some logical order to the input values in your various rows.&nbsp; This can help ensure that you do not miss a row in your truth table. It is also a good idea to check the <I>expected</I> value for the number of rows. Since we have two input variables and&nbsp; each variable can take on two possible values, we expect to have <I>values<SUP> variables</SUP> = 2<SUP>2</SUP> = 4</I> rows in our truth table.)</SPAN></P>
+                <P STYLE="text-align: left;"><SPAN STYLE="color: rgb(0,51,153);">The truth table for the circuit shown above is then found to be the following. (The intermediate-step columns have been shaded darker to make reading the table easier.) Do you see&nbsp; an alternate way of expressing the output in terms of <I>A </I>and <I>B</I>?&nbsp; (The answer is given below the table.)</SPAN></P>
+                <P STYLE="text-align: left;"><SPAN STYLE="color: rgb(0,51,153);">&nbsp;</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center">
+                            <TABLE ID="Table1" BORDER="4" CELLSPACING="3" CELLPADDING="3" WIDTH="95">
+                                <TR STYLE="height: 24px;">
+                                    <TD WIDTH="26" STYLE="background-color: rgb(255,255,204);" ID="Text18327">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="color: rgb(0,51,153); font-weight: bold;">A</SPAN></B></P>
+                                    </TD>
+                                    <TD WIDTH="26" STYLE="background-color: rgb(255,255,204);" ID="Text18329">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="color: rgb(0,51,153); font-weight: bold;">B</SPAN></B></P>
+                                    </TD>
+                                    <TD WIDTH="59" STYLE="background-color: rgb(204,204,153);" ID="Text18331">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture3" HEIGHT="21" WIDTH="44" SRC="Eq24_12.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="">&nbsp;</P>
+                                    </TD>
+                                    <TD WIDTH="83" STYLE="background-color: rgb(204,204,153);" ID="Text18333">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture4" HEIGHT="18" WIDTH="69" SRC="Eq24_13.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="">&nbsp;</P>
+                                    </TD>
+                                    <TD WIDTH="72" STYLE="background-color: rgb(204,204,153);" ID="Text18335">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture5" HEIGHT="24" WIDTH="48" SRC="Eq24_14.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT=""></P>
+                                    </TD>
+                                    <TD WIDTH="78" STYLE="background-color: rgb(204,204,153);" ID="Text18337">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture6" HEIGHT="16" WIDTH="69" SRC="Eq24_15.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="">&nbsp;</P>
+                                    </TD>
+                                    <TD WIDTH="121" STYLE="background-color: rgb(255,255,204);" ID="Text18339">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture7" HEIGHT="18" WIDTH="65" SRC="Eq24_16.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="">&nbsp;</P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18341">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18343">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18345">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18347">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18349">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18351">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18353">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18355">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18357">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18359">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18361">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18363">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18365">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18367">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18369">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18371">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18373">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18375">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18377">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18379">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18381">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18383">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18385">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18387">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18389">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18391">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(204,204,153);" ID="Text18393">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD STYLE="background-color: rgb(255,255,204);" ID="Text18395">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                            </TABLE>
+                        </TD>
+                    </TR>
+                </TABLE>
+                <P STYLE="text-align: left;"><SPAN STYLE="color: rgb(0,51,153);">&nbsp;</SPAN></P>
+                <P STYLE="text-align: left;"><SPAN STYLE="color: rgb(0,51,153);">Examination of the output column in the table above shows that the output <I>Y</I> is equivalent to the <I>conjunction</I> of the two inputs <I>A</I> and <I>B</I>:&nbsp; <I>Y = A * B</I>.</SPAN></P>
+                <P STYLE="text-align: left; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">&nbsp;&nbsp;</SPAN></P>
+            </TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

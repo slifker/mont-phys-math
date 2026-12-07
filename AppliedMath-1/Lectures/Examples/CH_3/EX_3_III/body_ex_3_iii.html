@@ -1,0 +1,206 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 3.III</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="578">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="2"><IMG SRC="../../../../clearpixel.gif" WIDTH="2" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="568"><IMG SRC="../../../../clearpixel.gif" WIDTH="568" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="8"><IMG SRC="../../../../clearpixel.gif" WIDTH="8" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-3.III-Examples_NBanner.gif" BORDER="0" ALT="Lecture 3.III Examples" TITLE="Lecture 3.III Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="24"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="576" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: right;">Properties of Matrices</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2>Matrix Arithmetic and Manipulation</H2>
+                </UL>
+                <P>Consider the three matrices:</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture7" HEIGHT="84" WIDTH="425" SRC="../../../../EX3_III_0102.gif" BORDER="0" ALT="EX3_III_0102" TITLE="EX3_III_0102"></TD>
+                    </TR>
+                </TABLE>
+                <H3>1) Multiplication by a Scalar:&nbsp; 2A</H3>
+                <H3>2) Addition:&nbsp;&nbsp; A + B</H3>
+                <H3>3) Matrix Multiplication:&nbsp;&nbsp; D = AC&nbsp;&nbsp;&nbsp;&nbsp; E = CA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </H3>
+                <H3>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture12" HEIGHT="34" WIDTH="296" SRC="EX3_III_06.gif" BORDER="0" ALT="EX3_III_06" TITLE="EX3_III_06"></TD>
+                        </TR>
+                    </TABLE>
+                </H3>
+                <H3>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture13" HEIGHT="84" WIDTH="457" SRC="EX3_III_07.gif" BORDER="0" ALT="EX3_III_07" TITLE="EX3_III_07"></TD>
+                        </TR>
+                    </TABLE>
+                </H3>
+                <H3>&nbsp;&nbsp;&nbsp; For square matrices R and S:&nbsp; Commutator [R,S]</H3>
+                <H3>4) The Associative Law:&nbsp;&nbsp;&nbsp; F(GH) = (FG)H</H3>
+                <H3>&nbsp;&nbsp;&nbsp; The Distributive Law:&nbsp;&nbsp; F(G+H) = FG + FH</H3>
+                <H3 STYLE="text-align: center;"><I><SPAN STYLE="color: rgb(204,0,0);">Remember that the order of multiplication is important for matrices!</SPAN></I></H3>
+                <H3>5) The Identity Matrix, I&nbsp;&nbsp; (Boas:&nbsp; The Unit Matrix, U)</H3>
+                <UL>
+                    <P>The identity matrix is a <B><SPAN STYLE="font-weight: bold;">square</SPAN></B> matrix of the appropriate size having 1&#8217;s along its diagonal and 0&#8217;s everywhere else.</P>
+                    <P>For <B><SPAN STYLE="font-weight: bold;">any </SPAN></B>matrix A:&nbsp;&nbsp;&nbsp;&nbsp; </P>
+                    <H3 STYLE="text-align: center;">IA = A <SPAN STYLE="font-weight: normal;">&nbsp; and&nbsp; </SPAN> AI = A</H3>
+                    <P>For a <B><SPAN STYLE="font-weight: bold;">square </SPAN></B>matrix A:&nbsp;&nbsp;&nbsp;&nbsp; </P>
+                </UL>
+                <H3 STYLE="text-align: center;">IA = AI = A</H3>
+                <H3>6) Transpose of a Matrix:&nbsp;&nbsp;&nbsp; A<SUP><SPAN STYLE="font-size: auto;">T</SPAN></SUP> </H3>
+                <H3>7) Adjoint of a Matrix:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; adj(A) = [A*]<SUP><SPAN STYLE="font-size: auto;">T</SPAN></SUP> </H3>
+                <H3>8) Inverse of a Matrix A:&nbsp; A<SUP><SPAN STYLE="font-size: medium;">-1</SPAN></SUP>&nbsp;&nbsp;&nbsp; </H3>
+                <UL>
+                    <P STYLE="text-align: left;">&#8211; The matrix A must be a <B><SPAN STYLE="font-weight: bold;">square</SPAN></B> matrix.</P>
+                    <P STYLE="text-align: left;">&#8211; The inverse need not exist.</P>
+                    <H3 STYLE="text-align: center;">AA<SUP><SPAN STYLE="font-size: medium;">-1</SPAN></SUP> = A<SUP><SPAN STYLE="font-size: medium;">-1</SPAN></SUP>A = I</H3>
+                </UL>
+                <H2><HR ID="HRRule5" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H2>
+                <UL>
+                    <H2>Finding the Inverse of a Matrix</H2>
+                </UL>
+                <P>Consider the system of simultaneous equations for the branch currents <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">1</SPAN></SUB>, <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">2</SPAN></SUB>, and <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">3</SPAN></SUB> in a circuit that we solved previously in Example 3.5:</P>
+                <P STYLE="text-align: center;">2<SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">1</SPAN></SUB> + 2<SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">2</SPAN></SUB> + 0<SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">3</SPAN></SUB> = 2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0<SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">1</SPAN></SUB> &#8211; 2<SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">2</SPAN></SUB> + 2<SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">3</SPAN></SUB> = 0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">1</SPAN></SUB> &#8211; <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">2</SPAN></SUB> &#8211; <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">3</SPAN></SUB> = 0</P>
+                <P>which results in the coefficient (square) matrix:</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture8" HEIGHT="84" WIDTH="137" SRC="EX3_III_0202.gif" BORDER="0" ALT="EX3_III_0202" TITLE="EX3_III_0202"></TD>
+                    </TR>
+                </TABLE>
+                <UL>
+                    <H2>Symbolic Solution</H2>
+                </UL>
+                <H3>Method I: Row Reduction</H3>
+                <P><SPAN STYLE="font-size: medium;">Append the identity matrix to the end of A, then row-reduce until the left-end (square) matrix is the identity matrix.&nbsp; The right (square) matrix is </SPAN>
+                    <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                        <TR>
+                            <TD><A HREF="EX3_III_11.pdf"><IMG ID="PlugIn4" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                        </TR>
+                    </TABLE>
+                    then the desired inverse.
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture9" HEIGHT="225" WIDTH="562" SRC="EX3_III_0302.gif" BORDER="0" ALT="EX3_III_0302" TITLE="EX3_III_0302"></TD>
+                        </TR>
+                    </TABLE>
+                    <H3>Method II: Cofactors</H3>
+                    <P><SPAN STYLE="font-size: medium;">Let <B><SPAN STYLE="font-weight: bold;">B</SPAN></B> be the matrix of cofactors of the elements of <B><SPAN STYLE="font-weight: bold;">A</SPAN></B>:&nbsp; </SPAN></P>
+                    <P STYLE="text-align: center;"><SPAN STYLE="font-size: medium;"><B><SPAN STYLE="font-weight: bold;">b<SUB><SPAN STYLE="font-size: auto;">ij</SPAN></SUB> = cof(a<SUB><SPAN STYLE="font-size: auto;">ij</SPAN></SUB>) = (&#8211;1)<SUP><SPAN STYLE="font-size: auto;">i+j</SPAN> </SUP>M<SUB><SPAN STYLE="font-size: auto;">ij</SPAN></SUB></SPAN></B>.&nbsp; </SPAN></P>
+                    <P><SPAN STYLE="font-size: medium;">Then</SPAN></P>
+                    <P><SPAN STYLE="font-size: medium;"></SPAN>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center"><IMG ID="Picture14" HEIGHT="56" WIDTH="80" SRC="EX3_III_08.gif" BORDER="0" ALT="EX3_III_08" TITLE="EX3_III_08"></TD>
+                            </TR>
+                        </TABLE>
+                        <P><SPAN STYLE="font-size: medium;"></SPAN>
+                            <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                                <TR>
+                                    <TD><A HREF="EX3_III_12.pdf"><IMG ID="PlugIn5" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                                </TR>
+                            </TABLE>
+                            For the matrix A given above, the minors are given by:
+                            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                <TR>
+                                    <TD ALIGN="left"><IMG ID="Picture10" HEIGHT="406" WIDTH="526" SRC="EX3_III_0404.gif" BORDER="0" ALT="EX3_III_0404" TITLE="EX3_III_0404"></TD>
+                                </TR>
+                            </TABLE>
+                            <P><SPAN STYLE="font-size: medium;"></SPAN>&nbsp;</P>
+                            <P><SPAN STYLE="font-size: medium;"></SPAN><HR ID="HRRule7" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                            <P>&nbsp;</P>
+                            <UL>
+                                <H2>Linear Operators</H2>
+                            </UL>
+                            <P>The operator/function <B><SPAN STYLE="font-weight: bold;">F(x)</SPAN></B> is a <B><SPAN STYLE="font-weight: bold;">linear operator <SPAN STYLE="font-weight: normal;">or</SPAN> function</SPAN></B> if</P>
+                            <UL>
+                                <P>(i) <B><SPAN STYLE="font-weight: bold;">F(ax) = a F(x)</SPAN></B></P>
+                            </UL>
+                            <P><B><SPAN STYLE="font-weight: bold;"><U>and</U></SPAN></B></P>
+                            <UL>
+                                <P>(ii) <B><SPAN STYLE="font-weight: bold;">F(x+y) = F(x) + F(y).</SPAN></B></P>
+                            </UL>
+                            <P>If either of these is not true, then the operator/function is <I>not</I> linear!</P>
+                            <P>&nbsp;</P>
+                            <H1>Example 3.8</H1>
+                            <P>(a) Consider the operator that takes its argument (scalar or vector), squares it, and adds 3:&nbsp; </P>
+                            <P STYLE="text-align: center;"><SPAN STYLE="font-size: large;"><B><SPAN STYLE="font-weight: bold;">O(A) = A<SUP>2</SUP> + 3</SPAN></B>.&nbsp; </SPAN></P>
+                            <P>Is this a linear operator?</P>
+                            <P>(b) Is the differential operator O(f) = d<SUP><SPAN STYLE="font-size: auto;">2</SPAN></SUP>f/dx<SUP><SPAN STYLE="font-size: auto;">2</SPAN></SUP> a linear operator?</P>
+                            <P>(c) An example of an operator in matrix form is a transformation matrix.&nbsp; Write out the transformation equation in matrix form corresponding to an operator that takes a 3-D vector and transforms it to a vector that is 3 times the original.&nbsp; Is this matrix operator a linear operator?</P>
+                            <P>&nbsp;</P>
+                            <P><HR ID="HRRule8" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                            <P>&nbsp;</P>
+                            <UL>
+                                <P>Note that multiplying by a matrix is a linear operation since, for matrices R, A, and B and scalars a and b,</P>
+                            </UL>
+                            <P STYLE="text-align: center;">R(aA + bB) = aRA + bRB.</P>
+                            <UL>
+                                <P STYLE="text-align: left;">Note that this single condition covers both conditions (i) and (ii) listed above for linearity.</P>
+                            </UL>
+                            <P>&nbsp;</P>
+                            <P><HR ID="HRRule6" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                            <P><SPAN STYLE="font-size: medium;"></SPAN>&nbsp;</P>
+                            <UL>
+                                <H2>The Rotation Matrix</H2>
+                            </UL>
+                            <P>For a counter-clockwise rotation of a coordinate system about the z-axis by an angle &theta;, we denote the rotation matrix by R:&nbsp; <B><SPAN STYLE="font-weight: bold;">R<SUB><SPAN STYLE="font-size: auto;">z</SPAN></SUB>(&theta;) = R</SPAN></B>.&nbsp; Then, a vector <B><SPAN STYLE="font-weight: bold;">r</SPAN></B> seen in the unrotated coordinate system is transformed to the vector <B><SPAN STYLE="font-weight: bold;">r&#8217;</SPAN></B>&nbsp; as seen in the rotated coordinate system according to:
+                                <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                                    <TR>
+                                        <TD><A HREF="EX3_III_10.pdf"><IMG ID="PlugIn3" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                                    </TR>
+                                </TABLE>
+                                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                    <TR>
+                                        <TD ALIGN="center"><IMG ID="Picture11" HEIGHT="110" WIDTH="240" SRC="../../../../EX3_III_0502.gif" BORDER="0" ALT="EX3_III_0502" TITLE="EX3_III_0502"></TD>
+                                    </TR>
+                                </TABLE>
+                                <P>&nbsp;</P>
+                                <H3>9) Orthogonal Matrix:&nbsp; A<SUP><SPAN STYLE="font-size: medium;">T</SPAN></SUP>A = I&nbsp; </H3>
+                                <UL>
+                                    <UL>
+                                        <P>A matrix A is an <B><SPAN STYLE="font-weight: bold;">orthogonal matrix</SPAN></B> if its transpose is its own inverse.&nbsp; That is, A is an orthogonal if <B><SPAN STYLE="font-weight: bold;">A<SUP><SPAN STYLE="font-size: auto;">T</SPAN></SUP>A = <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN></SPAN></B>.</P>
+                                        <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                                            <TR>
+                                                <TD><A HREF="EX3_III_09.pdf"><IMG ID="PlugIn2" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                                            </TR>
+                                        </TABLE>
+                                        &#8211; All rotation matrices are orthogonal matrices.
+                                    </UL>
+                                </UL>
+                                <H3>10) Unitary Matrix:&nbsp; adj(A)A = I&nbsp; </H3>
+                                <UL>
+                                    <UL>
+                                        <P>A matrix A is a <B><SPAN STYLE="font-weight: bold;">unitary matrix</SPAN></B> if its adjoint (that is, its conjugate transpose) is its own inverse.&nbsp; That is, A is an unitary if <B><SPAN STYLE="font-weight: bold;">adj(A)A = <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN></SPAN></B>.</P>
+                                    </UL>
+                                </UL>
+                                <P>&nbsp;</P>
+                                <P>&nbsp;</P>
+                                <H1 STYLE="margin-bottom: 0px;">&nbsp;</H1>
+                            </TD>
+                        </TR>
+                    </TABLE>
+                </BODY>
+                </HTML>
+                 

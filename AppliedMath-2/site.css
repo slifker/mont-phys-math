@@ -1,0 +1,41 @@
+/* CSS definition file containing site wide stylesheets */
+
+H2 {
+	font-family: Arial, Helvetica, Geneva, Sans-serif;
+ 	font-size: medium;
+ 	color: rgb(0,51,153);
+ 	font-weight: normal;
+ 	font-style: normal;
+ 	font-variant: small-caps
+}
+
+P {
+	font-family: Arial,  Helvetica,  Geneva,  Sans-serif;
+ 	font-size: medium;
+ 	color: rgb(0,51,153)
+}
+
+H4 {
+	font-size: medium;
+ 	color: rgb(0,51,153)
+}
+
+H1 {
+	font-family: Arial,  Helvetica,  Geneva,  Sans-serif;
+ 	font-size: large;
+ 	color: rgb(0,51,153)
+}
+
+LI {
+	font-family: Arial,  Helvetica,  Geneva,  Sans-serif;
+ 	font-size: small;
+ 	color: rgb(0,51,153);
+ 	list-style-type: decimal;
+ 	margin-top: 2pt;
+ 	margin-bottom: 2pt
+}
+
+H3 {
+	font-size: large;
+ 	color: rgb(0,51,153)
+}

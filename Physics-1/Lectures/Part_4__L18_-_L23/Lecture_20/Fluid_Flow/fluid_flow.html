@@ -1,0 +1,125 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<title>Fluid Flow</title>
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<meta name="Generator" content="NetObjects Fusion 11 for Windows">
+<!-- DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" -->
+<!--  Mirrored from capone.mtsu.edu/phys2010/Lectures/Part_4__L18_-_L23/Lecture_20/Fluid_Flow/body_fluid_flow.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 11 May 2016 13:37:00 GMT  Added by HTTrack  -->
+<!--  /Added by HTTrack  -->
+<META CONTENT="NetObjects Fusion 8 for Windows" NAME="Generator">
+<!--  DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"  -->
+<META CONTENT="V. J. Montemayor" NAME="Author">
+<META CONTENT="NetObjects Fusion 5.0 for Windows" NAME="Generator">
+<SCRIPT SRC="https://physics.germantownacademy.org/GA-Physics-1/rollover.js" TYPE="text/javascript">
+</SCRIPT>
+<LINK REL="STYLESHEET" HREF="https://physics.germantownacademy.org/GA-Physics-1/fusion.css" TYPE="text/css">
+<LINK REL="STYLESHEET" HREF="https://physics.germantownacademy.org/GA-Physics-1/style.css" TYPE="text/css">
+<LINK REL="STYLESHEET" HREF="https://physics.germantownacademy.org/GA-Physics-1/site.css" TYPE="text/css">
+<STYLE TYPE="text/css">
+:link {
+	color: rgb(102,0,0);
+}:visited {
+	color: rgb(153,102,0);
+}BODY {
+	color: rgb(51,51,51);
+}</STYLE>
+
+<script type="text/javascript">
+<!--
+function F_loadRollover(){} function F_roll(){}
+//-->
+</script>
+<script type="text/javascript" src="../../../../assets/rollover.js">
+</script>
+<link rel="stylesheet" type="text/css" href="../../../../html/fusion.css">
+<link rel="stylesheet" type="text/css" href="../../../../html/style.css">
+<link rel="stylesheet" type="text/css" href="../../../../html/site.css">
+</head>
+<body STYLE="background-color: rgb(255,255,255); background-image: url('https://physics.germantownacademy.org/GA-Physics-1/Lectures/Part_4__L18_-_L23/Background.html'); margin: 2px 0px 0px 2px;" style="margin: 0px;">
+ <table cellpadding="0" cellspacing="0" border="0" width="910">
+  <tr valign="top" align="left">
+   <td>
+    <table border="0" cellspacing="0" cellpadding="0" width="132">
+     <tr valign="top" align="left">
+      <td height="110" width="12"><img src="../../../../assets/images/autogen/clearpixel.gif" width="12" height="1" border="0" alt=""></td>
+      <td></td>
+     </tr>
+     <tr valign="top" align="left">
+      <td height="456"></td>
+      <td width="120">
+       <table id="NavigationBar2" border="0" cellspacing="0" cellpadding="0" width="120">
+        <tr valign="top" align="left">
+         <td width="120" height="57"><a href="../../../../index.html" class="nof-navButtonAnchor" onmouseover="F_loadRollover('NavigationButton9','',0);F_roll('NavigationButton9',1)" onmouseout="F_roll('NavigationButton9',0)"><img id="NavigationButton9" name="NavigationButton9" height="57" width="120" src="../../../../assets/images/autogen/Home_Np_Regular_1.gif" onmouseover="F_loadRollover(this,'Home_NRp_Rollover_1.gif',0)" border="0" alt="Home" title="Home"></a></td>
+        </tr>
+        <tr valign="top" align="left">
+         <td width="120" height="57"><a href="fluid_flow.html" class="nof-navButtonAnchor" onmouseover="F_loadRollover('NavigationButton10','',0);F_roll('NavigationButton10',1)" onmouseout="F_roll('NavigationButton10',0)"><img id="NavigationButton10" name="NavigationButton10" height="57" width="120" src="../../../../assets/images/autogen/Fluid-Flow_Hp_Highlighted_1.gif" onmouseover="F_loadRollover(this,'Fluid-Flow_HRp_Rollover_1.gif',0)" border="0" alt="Fluid Flow" title="Fluid Flow"></a></td>
+        </tr>
+        <tr valign="top" align="left">
+         <td width="120" height="57"><a href="../Continuity/continuity.html" class="nof-navButtonAnchor" onmouseover="F_loadRollover('NavigationButton11','',0);F_roll('NavigationButton11',1)" onmouseout="F_roll('NavigationButton11',0)"><img id="NavigationButton11" name="NavigationButton11" height="57" width="120" src="../../../../assets/images/autogen/Continuity_Np_Regular_1.gif" onmouseover="F_loadRollover(this,'Continuity_NRp_Rollover_1.gif',0)" border="0" alt="Continuity" title="Continuity"></a></td>
+        </tr>
+        <tr valign="top" align="left">
+         <td width="120" height="57"><a href="../Example_20_1/example_21_1.html" class="nof-navButtonAnchor" onmouseover="F_loadRollover('NavigationButton12','',0);F_roll('NavigationButton12',1)" onmouseout="F_roll('NavigationButton12',0)"><img id="NavigationButton12" name="NavigationButton12" height="57" width="120" src="../../../../assets/images/autogen/Example-21.1_Np_Regular_1.gif" onmouseover="F_loadRollover(this,'Example-21.1_NRp_Rollover_1.gif',0)" border="0" alt="Example 21.1" title="Example 21.1"></a></td>
+        </tr>
+        <tr valign="top" align="left">
+         <td width="120" height="57"><a href="../Bernoulli/bernoulli.html" class="nof-navButtonAnchor" onmouseover="F_loadRollover('NavigationButton13','',0);F_roll('NavigationButton13',1)" onmouseout="F_roll('NavigationButton13',0)"><img id="NavigationButton13" name="NavigationButton13" height="57" width="120" src="../../../../assets/images/autogen/Bernoulli_Np_Regular_1.gif" onmouseover="F_loadRollover(this,'Bernoulli_NRp_Rollover_1.gif',0)" border="0" alt="Bernoulli" title="Bernoulli"></a></td>
+        </tr>
+        <tr valign="top" align="left">
+         <td width="120" height="57"><a href="../Example_20_2/example_21_2.html" class="nof-navButtonAnchor" onmouseover="F_loadRollover('NavigationButton14','',0);F_roll('NavigationButton14',1)" onmouseout="F_roll('NavigationButton14',0)"><img id="NavigationButton14" name="NavigationButton14" height="57" width="120" src="../../../../assets/images/autogen/Example-21.2_Np_Regular_1.gif" onmouseover="F_loadRollover(this,'Example-21.2_NRp_Rollover_1.gif',0)" border="0" alt="Example 21.2" title="Example 21.2"></a></td>
+        </tr>
+        <tr valign="top" align="left">
+         <td width="120" height="57"><a href="../Example_20_3/example_21_3.html" class="nof-navButtonAnchor" onmouseover="F_loadRollover('NavigationButton15','',0);F_roll('NavigationButton15',1)" onmouseout="F_roll('NavigationButton15',0)"><img id="NavigationButton15" name="NavigationButton15" height="57" width="120" src="../../../../assets/images/autogen/Example-21.3_Np_Regular_1.gif" onmouseover="F_loadRollover(this,'Example-21.3_NRp_Rollover_1.gif',0)" border="0" alt="Example 21.3" title="Example 21.3"></a></td>
+        </tr>
+        <tr valign="top" align="left">
+         <td width="120" height="57"><a href="../Homework_20/homework_21.html" class="nof-navButtonAnchor" onmouseover="F_loadRollover('NavigationButton16','',0);F_roll('NavigationButton16',1)" onmouseout="F_roll('NavigationButton16',0)"><img id="NavigationButton16" name="NavigationButton16" height="57" width="120" src="../../../../assets/images/autogen/Homework-21_Np_Regular_1.gif" onmouseover="F_loadRollover(this,'Homework-21_NRp_Rollover_1.gif',0)" border="0" alt="Homework 21" title="Homework 21"></a></td>
+        </tr>
+       </table>
+      </td>
+     </tr>
+    </table>
+   </td>
+   <td>
+    <table border="0" cellspacing="0" cellpadding="0" width="778">
+     <tr valign="top" align="left">
+      <td height="10" width="18"><img src="../../../../assets/images/autogen/clearpixel.gif" width="18" height="1" border="0" alt=""></td>
+      <td width="16"><img src="../../../../assets/images/autogen/clearpixel.gif" width="16" height="1" border="0" alt=""></td>
+      <td width="677"><img src="../../../../assets/images/autogen/clearpixel.gif" width="677" height="1" border="0" alt=""></td>
+      <td width="67"><img src="../../../../assets/images/autogen/clearpixel.gif" width="67" height="1" border="0" alt=""></td>
+     </tr>
+     <tr valign="top" align="left">
+      <td height="100"></td>
+      <td colspan="3" width="760"><img id="Banner1" height="100" width="760" src="../../../../assets/images/autogen/Assumptions-in-our-Discussion-Nbanner.gif" border="0" alt="Assumptions in our Discussion of Fluid Flow" title="Assumptions in our Discussion of Fluid Flow"></td>
+     </tr>
+     <tr valign="top" align="left">
+      <td colspan="4" height="25"></td>
+     </tr>
+     <tr valign="top" align="left">
+      <td colspan="2"></td>
+      <td width="677" id="Text11761" class="TextObject">
+       <p><a name="top"></a>As mentioned in the introduction to this lecture, we will be studying fluid flow under certain strict conditions.&nbsp; That is, we will only be studying fluid flow which displays&nbsp; certain restrictive characteristics. These characteristics are listed below, followed by a short discussion of the consequences of these restrictions.</p>
+       <p><i><u>Laminar Flow vs. Turbulent Flow:</u></i></p>
+       <p>A fluid is said to display <b><i><span style="font-weight: bold;">laminar flow</span></i></b> (or <i>steady flow</i>) if, at any point in the liquid, the velocity of the flow is always the&nbsp; same.&nbsp; That is, let&#8217;s say that we put a small drop of ink into a flowing liquid at a certain point, and then watch the direction of the ink drop&#8217;s velocity in the fluid.&nbsp; Some time later, we put another drop of ink at the same point in the fluid. The velocity of the drop will be the <i>same</i> as before if the flow is laminar flow.&nbsp; If the fluid flow is <i>not</i> laminar, then we say the flow is <b><i><span style="font-weight: bold;">turbulent flow</span></i></b> (or <i>nonsteady flow</i>). We shall only deal with <i>laminar flow</i> in this course. (We can qualitatively think of laminar flow as a <i>smooth</i> fluid flow....)</p>
+       <p><i><u>Compressible vs. Incompressible Fluids:</u></i></p>
+       <p>A fluid is said to be <b><i><span style="font-weight: bold;">compressible</span></i></b> if its density increases as its pressure is increased. (That is, more mass of the liquid can be squeezed into a given amount of volume.) In general, <i>all</i> fluids are compressible.&nbsp; To a good approximation, however, we may treat many liquids, including water, or sometimes even gasses (at <i>not-too-high speeds!</i>), as <i>incompressible fluids</i> over an ordinary range of pressures.&nbsp; In this case, the density of the fluid (or gas) may be treated as a <i>constant</i>.&nbsp;&nbsp; Unless specified otherwise, we shall assume in this course that all fluids are <b><i><span style="font-weight: bold;">incompressible</span></i></b>.</p>
+       <p><i><u>Rotational vs. Irrotational Fluid Flow:</u></i></p>
+       <p>A fluid is said to undergo a <b><i><span style="font-weight: bold;">rotational flow</span></i></b> if a small paddle wheel would rotate when placed in the flow.&nbsp; If the paddle wheel would <i>not</i> rotate, then the flow is said to be <b><i><span style="font-weight: bold;">irrotational</span></i></b>.&nbsp; We shall <i>(of course!)</i> deal only with <i>irrotational</i> fluid flow in this course.</p>
+       <p>&nbsp;</p>
+       <p><hr id="HRRule1" width="71%" align="center" size="2"></p>
+       <p>&nbsp;</p>
+       <p><b><span style="font-weight: bold;">Some Results of the Above Simplifications</span></b></p>
+       <p><i><u>Streamlines</u></i>:&nbsp; Due to the assumption of working with <i>laminar flow</i>, we&nbsp; can put a drop of ink into a flowing liquid and follow it as far as we want.&nbsp; For laminar flow, this path would be exactly the same for <i>any</i> drop of ink placed at the same position within that fluid. This path is called a <b><i><span style="font-weight: bold;">streamline</span></i></b>.&nbsp; Note that no two streamlines can ever cross paths.&nbsp; <i>(Can you see why not?)</i></p>
+       <p><i><u>Tubes of Flow</u></i>:&nbsp; A bundle (or <i>group</i>) of streamlines is called a <b><i><span style="font-weight: bold;">tube of flow</span></i></b> .&nbsp; This tube of flow acts exactly as if there were a pipe within the liquid: no liquid can flow into or out of a tube of flow for a fluid undergoing laminar flow, whether or not a pipe is present! <i>(Why not?)</i> It will therefore make no difference if we are speaking of fluid flowing within a pipe, or flowing in a river, as long as the flow is laminar.</p>
+       <p>&nbsp;</p>
+       <p>&nbsp;</p>
+       <p style="margin-bottom: 0px;">&nbsp;</p>
+      </td>
+      <td></td>
+     </tr>
+    </table>
+   </td>
+  </tr>
+ </table>
+</body>
+</html>
+ 

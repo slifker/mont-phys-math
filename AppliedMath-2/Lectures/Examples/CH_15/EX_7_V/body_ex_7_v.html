@@ -1,0 +1,280 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 7.V</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="604">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="4"><IMG SRC="../../../../clearpixel.gif" WIDTH="4" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="566"><IMG SRC="../../../../clearpixel.gif" WIDTH="566" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="34"><IMG SRC="../../../../clearpixel.gif" WIDTH="34" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-7.V-Examples_NBanner.gif" BORDER="0" ALT="Lecture 7.V Examples" TITLE="Lecture 7.V Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="28"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="600" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Fourier Transforms and Convolution:</H1>
+                <H1 STYLE="text-align: center;">An Application to Stellar Spectroscopy</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2>Recall: The Fourier Transform and Inverse Fourier Transform</H2>
+                </UL>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="57" WIDTH="306" SRC="../15_III_0202.gif" BORDER="0" ALT="15_III_0202" TITLE="15_III_0202"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="57" WIDTH="325" SRC="../15_III_0302.gif" BORDER="0" ALT="15_III_0302" TITLE="15_III_0302"></TD>
+                    </TR>
+                </TABLE>
+                <UL>
+                    <H2>The Convolution Integral </H2>
+                </UL>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture9" HEIGHT="57" WIDTH="248" SRC="15_V_0102.gif" BORDER="0" ALT="15_V_0102" TITLE="15_V_0102"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <UL>
+                    <H2>&#8220;Die Faltung&#8221;</H2>
+                </UL>
+                <H1>&nbsp;</H1>
+                <H1>Example 7.7</H1>
+                <P>Discuss, compute, and plot the convolution <B><SPAN STYLE="font-weight: bold;">h(x) = f(x)<B><SUB><SPAN STYLE="font-size: large; font-weight: bold;">*</SPAN></SUB></B>g(x)</SPAN></B> for the functions f(x) and g(x) given below.</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture10" HEIGHT="382" WIDTH="330" SRC="15_V_0205.jpg" BORDER="0" ALT="15_V_0205" TITLE="15_V_0205"></TD>
+                    </TR>
+                </TABLE>
+                <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                    <TR>
+                        <TD><A HREF="Convolution_Example.pdf"><IMG ID="PlugIn1" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                    </TR>
+                </TABLE>
+                <H2>&nbsp;</H2>
+                <H2><HR ID="HRRule5" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H2>
+                <H2>&nbsp;</H2>
+                <UL>
+                    <H3>Important Properties of Convolution</H3>
+                    <UL>
+                        <LI><SPAN STYLE="font-size: medium;">f(x)<SUB><SPAN STYLE="font-size: large;">*</SPAN></SUB>g(x) = g(x)<SUB><SPAN STYLE="font-size: large;">*</SPAN></SUB>f(x)</SPAN></LI>
+                        <LI><SPAN STYLE="font-size: medium;">convolution tends to smooth out f(x)</SPAN></LI>
+                        <LI><SPAN STYLE="font-size: medium;">convolution tends to spread out f(x)</SPAN></LI>
+                    </UL>
+                </UL>
+                <P>&nbsp;</P>
+                <P><HR ID="HRRule8" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <P STYLE="text-align: center;"><SPAN STYLE="font-size: medium; color: rgb(0,128,0);">Unless noted otherwise, figures in the remaining portion of this web page are taken from the book, <B><SPAN STYLE="font-weight: bold;">The Observation and Analysis of Stellar Photospheres</SPAN></B>, by David F. Gray (John Wiley &amp; Sons, 1976).</SPAN></P>
+                <P><HR ID="HRRule9" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <H2>&nbsp;</H2>
+                <UL>
+                    <H2>Some Relevant/Important Fourier Transforms</H2>
+                    <P><B><SPAN STYLE="font-size: large; color: rgb(255,0,0); font-weight: bold;">1. The &#8220;Box&#8221; function</SPAN></B></P>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture13" HEIGHT="60" WIDTH="444" SRC="15_V_05.gif" BORDER="0" ALT="15_V_05" TITLE="15_V_05"></TD>
+                    </TR>
+                </TABLE>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture16" HEIGHT="86" WIDTH="550" SRC="7_V-Fig02.gif" BORDER="0" ALT="7_V-Fig02" TITLE="7_V-Fig02"></TD>
+                    </TR>
+                </TABLE>
+                <P>&nbsp;</P>
+                <UL>
+                    <P><B><SPAN STYLE="font-size: large; color: rgb(255,0,0); font-weight: bold;">2. The Gaussian function</SPAN></B></P>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture17" HEIGHT="101" WIDTH="550" SRC="7_V-Fig03.gif" BORDER="0" ALT="7_V-Fig03" TITLE="7_V-Fig03"></TD>
+                    </TR>
+                </TABLE>
+                <P>&nbsp;</P>
+                <UL>
+                    <P><B><SPAN STYLE="font-size: large; color: rgb(255,0,0); font-weight: bold;">3. The Shah function</SPAN></B></P>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture14" HEIGHT="52" WIDTH="444" SRC="15_V_06.gif" BORDER="0" ALT="15_V_06" TITLE="15_V_06"></TD>
+                    </TR>
+                </TABLE>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture18" HEIGHT="84" WIDTH="550" SRC="7_V-Fig04.gif" BORDER="0" ALT="7_V-Fig04" TITLE="7_V-Fig04"></TD>
+                    </TR>
+                </TABLE>
+                <P>&nbsp;</P>
+                <P><HR ID="HRRule10" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <P STYLE="text-align: left;"><SPAN STYLE="font-size: large; color: rgb(0,128,0);"><B><SPAN STYLE="font-weight: bold;">Important Note:&nbsp; </SPAN></B>In general, as f(x) gets more confined, F(<SPAN STYLE="font-family: Symbol,serif;">s</SPAN>) gets more spread out (and <I>vice versa</I>).&nbsp; </SPAN></P>
+                </UL>
+                <P><HR ID="HRRule7" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <P>&nbsp;</P>
+                <UL>
+                    <H2>
+                        <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                            <TR>
+                                <TD><A HREF="Convolution_Theorem.pdf"><IMG ID="PlugIn2" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                            </TR>
+                        </TABLE>
+                        The Convolution Theorem</H2>
+                </UL>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture11" HEIGHT="50" WIDTH="280" SRC="15_V_0303.gif" BORDER="0" ALT="15_V_0303" TITLE="15_V_0303"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture12" HEIGHT="50" WIDTH="292" SRC="15_V_0403.gif" BORDER="0" ALT="15_V_0403" TITLE="15_V_0403"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <UL>
+                    <H2>Also:</H2>
+                </UL>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture25" HEIGHT="32" WIDTH="277" SRC="15_V_07.gif" BORDER="0" ALT="15_V_07" TITLE="15_V_07"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture26" HEIGHT="32" WIDTH="293" SRC="15_V_08.gif" BORDER="0" ALT="15_V_08" TITLE="15_V_08"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <H2>&nbsp;</H2>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture15" HEIGHT="525" WIDTH="550" SRC="7_V-Fig01.gif" BORDER="0" ALT="7_V-Fig01" TITLE="7_V-Fig01"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <H2>&nbsp;</H2>
+                <H2><HR ID="HRRule6" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H2>
+                <P>&nbsp;</P>
+                <UL>
+                    <H2>Data Sampling and Data Windows</H2>
+                    <P><SPAN STYLE="font-size: medium;">Stellar Spectra</SPAN></P>
+                </UL>
+                <P><A HREF="http://cas.sdss.org/dr7/en/proj/basic/spectraltypes/stellarspectra.asp"></A>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture27" HEIGHT="259" WIDTH="600" SRC="Blackbody1.jpg" BORDER="0" ALT="Blackbody1" TITLE="Blackbody1"></TD>
+                        </TR>
+                    </TABLE>
+                    <A HREF="http://cas.sdss.org/dr7/en/proj/basic/spectraltypes/stellarspectra.asp"></A>
+                    <P STYLE="text-align: center;"><SPAN STYLE="font-size: auto;">http://cas.sdss.org/dr7/en/proj/basic/spectraltypes/stellarspectra.asp </SPAN></P>
+                    <P>&nbsp;</P>
+                    <UL>
+                        <P><SPAN STYLE="font-size: medium;">Zooming in on some absorption lines...</SPAN></P>
+                    </UL>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture28" HEIGHT="243" WIDTH="490" SRC="Stellar_Spectrum.jpg" BORDER="0" ALT="Stellar_Spectrum" TITLE="Stellar_Spectrum"></TD>
+                        </TR>
+                    </TABLE>
+                    <P STYLE="text-align: center;"><SPAN STYLE="font-size: auto;">http://www.atnf.csiro.au/outreach/education/senior/astrophysics/spectra_astro_types.html </SPAN></P>
+                    <UL>
+                        <P><B><SPAN STYLE="font-weight: bold;">PROBLEM:</SPAN></B></P>
+                        <P>When we use ccd&#8217;s to measure the spectrum of a star, we are really getting a finite sampling of the spectrum over a finite range of wavelengths.&nbsp; This is equivalent to the product of the actual spectrum, F(<SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#955;</SPAN>), with the Shah function, <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#1064;</SPAN>(<SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#955;</SPAN>), with a box function, B(<SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#955;</SPAN>).&nbsp; (The figure below does not show the box function...)</P>
+                        <P>&nbsp;</P>
+                    </UL>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture19" HEIGHT="396" WIDTH="250" SRC="7_V-Fig05.gif" BORDER="0" ALT="7_V-Fig05" TITLE="7_V-Fig05"></TD>
+                        </TR>
+                    </TABLE>
+                    <P>&nbsp;</P>
+                    <UL>
+                        <P><B><SPAN STYLE="font-size: medium; color: rgb(255,0,0); font-weight: bold;">Our problem is, how can we reconstruct the true spectrum of the star in the vicinity of an absorption line when the light has been collected by a telescope, shone through a diffraction grating, and detected by a finite 1-D ccd array?</SPAN></B></P>
+                    </UL>
+                    <P>&nbsp;</P>
+                    <UL>
+                        <H2>Aliasing and the Nyquist Frequency</H2>
+                    </UL>
+                    <H2>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center"><IMG ID="Picture20" HEIGHT="370" WIDTH="550" SRC="7_V-Fig06.gif" BORDER="0" ALT="7_V-Fig06" TITLE="7_V-Fig06"></TD>
+                            </TR>
+                        </TABLE>
+                    </H2>
+                    <H2>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center"><IMG ID="Picture21" HEIGHT="349" WIDTH="550" SRC="7_V-Fig07.gif" BORDER="0" ALT="7_V-Fig07" TITLE="7_V-Fig07"></TD>
+                            </TR>
+                        </TABLE>
+                    </H2>
+                    <H2>&nbsp;</H2>
+                    <UL>
+                        <H3>Note that additional complications can arise if B(&#955;) is not wide enough, so the wings of the sinc-function can introduce additional aliasing.</H3>
+                    </UL>
+                    <H3><HR ID="HRRule11" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H3>
+                    <H3>&nbsp;</H3>
+                    <UL>
+                        <H2>Other Effects on Spectra</H2>
+                        <P><SPAN STYLE="font-size: large;">1. Instrument profile</SPAN></P>
+                    </UL>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture22" HEIGHT="406" WIDTH="350" SRC="7_V-Fig08.gif" BORDER="0" ALT="7_V-Fig08" TITLE="7_V-Fig08"></TD>
+                        </TR>
+                    </TABLE>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture23" HEIGHT="498" WIDTH="350" SRC="7_V-Fig09.gif" BORDER="0" ALT="7_V-Fig09" TITLE="7_V-Fig09"></TD>
+                        </TR>
+                    </TABLE>
+                    <P>&nbsp;</P>
+                    <UL>
+                        <P><SPAN STYLE="font-size: large;">2. Finite lifetime of atomic excited states (&#8220;length&#8221; of photon)</SPAN></P>
+                    </UL>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture24" HEIGHT="323" WIDTH="400" SRC="7_V-Fig10.gif" BORDER="0" ALT="7_V-Fig10" TITLE="7_V-Fig10"></TD>
+                        </TR>
+                    </TABLE>
+                    <P>&nbsp;</P>
+                    <P>&nbsp;</P>
+                    <P>&nbsp;</P>
+                    <P>&nbsp;</P>
+                    <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+                </TD>
+            </TR>
+        </TABLE>
+    </BODY>
+    </HTML>
+     

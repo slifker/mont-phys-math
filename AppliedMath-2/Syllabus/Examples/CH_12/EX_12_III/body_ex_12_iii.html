@@ -1,0 +1,138 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 12.III</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="579">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="2"><IMG SRC="../../../../clearpixel.gif" WIDTH="2" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="568"><IMG SRC="../../../../clearpixel.gif" WIDTH="568" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="9"><IMG SRC="../../../../clearpixel.gif" WIDTH="9" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-12.III-Examples_NBanner.gif" BORDER="0" ALT="Lecture 12.III Examples" TITLE="Lecture 12.III Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="26"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="577" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">The Generating Function for Legendre Polynomials</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2>Recall:&nbsp; The Legendre Polynomials</H2>
+                </UL>
+                <P STYLE="text-align: center;"><SPAN STYLE="font-size: medium;"></SPAN>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture5" HEIGHT="38" WIDTH="353" SRC="../../../../12_III_14.gif" BORDER="0" ALT="12_III_14" TITLE="12_III_14"></TD>
+                        </TR>
+                    </TABLE>
+                    <UL>
+                        <H2>Consider the Function:</H2>
+                    </UL>
+                    <H1>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center"><IMG ID="Picture1" HEIGHT="42" WIDTH="322" SRC="../../../../12_III_01.gif" BORDER="0" ALT="12_III_01" TITLE="12_III_01"></TD>
+                            </TR>
+                        </TABLE>
+                    </H1>
+                    <UL>
+                        <UL>
+                            <P>- expand in powers of h...</P>
+                            <P>&nbsp;</P>
+                        </UL>
+                    </UL>
+                    <H1>Example 12.2</H1>
+                    <P>Consider a point charge <B><SPAN STYLE="font-weight: bold;">Q</SPAN></B> located at the position <B><SPAN STYLE="font-weight: bold;">r&#8217;</SPAN></B> (the <I>source point</I>).&nbsp; Find an expression for the electrostatic potential <B><SPAN STYLE="font-weight: bold;">V(r)</SPAN></B> at the point P located at the position <B><SPAN STYLE="font-weight: bold;">r</SPAN></B> (the <I>field point</I>).&nbsp; </P>
+                    <P><HR ID="HRRule10" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                    <UL>
+                        <H2>The Determination of Legendre Polynomials</H2>
+                        <UL>
+                            <P STYLE="font-size: medium;">1. Rodrigues&#8217; Formula</P>
+                        </UL>
+                    </UL>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture2" HEIGHT="57" WIDTH="200" SRC="../../../../12_III_02.gif" BORDER="0" ALT="12_III_02" TITLE="12_III_02"></TD>
+                        </TR>
+                    </TABLE>
+                    <H1>Example 12.3</H1>
+                    <P>Use Rodrigues&#8217; formula to find the equation for <B><SPAN STYLE="font-weight: bold;">P<SUB><SPAN STYLE="font-size: auto;">2</SPAN></SUB>(x)</SPAN></B>.</P>
+                    <P><HR ID="HRRule13" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                    <UL>
+                        <UL>
+                            <UL>
+                                <P STYLE="font-size: medium;">a. 
+                                    <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                                        <TR>
+                                            <TD><A HREF="CH12_III-Leibniz.pdf"><IMG ID="PlugIn2" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                                        </TR>
+                                    </TABLE>
+                                    Leibniz&#8217; Rule
+                                </UL>
+                            </UL>
+                        </UL>
+                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                            <TR>
+                                <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="76" WIDTH="290" SRC="../../../../12_III_03.gif" BORDER="0" ALT="12_III_03" TITLE="12_III_03"></TD>
+                            </TR>
+                        </TABLE>
+                        <UL>
+                            <UL>
+                                <P>Leibniz&#8217; Rule saves us time when:</P>
+                                <UL>
+                                    <P>i. high-order derivatives of one of the functions in the product are easy to evaluate (like e<SUP><SPAN STYLE="font-size: auto;">2x</SPAN></SUP>);</P>
+                                    <P>ii. the derivatives of the other function in the product become zero after a certain point.</P>
+                                </UL>
+                                <P>Try working out d<SUP><SPAN STYLE="font-size: auto;">8</SPAN></SUP>(x<SUP><SPAN STYLE="font-size: auto;">2</SPAN><B><SPAN STYLE="font-weight: bold;">.</SPAN></B></SUP>e<SUP><SPAN STYLE="font-size: auto;">2x</SPAN></SUP>)/dx<SUP><SPAN STYLE="font-size: auto;">8</SPAN></SUP>.</P>
+                            </UL>
+                        </UL>
+                        <P><HR ID="HRRule12" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                        <UL>
+                            <UL>
+                                <P STYLE="font-size: medium;">2. 
+                                    <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                                        <TR>
+                                            <TD><A HREF="CH12_III-Recursion.pdf"><IMG ID="PlugIn4" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                                        </TR>
+                                    </TABLE>
+                                    A Recursion Relation&nbsp; 
+                                    <P>Many recursion relations exist for the Legendre polynomials.&nbsp; We shall derive one of them...</P>
+                                </UL>
+                            </UL>
+                            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                <TR>
+                                    <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="28" WIDTH="242" SRC="../../../../12_III_04.gif" BORDER="0" ALT="12_III_04" TITLE="12_III_04"></TD>
+                                </TR>
+                            </TABLE>
+                            <UL>
+                                <UL>
+                                    <P>(See Eq. 5.8a on p. 570 in Boas.)</P>
+                                </UL>
+                            </UL>
+                            <P>&nbsp;</P>
+                            <P>&nbsp;</P>
+                            <P>&nbsp;</P>
+                            <P>&nbsp;</P>
+                            <P>&nbsp;</P>
+                            <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+                        </TD>
+                    </TR>
+                </TABLE>
+            </BODY>
+            </HTML>
+             

@@ -1,0 +1,116 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 8.I</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="577">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8"></TD>
+            <TD WIDTH="7"><IMG SRC="../../../../clearpixel.gif" WIDTH="7" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-8.I-Examples_NBanner.gif" BORDER="0" ALT="Lecture 8.I Examples" TITLE="Lecture 8.I Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" HEIGHT="24"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" WIDTH="577" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Introduction to Differential Equations</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <H2>Some Definitions</H2>
+                <H3><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: medium;"><SPAN STYLE="font-weight: normal;">A</SPAN> <SPAN STYLE="color: rgb(51,153,0);">Differential Equation (DE)</SPAN> <SPAN STYLE="font-weight: normal;">is an equation involving derivatives of an unknown function with respect to one or more independent variables.&nbsp; If there is only <I>one</I> independent variable, then the equation is said to be an </SPAN>Ordinary Differential Equation (ODE)<SPAN STYLE="font-weight: normal;">.&nbsp; The </SPAN>order<SPAN STYLE="font-weight: normal;"> of the DE is the order of the highest-order derivative in the DE.</SPAN></SPAN></H3>
+                <H3><SPAN STYLE="font-weight: normal;"><HR ID="HRRule14" WIDTH="77%" ALIGN="CENTER" SIZE="2"></SPAN></H3>
+                <UL>
+                    <H2>Linear Differential Equations (LDE)</H2>
+                    <P>In general, an <B><SPAN STYLE="color: rgb(51,153,0); font-weight: bold;">N<SUP><SPAN STYLE="font-size: auto;">th</SPAN></SUP>-order linear differential equation</SPAN></B> has the generic form:</P>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture14" HEIGHT="50" WIDTH="420" SRC="EX8_I_03.gif" BORDER="0" ALT="EX8_I_03" TITLE="EX8_I_03"></TD>
+                    </TR>
+                </TABLE>
+                <UL>
+                    <P>or, more concisely,</P>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture15" HEIGHT="57" WIDTH="164" SRC="EX8_I_04.gif" BORDER="0" ALT="EX8_I_04" TITLE="EX8_I_04"></TD>
+                    </TR>
+                </TABLE>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture12" HEIGHT="56" WIDTH="337" SRC="NonLinearDETerms.gif" BORDER="0" ALT="NonLinearDETerms" TITLE="NonLinearDETerms"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture13" HEIGHT="50" WIDTH="296" SRC="LinearDETerms.gif" BORDER="0" ALT="LinearDETerms" TITLE="LinearDETerms"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <H3><SPAN STYLE="font-family: Arial,Helvetica,Geneva,Sans-serif; font-size: medium;"><SPAN STYLE="font-weight: normal;">By a </SPAN><SPAN STYLE="color: rgb(51,153,0);">solution</SPAN><SPAN STYLE="font-weight: normal;"> to a DE we mean a function which, when substituted back into the DE, yields an identity.&nbsp; The </SPAN><SPAN STYLE="color: rgb(51,153,0);">general solution<SPAN STYLE="font-weight: normal;"> </SPAN></SPAN><SPAN STYLE="font-weight: normal;">to an N<SUP>th</SUP>-order LDE contains </SPAN>N<SPAN STYLE="font-weight: normal;"> independent, arbitrary constants of integration.&nbsp; A </SPAN><SPAN STYLE="color: rgb(51,153,0);">particular solution</SPAN><SPAN STYLE="font-weight: normal;"> to a DE is the general solution evaluated for particular values of its arbitrary constants.&nbsp; These values for the constants are determined by applying boundary conditions (BC&#8217;s) that pertain to the DE, usually obtained from an analysis of the physical system being modeled by the DE.</SPAN></SPAN></H3>
+                <H1>Example 8.1&nbsp;&nbsp;&nbsp; <SPAN STYLE="font-weight: normal;">(Boas #8.1.4)</SPAN></H1>
+                <P>An object is dropped from rest and has a vertically downward acceleration whose magnitude&nbsp; is given by <B><SPAN STYLE="font-weight: bold;">a = g e<SUP><SPAN STYLE="font-size: auto;">&#8211;kt</SPAN></SUP></SPAN></B>, where <B><SPAN STYLE="font-weight: bold;">k</SPAN></B> is a (real) positive constant and <B><SPAN STYLE="font-weight: bold;">g</SPAN></B> is the acceleration due to gravity at the earth&#8217;s surface.&nbsp; Let the positive-y direction point vertically downward, and let y = 0 be at the release point at t = 0.</P>
+                <UL>
+                    <P>(a) Find the <B><SPAN STYLE="font-weight: bold;">general solution</SPAN></B> for the distance fallen as a function of time, y(t).</P>
+                    <P>(b) Evaluate the general solution at the appropriate BCs (or &#8220;initial conditions&#8221;) in order to find the <B><SPAN STYLE="font-weight: bold;">particular solution</SPAN></B> for the distance fallen by the object described above as a function of time.</P>
+                    <P>(c) Comment on limiting behavior of your answer, and physically describe the system being modeled.</P>
+                </UL>
+                <P><HR ID="HRRule15" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>Separable Differential Equations</H2>
+                    <P>A separable DE is a DE that can be written with all of the dependent variables on one side of the equation, and all independent variables on the other side.&nbsp; In this case, the solution to the DE may be obtained directly if the two sides of the equation can be integrated, as in the previous example.</P>
+                </UL>
+                <H1>Example 8.2&nbsp;&nbsp; Intensity of Radiation through a Plane-Parallel Stellar Atmosphere</H1>
+                <P>Discuss the variation in the intensity of radiation as it passes through a stellar atmosphere assuming a plane-parallel model for the atmosphere.</P>
+                <P>Starting Point:&nbsp; Consider a differential slab of stellar atmosphere of thickness <B><SPAN STYLE="font-weight: bold;">dz</SPAN></B> at the position <B><SPAN STYLE="font-weight: bold;">z</SPAN></B> above the reference position z = 0.&nbsp; Let <SPAN STYLE="font-size: medium;"><B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-weight: bold;">&#961;</SPAN></B>(z)</SPAN> be the density of the atmosphere at that position, and let <B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN>(z)</SPAN></B> be the intensity of radiation incident on the slab.&nbsp; Let <B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">o</SPAN></SUB></SPAN></B> be the intensity of radiation at the reference position z = 0 within the atmosphere.&nbsp; Find an expression for <B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN>(z)</SPAN></B> for z &gt; 0.</P>
+                <P><HR ID="HRRule16" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>Recall:&nbsp; The Total Differential</H2>
+                </UL>
+                <H1>Example 8.3</H1>
+                <P>Find <B><SPAN STYLE="font-weight: bold;">dF</SPAN></B> if</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture10" HEIGHT="30" WIDTH="205" SRC="../../../../EX8_I_0102.gif" BORDER="0" ALT="EX8_I_0102" TITLE="EX8_I_0102"></TD>
+                    </TR>
+                </TABLE>
+                <P><HR ID="HRRule17" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>Exact Differentials</H2>
+                </UL>
+                <H1>Example 8.4</H1>
+                <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                    <TR>
+                        <TD><A HREF="EX8_4_SOL.pdf"><IMG ID="PlugIn1" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                    </TR>
+                </TABLE>
+                Find the general solution to the differential equation
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture11" HEIGHT="48" WIDTH="206" SRC="../../../../EX8_I_0202.gif" BORDER="0" ALT="EX8_I_0202" TITLE="EX8_I_0202"></TD>
+                    </TR>
+                </TABLE>
+                <P>&nbsp;</P>
+                <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+            </TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

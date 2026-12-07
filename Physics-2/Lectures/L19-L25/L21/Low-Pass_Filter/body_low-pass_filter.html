@@ -1,0 +1,90 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>Low-Pass Filter</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<!-- DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" -->
+<META CONTENT="NetObjects Fusion 5.0.1 for Windows" NAME="Generator">
+<SCRIPT>
+<!--
+function F_loadRollover(){} function F_roll(){}
+//-->
+</SCRIPT>
+<SCRIPT SRC="../../../../rollover.js" LANGUAGE="JavaScript1.2"></SCRIPT>
+
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+<STYLE TYPE="text/css">
+:link {
+	color: rgb(0,0,0);
+}:visited {
+	color: rgb(153,0,51);
+}:active {
+	color: rgb(0,0,0);
+}BODY {
+	color: rgb(0,0,0);
+}</STYLE>
+</HEAD>
+<BODY STYLE="background-color: rgb(255,255,255); margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="570">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="10" WIDTH="568"><IMG SRC="../../../../clearpixel.gif" WIDTH="568" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="2"><IMG SRC="../../../../clearpixel.gif" WIDTH="2" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner2" HEIGHT="40" WIDTH="570" SRC="../../../../The-Low-Pass-Filter_NBanner.gif" BORDER="0" ALT="The Low-Pass Filter" TITLE="The Low-Pass Filter"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" HEIGHT="15"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD WIDTH="568" ID="Text16184" CLASS="TextObject">
+                <P><SPAN STYLE="color: rgb(0,51,153);"><A NAME="top"></A>Once again, let&#8217;s examine the behavior of the result of our efforts.&nbsp; In the previous example we obtained the following result for the gain in a series circuit with the output voltage taken across the capacitor:</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture1" HEIGHT="74" WIDTH="334" SRC="a_Eq21_17.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">We again wish to investigate the behavior of the gain as the frequency varies from <I>zero</I> to <I>infinity</I>.&nbsp; As before, the <I>plus</I> sign in the denominator tells us that nothing strange will happen, so we will&nbsp; have a smooth transition from the limit at </SPAN><I><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN></I><SPAN STYLE="color: rgb(0,51,153);"><I> = 0</I> to the limit at infinite values of </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);">.&nbsp; </SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">As </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> approaches <I>zero</I>, the denominator approaches <I>infinity</I> exactly as was argued previously&nbsp; (indeed, it&#8217;s the <I>same</I> denominator!).&nbsp; However, in this case the <I>numerator</I> also has a term with </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);">, so we must be careful of its behavior, too.&nbsp; Since we have an </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> in the <I>denominator</I> of the <I>numerator</I> (are you still with me?), it follows that the numerator also approaches <I>infinity</I> as </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> approaches <I>zero</I>.&nbsp; We thus have <I>infinity divided by infinity </I>in the limit as </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> approaches <I>zero</I>, which translates into <I>trouble</I>!&nbsp; We can&#8217;t evaluate this without looking more closely at what&#8217;s going&nbsp; on.&nbsp; (We didn&#8217;t have this problem with the previous circuit since we didn&#8217;t end up with this annoying </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);">-term in the numerator!) Let&#8217;s be more careful in examining the limits.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Again, as </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> approaches <I>zero</I>, the second term in the denominator approaches <I>infinity</I>.&nbsp; But let&#8217;s&nbsp; not put in the <I>infinity</I> just yet. Certainly it should be clear (<I>at least if you <U>think</U> about it, it will be clear...!</I>) that as </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> approaches <I>zero</I> the second term in the denominator of Eq. (21.15) will&nbsp; become <I>much</I> larger than the first term, and will therefore dominate the value of the denominator. (For example, let&#8217;s say that <I>R = 100 k</I></SPAN><I><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">W</SPAN></I><SPAN STYLE="color: rgb(0,51,153);">, a pretty big resistance, so that <I>R<SUP>2</SUP> = 1 x 10<SUP>10</SUP></I></SPAN><I><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">W</SPAN></I><SPAN STYLE="color: rgb(0,51,153);"><I><SUP>2</SUP></I>.&nbsp; If&nbsp; the second term becomes, say, <I>1 x 10<SUP>30</SUP></I></SPAN><I><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">W</SPAN></I><SPAN STYLE="color: rgb(0,51,153);"><I><SUP>2</SUP></I> [they both must have the <I>same </I>units!], then the first&nbsp; term plus the second term is pretty much just <I>1 x 10<SUP>30</SUP></I></SPAN><I><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">W</SPAN></I><SPAN STYLE="color: rgb(0,51,153);"><I><SUP>2</SUP></I> , which is just the second term....)&nbsp;&nbsp; Therefore, as </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> approaches <I>zero</I>, the term under the square root just becomes approximately <I>1/(</I></SPAN><I><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN></I><SPAN STYLE="color: rgb(0,51,153);"><I><SUP>2</SUP>C<SUP>2</SUP></I>), so that the denominator becomes <I>1/(</I></SPAN><I><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN></I><SPAN STYLE="color: rgb(0,51,153);"><I>C)</I>.&nbsp; Since this is exactly the same as the&nbsp; numerator, we get that the limit as </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> approaches <I>zero</I> is just <I>1</I>!&nbsp; (<I>Warning:</I> This is <I>not</I> the way <I>infinity divided by infinity</I> always works out! You have to be very careful to examine the limits&nbsp; as we have done here!) We can therefore write that</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture2" HEIGHT="68" WIDTH="366" SRC="a_Eq21_18.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Now that we are (<I>finally!</I>) done with the first limit, let&#8217;s look at the second. (Don&#8217;t worry&#8211;this one will be <I>easy</I>!&nbsp; See if you can do it on your own before reading ahead....)&nbsp; </SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">As the value of </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> becomes <I>infinite</I>, the term <I>1/(</I></SPAN><I><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN></I><SPAN STYLE="color: rgb(0,51,153);"><I>C)</I> becomes <I>zero</I>.&nbsp; This means that the fraction in Eq. (21.15) simply becomes <I>zero</I> divided by <I>R</I>, which is <I>zero</I>.&nbsp; Therefore,</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture6" HEIGHT="64" WIDTH="433" SRC="Eq21_19.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Thus, the <I>low</I> frequencies are <I>passed </I>by this circuit (<I>G = 1</I>), and the <I>high</I> frequencies are <I>attenuated</I> (<I>G = 0</I>). This circuit is therefore called a <B><I><SPAN STYLE="font-weight: bold;">low-pass filter</SPAN></I></B>.&nbsp; A <B><I><SPAN STYLE="font-weight: bold;">gain-curve</SPAN></I></B> showing a graph of the gain <I>G</I> as a function of the log of the frequency, <I>log(f)</I>, is shown below.&nbsp; Note again the <I>pass</I>, <I>transition</I>, and <I>attenuation regions</I>.</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture5" HEIGHT="205" WIDTH="254" SRC="a_Fig21.04.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P STYLE="text-align: center;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">Figure 21.4</SPAN></B></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Since the denominator of the gain in Eq. (21.15) is exactly the same as the gain obtained previously in Ex. 21.1 (given in Eq. 21.10), the expression for the transition frequency must be the&nbsp; same as obtained previously,</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="41" WIDTH="392" SRC="a_Eq21_15_1.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">(Make sure that you can show this!)</SPAN></P>
+                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">&nbsp;</SPAN></P>
+            </TD>
+            <TD></TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

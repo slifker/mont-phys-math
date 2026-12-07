@@ -1,0 +1,153 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 5.I</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="576">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8"></TD>
+            <TD WIDTH="6"><IMG SRC="../../../../clearpixel.gif" WIDTH="6" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-5.I-Examples_NBanner.gif" BORDER="0" ALT="Lecture 5.I Examples" TITLE="Lecture 5.I Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" HEIGHT="24"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" WIDTH="576" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Multiple Integration: Area and Volume Integrals</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2>Electric Field and Electrostatic Potential due to a Point Charge</H2>
+                </UL>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center">
+                                <TABLE ID="Table1" BORDER="0" CELLSPACING="2" CELLPADDING="2" WIDTH="452" STYLE="height: 104px;">
+                                    <TR STYLE="height: 96px;">
+                                        <TD WIDTH="173" ID="Cell1">
+                                            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="19" CELLPADDING="0">
+                                                <TR>
+                                                    <TD ALIGN="center"><IMG ID="Picture16" HEIGHT="58" WIDTH="135" SRC="EX5_I_05.jpg" BORDER="0" ALT="EX5_I_05" TITLE="EX5_I_05"></TD>
+                                                </TR>
+                                            </TABLE>
+                                        </TD>
+                                        <TD WIDTH="284" ID="Cell2">
+                                            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="13" CELLPADDING="0">
+                                                <TR>
+                                                    <TD ALIGN="center"><IMG ID="Picture17" HEIGHT="46" WIDTH="258" SRC="EX5_I_06.gif" BORDER="0" ALT="EX5_I_06" TITLE="EX5_I_06"></TD>
+                                                </TR>
+                                            </TABLE>
+                                        </TD>
+                                    </TR>
+                                </TABLE>
+                            </TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <UL>
+                    <H2>Continuous Charge Distributions: Some Definitions</H2>
+                    <UL>
+                        <P>- <B><SPAN STYLE="font-weight: bold;">linear charge density <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#955;</SPAN> = dQ/dx</SPAN></B> (charge per unit length)</P>
+                        <P>- <B><SPAN STYLE="font-weight: bold;">surface charge density <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#963;</SPAN> = dQ/dA</SPAN></B> (charge per unit area)</P>
+                        <P>- <B><SPAN STYLE="font-weight: bold;">volume charge density <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#961;</SPAN> = dQ/dV</SPAN></B> (charge per unit volume)</P>
+                    </UL>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="19" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture18" HEIGHT="84" WIDTH="92" SRC="EX5_I_07.gif" BORDER="0" ALT="EX5_I_07" TITLE="EX5_I_07"></TD>
+                    </TR>
+                </TABLE>
+                <H1>Example 5.1</H1>
+                <P><IMG ID="Picture12" HEIGHT="86" WIDTH="244" SRC="../../../../EX5_0102.jpg" VSPACE="15" HSPACE="19" ALIGN="right" BORDER="0" ALT="EX5_0102" TITLE="EX5_0102">A thin rod of length <B><SPAN STYLE="font-weight: bold;">L</SPAN></B> lies along the positive x-axis with one end at the origin.&nbsp; It has a linear charge density given by <B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#955;</SPAN>(x) = Ax</SPAN></B>, where A is a constant.</P>
+                <UL>
+                    <P>(a) What are the MKS units of the constant A?</P>
+                    <P>(b) Find an expression for A if the total charge on the rod is <B><SPAN STYLE="font-weight: bold;">Q</SPAN></B>.</P>
+                    <P>(c) Point <B><SPAN STYLE="font-weight: bold;">P</SPAN></B> is located a distance <B><SPAN STYLE="font-weight: bold;">b</SPAN></B> from the origin along the negative x-axis.&nbsp; Find an expression for the electrostatic potential (or <I>voltage</I>) at the point P, <B><SPAN STYLE="font-weight: bold;">V<SUB><SPAN STYLE="font-size: auto;">P</SPAN></SUB></SPAN></B>.&nbsp; Comment on your answer.
+                        <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                            <TR>
+                                <TD><A HREF="EX5_I_01-c-.pdf"><IMG ID="PlugIn1" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                            </TR>
+                        </TABLE>
+                        <P>Hint:&nbsp;&nbsp; ln(1+x) = x &#8211; x<SUP><SPAN STYLE="font-size: auto;">2</SPAN></SUP>/2 + x<SUP><SPAN STYLE="font-size: auto;">3</SPAN></SUP>/3 &#8211; ...</P>
+                    </UL>
+                    <H1>&nbsp;</H1>
+                    <H1>Example 5.2</H1>
+                    <P>A semi-circular plate of radius <B><SPAN STYLE="font-weight: bold;">R</SPAN></B> is arranged in the upper-half x-y plane with its center-of-curvature at the origin.&nbsp; The plate has a surface-charge density given by </P>
+                    <P STYLE="text-align: center;"><B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#963;</SPAN>(x,y) = A<SPAN STYLE="font-size: auto;"> </SPAN>x<SUP><SPAN STYLE="font-size: auto;">2</SPAN></SUP>y</SPAN></B>, </P>
+                    <P>where A is a constant.</P>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="13" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture21" HEIGHT="150" WIDTH="292" SRC="EX5_I_02.jpg" BORDER="0" ALT="EX5_I_02" TITLE="EX5_I_02"></TD>
+                        </TR>
+                    </TABLE>
+                    <UL>
+                        <P>(a) What are the MKS units of the constant A?</P>
+                        <P>(b) 
+                            <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                                <TR>
+                                    <TD><A HREF="EX5_I_02-c-.pdf"><IMG ID="PlugIn3" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                                </TR>
+                            </TABLE>
+                            What is the total charge on the plate in terms of A?
+                            <P>(c) Re-do part (b), switching the order of integration.</P>
+                        </UL>
+                        <H1>&nbsp;</H1>
+                        <H1>Example 5.3</H1>
+                        <P>A triangle in the x-y plane has vertices at the points <B><SPAN STYLE="font-weight: bold;">(x,y,z) = (0,0,0)</SPAN></B>, <B><SPAN STYLE="font-weight: bold;">(1,0,0)</SPAN></B>, and <B><SPAN STYLE="font-weight: bold;">(0,2,0)</SPAN></B>.&nbsp; 
+                            <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                                <TR>
+                                    <TD><A HREF="EX5_I_03.pdf"><IMG ID="PlugIn4" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                                </TR>
+                            </TABLE>
+                            Find the volume of space that lies above this triangle, but below the plane <B><SPAN STYLE="font-weight: bold;">z = 2 + x + y</SPAN></B>.&nbsp; All distance units are in centimeters.
+                            <UL>
+                                <P><B><I><SPAN STYLE="color: rgb(128,0,0); font-weight: bold;">*** Work this problem out on your own to see if you can figure it out, and then refer to the solution to see if you did it right.&nbsp; Make sure that you understand this solution! ***</SPAN></I></B></P>
+                            </UL>
+                            <P><HR ID="HRRule5" WIDTH="82%" ALIGN="CENTER" SIZE="2"></P>
+                            <UL>
+                                <H2>Recall: Moment of Inertia</H2>
+                            </UL>
+                            <H2>
+                                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                    <TR>
+                                        <TD ALIGN="center"><IMG ID="Picture22" HEIGHT="33" WIDTH="170" SRC="EX5_I_08.gif" BORDER="0" ALT="EX5_I_08" TITLE="EX5_I_08"></TD>
+                                    </TR>
+                                </TABLE>
+                            </H2>
+                            <H1>Example 5.4</H1>
+                            <P>A right-circular cylinder has a height <B><SPAN STYLE="font-weight: bold;">H</SPAN></B>, a radius <B><SPAN STYLE="font-weight: bold;">R</SPAN></B>, and a mass <B><SPAN STYLE="font-weight: bold;">M</SPAN></B> distributed 
+                                <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                                    <TR>
+                                        <TD><A HREF="EX5_I_04.pdf"><IMG ID="PlugIn7" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                                    </TR>
+                                </TABLE>
+                                uniformly throughout its volume.&nbsp; Find the moment of inertia of the cylinder about its axis of symmetry.
+                                <P>&nbsp;</P>
+                                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                    <TR>
+                                        <TD ALIGN="center"><IMG ID="Picture23" HEIGHT="245" WIDTH="562" SRC="EX5_I_09.gif" BORDER="0" ALT="EX5_I_09" TITLE="EX5_I_09"></TD>
+                                    </TR>
+                                </TABLE>
+                                <P>&nbsp;</P>
+                                <P>&nbsp;</P>
+                                <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+                            </TD>
+                        </TR>
+                    </TABLE>
+                </BODY>
+                </HTML>
+                 

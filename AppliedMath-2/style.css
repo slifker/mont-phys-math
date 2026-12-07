@@ -1,0 +1,57 @@
+/* CSS definition file containing sitestyle stylesheets */
+BODY { color: rgb(0,51,153); background-image: none}
+ A:link { color: rgb(153,0,0)}
+ A:visited { color: rgb(153,153,51)}
+ P { color: rgb(0,51,153)}
+ 
+.nof_NewStyleBanners1-Banner1{
+font-family:Arial; font-size:28px; font-weight:700; font-style:normal; color:#0033cc 
+}
+
+.nof_NewStyleNavbar2-Regular{
+font-family:Arial; font-size:13px; font-weight:400; font-style:normal; color:#00cc99 
+}
+
+.nof_NewStyleNavbar4-Rollover{
+font-family:Arial; font-size:14px; font-weight:700; font-style:normal; color:#cc0000 
+}
+
+.nof_NewStyleNavbar6-Highlighted{
+font-family:Arial; font-size:13px; font-weight:700; font-style:normal; color:#0033cc 
+}
+
+.nof_NewStyleNavbar8-HighlightedRollover{
+font-family:Arial; font-size:14px; font-weight:700; font-style:normal; color:#cc0000 
+}
+
+.nof_NewStyleNavbar3-Regular{
+font-family:Arial; font-size:13px; font-weight:400; font-style:normal; color:#00cc99 
+}
+
+.nof_NewStyleNavbar5-Rollover{
+font-family:Arial; font-size:14px; font-weight:700; font-style:normal; color:#cc0000 
+}
+
+.nof_NewStyleNavbar7-Highlighted{
+font-family:Arial; font-size:13px; font-weight:700; font-style:normal; color:#0033cc 
+}
+
+.nof_NewStyleNavbar9-HighlightedRollover{
+font-family:Arial; font-size:14px; font-weight:700; font-style:normal; color:#cc0000 
+}
+
+.nof_NewStyleNavbar18-Regular{
+font-family:MS Sans Serif ; font-size:13px; font-weight:400; font-style:normal; color:#000000 
+}
+
+.nof_NewStyleNavbar19-Rollover{
+font-family:MS Sans Serif ; font-size:13px; font-weight:400; font-style:normal; color:#000000 
+}
+
+.nof_NewStyleNavbar20-Highlighted{
+font-family:MS Sans Serif ; font-size:13px; font-weight:400; font-style:normal; color:#000000 
+}
+
+.nof_NewStyleNavbar21-HighlightedRollover{
+font-family:MS Sans Serif ; font-size:13px; font-weight:400; font-style:normal; color:#000000 
+}

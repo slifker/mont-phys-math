@@ -1,0 +1,90 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>High-Pass Filter</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<!-- DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" -->
+<META CONTENT="NetObjects Fusion 5.0.1 for Windows" NAME="Generator">
+<SCRIPT>
+<!--
+function F_loadRollover(){} function F_roll(){}
+//-->
+</SCRIPT>
+<SCRIPT SRC="../../../../rollover.js" LANGUAGE="JavaScript1.2"></SCRIPT>
+
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+<STYLE TYPE="text/css">
+:link {
+	color: rgb(0,0,0);
+}:visited {
+	color: rgb(153,0,51);
+}:active {
+	color: rgb(0,0,0);
+}BODY {
+	color: rgb(0,0,0);
+}</STYLE>
+</HEAD>
+<BODY STYLE="background-color: rgb(255,255,255); margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="571">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="10"></TD>
+            <TD WIDTH="1"><IMG SRC="../../../../clearpixel.gif" WIDTH="1" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" WIDTH="570"><IMG ID="Banner2" HEIGHT="40" WIDTH="570" SRC="../../../../The-High-Pass-Filter_NBanner.gif" BORDER="0" ALT="The High-Pass Filter" TITLE="The High-Pass Filter"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" HEIGHT="15"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="2" WIDTH="571" ID="Text16000" CLASS="TextObject">
+                <P><SPAN STYLE="color: rgb(0,51,153);"><A NAME="top"></A>Let&#8217;s examine the mathematical behavior of the gain computed in the previous example.&nbsp; The circuit under consideration was the series circuit of Fig. 21.2 with the output&nbsp; voltage taken to be across the resistor.</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="165" WIDTH="353" SRC="a_Fig21.02_2.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P STYLE="text-align: center;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">Figure 21.2</SPAN></B></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">The result obtained for the gain was the following:</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture1" HEIGHT="65" WIDTH="372" SRC="a_Eq21_10.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Note, as mentioned previously, that the gain is a function of the <I>frequency</I> of the voltage source, </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);">.&nbsp; This means that the value of the gain can possibly vary dramatically as the input frequency is&nbsp; varied.&nbsp; (The values of R and C do not change in the circuit!)&nbsp; Let&#8217;s examine this frequency dependence by determining the <I>limiting</I> behavior of the gain G as the angular frequency </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> becomes very <I>small</I> (<I>zero</I>) and very <I>large</I> (<I>infinity</I>).</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">The first limit of interest is the limit of the gain as the frequency approaches <I>zero</I>.&nbsp; Note that, as </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> approaches zero, the quantity <I>1/(</I></SPAN><I><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN></I><SPAN STYLE="color: rgb(0,51,153);"><I><SUP>2</SUP>C<SUP>2</SUP>)</I> becomes <I>very</I> large (it approaches <I>infinity!</I>). This&nbsp; means that the limit of the quantity <I>R<SUP>2</SUP> + 1/(</I></SPAN><I><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN></I><SPAN STYLE="color: rgb(0,51,153);"><I><SUP>2</SUP>C<SUP>2</SUP>)</I> under the square root as </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> approaches zero is also infinity, as is the value of the square root itself.&nbsp; This all means that the value of the <I>gain</I> as </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> approaches zero is <I>R</I> divided by infinity, which is <I>zero</I>.&nbsp; Symbolically, we can write this as follows:</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture2" HEIGHT="65" WIDTH="394" SRC="a_Eq21_11.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">The other limit of interest is the limit as the angular frequency of the input signal becomes <I>very</I> large&#8211;effectively <I>infinite</I>.&nbsp; This argument is very similar to that given above.&nbsp; As the value of </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> in Eq. (21.10) becomes infinite, the quantity <I>1/(</I></SPAN><I><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN></I><SPAN STYLE="color: rgb(0,51,153);"><I><SUP>2</SUP>C<SUP>2</SUP>)</I> becomes <I>zero</I>, which means that the&nbsp; expression under the square root becomes simply <I>R<SUP>2</SUP> + 0 = R<SUP>2</SUP>.&nbsp; </I>Since the square root of <I>R<SUP>2</SUP></I> is just <I>R</I>, the gain simply becomes <I>R/R = 1</I>.&nbsp; We can thus write that</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="65" WIDTH="396" SRC="a_Eq21_13.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Using the terminology that we introduced earlier, we can therefore say that <I>low frequencies</I> are <I>attenuated</I> by this circuit, and <I>high frequencies</I> are <I>passed</I>.&nbsp; Due to the <I>plus</I> sign in the&nbsp; denominator nothing strange happens as </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);"> varies from <I>zero</I> to <I>infinity</I>, so the gain function smoothly increases from <I>0</I> to <I>1</I> over this full range of </SPAN><SPAN STYLE="font-family: Symbol,serif; color: rgb(0,51,153);">w</SPAN><SPAN STYLE="color: rgb(0,51,153);">-values. (The section on <I>resonance </I>towards the end of this lecture discusses a case with a minus sign in the denominator.)</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Since only the <I>high</I> frequencies are <I>passed</I> by this circuit, we say that this circuit is a <B><I><SPAN STYLE="font-weight: bold;">high-pass filter</SPAN></I></B>.&nbsp; That is, it <I>filters out</I> the low frequencies, and passes the high frequencies. A graph of the&nbsp; gain of this circuit <I>G</I> as a function of the <I>logarithm-base-10</I> of the linear frequency of the input signal, <I>log(f),</I> is shown in Fig. 21.3 below.&nbsp; (The logarithm of the frequency is plotted instead of&nbsp; the frequency itself due to the huge range of values of the frequency that we wish to see on the graph. Try plotting this graph <I>without</I> the logarithm if you don&#8217;t see the advantage of this method&nbsp; of presenting the results!)</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture5" HEIGHT="204" WIDTH="254" SRC="a_Fig21.03.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P STYLE="text-align: center;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">Figure 21.3</SPAN></B></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Note the three regions that have been labeled in this figure: the <B><I><SPAN STYLE="font-weight: bold;">attenuation region</SPAN></I></B>, the <B><I><SPAN STYLE="font-weight: bold;">transition region</SPAN></I></B>, and the <B><I><SPAN STYLE="font-weight: bold;">pass region</SPAN></I></B><I>.</I> (We will discuss the transition region further in the next&nbsp; section.)</SPAN></P>
+                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">&nbsp;</SPAN></P>
+            </TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

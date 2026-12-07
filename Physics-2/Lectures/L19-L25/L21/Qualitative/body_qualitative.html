@@ -1,0 +1,137 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>Qualitative</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<!-- DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" -->
+<META CONTENT="NetObjects Fusion 5.0.1 for Windows" NAME="Generator">
+<SCRIPT>
+<!--
+function F_loadRollover(){} function F_roll(){}
+//-->
+</SCRIPT>
+<SCRIPT SRC="../../../../rollover.js" LANGUAGE="JavaScript1.2"></SCRIPT>
+
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+<STYLE TYPE="text/css">
+:link {
+	color: rgb(0,0,0);
+}:visited {
+	color: rgb(153,0,51);
+}:active {
+	color: rgb(0,0,0);
+}BODY {
+	color: rgb(0,0,0);
+}</STYLE>
+</HEAD>
+<BODY STYLE="background-color: rgb(255,255,255); margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="570">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="10"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" WIDTH="570"><IMG ID="Banner2" HEIGHT="40" WIDTH="570" SRC="../../../../A-Qualitative-Look-at-Filters_NBanner.gif" BORDER="0" ALT="A Qualitative Look at Filters" TITLE="A Qualitative Look at Filters"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="15"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD WIDTH="570" ID="Text16230" CLASS="TextObject">
+                <P><SPAN STYLE="color: rgb(0,51,153);"><A NAME="top"></A>We have just spent a good bit of time working out lots of algebra to find the behaviors of the gain as the frequency of the input signal is varied from <I>zero</I> to <I>infinity</I>.&nbsp;&nbsp; Let&#8217;s hold back on the mathematics for a while and look <I>qualitatively</I> at these filter circuits.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Before discussing circuits with more than one circuit element, let&#8217;s first look qualitatively at the expected behaviors of capacitors and inductors as a time-varying current is sent through them.</SPAN></P>
+                <P><B><SPAN STYLE="font-size: medium; color: rgb(51,51,255); font-weight: bold;">Capacitor</SPAN></B></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Remember that a capacitor is a circuit element that does not really let current flow <I>through </I>it&#8212;as current flows into one lead of a capacitor, charge builds up on one of the capacitor&nbsp; plates, resulting in the repulsion of an equal amount of charge from the other capacitor plate.&nbsp; The net effect is that equal amounts of positive and negative charge are piling up on the two capacitor&nbsp; plates.&nbsp; Let&#8217;s consider two cases, both involving the incoming current varying sinusoidally with time.&nbsp; The first case is the case of a low-frequency current; the second case that of a high-frequency&nbsp; current.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">If the current flowing into the capacitor has a very <I>low</I> frequency, then the current is not changing much in either magnitude or direction. This means that more and more charge is flowing onto one plate of the capacitor and off of the other plate. As discussed in the lecture on RC circuits, as more and more charge is pushed into the capacitor it becomes increasingly difficult for additional charge to be added (due to the Coulomb repulsive force between the charge that is already there and the new charge you are trying to add). This means that, as time goes on, the voltage across the capacitor will increase and the current into the capacitor will be forced to decrease toward zero.&nbsp; It is thus very difficult for a low-frequency current to flow &#8220;through&#8221; a capacitor.&nbsp; Remembering that the <I>impedance</I> acts as a measure of an effective &#8220;ac resistance&#8221; for a circuit element, we can see that a very large resistance will result in a relatively small current.&nbsp; Thus, a capacitor must have a large impedance (magnitude) as the frequency of the current gets small.&nbsp; (This agrees with the behavior dictated by the equation <I>|Z<SUB>C</SUB>| = 1/<SPAN STYLE="font-family: Symbol,serif;">w</SPAN>C</I>.)</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">On the other hand, if the frequency is very large, then the current is constantly changing direction, which means that no sooner does it start pushing charge onto a capacitor plate than it turns&nbsp; around and starts taking that same charge away.&nbsp; This means that there is effectively no build-up of charge on the capacitor plates for the case of a high-frequency current, and therefore no resistance on the part of the capacitor to the current flow. Thus the capacitive impedance magnitude for a very high-frequency should be very small (again agreeing with <I>|Z<SUB>C</SUB>| = 1/<SPAN STYLE="font-family: Symbol,serif;">w</SPAN>C</I>).</SPAN></P>
+                <P><B><SPAN STYLE="font-size: medium; color: rgb(51,51,255); font-weight: bold;">Inductor</SPAN></B></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Remember that an inductor is basically a coil of wire, and that the defining characteristic of a coil of wire is that, whenever the current through the coil is changed, a voltage is induced to&nbsp; try to stop the change.&nbsp; The more quickly the current is changed, the greater the magnitude of the induced voltage to oppose the change.&nbsp; (This is a result of Faraday&#8217;s law.)&nbsp; </SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">It is then an easy matter to see that if the current through an inductor varies with a very <I>low</I> frequency, then the inductor will not get very upset and will thus have a relatively <I>low</I> impedance magnitude. However, if the frequency is very <I>large</I>,&nbsp; then the current through the inductor will change very rapidly, causing the inductor to violently oppose the changing current.&nbsp; We would thus expect the impedance magnitude to be very <I>large</I> for the case of a high-frequency current through the inductor.&nbsp; (Again, these results agree with the equation for the inductive impedance magnitude, |Z<SUB>L</SUB>| = <SPAN STYLE="font-family: Symbol,serif;">w</SPAN>L.)</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Before putting these ideas together to describe the filter circuits, we need to remind ourselves of a special circuit that was introduced when we first started putting circuit elements&nbsp; together&#8212;the <I>voltage divider</I>.</SPAN></P>
+                <P><B><SPAN STYLE="font-size: medium; color: rgb(51,51,255); font-weight: bold;">Voltage Divider</SPAN></B></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Recall that the </SPAN><A HREF="../../../L12-L18/L13/Volt_Divider/volt_divider.html"><SPAN STYLE="color: rgb(0,51,153);">voltage-divider circuit</SPAN></A><SPAN STYLE="color: rgb(0,51,153);"> is a simple circuit consisting of an input voltage, two resistors, R<SUB>1</SUB> and R<SUB>2</SUB>, and an output voltage taken across the second resistor R<SUB>2</SUB>.&nbsp;&nbsp; This circuit is shown below.</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture2" HEIGHT="221" WIDTH="398" SRC="a_Fig13.08_1.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Recall also that we found in Lecture 13&nbsp; that the ratio of the output voltage to the input voltage is determined by the values of the resistors. In particular, we found that</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="42" WIDTH="330" SRC="Eq21_65.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">You should recognize this ratio as the <I>gain</I> for this simple dc circuit. It therefore follows that, if the second resistor R<SUB>2</SUB> is very small compared to R<SUB>1</SUB>, then the gain will likewise be very small.&nbsp; Conversely, if R<SUB>2</SUB> is very large compared to R<SUB>1</SUB>, then the gain will be approximately equal to <I>1</I>, since</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="42" WIDTH="384" SRC="Eq21_66.gif" BORDER="0" ALT=""></TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">It should now be a relatively straightforward matter for us to understand qualitatively the behavior of the simple filter circuits discussed previously.</SPAN></P>
+                <P><B><SPAN STYLE="font-size: medium; color: rgb(51,51,255); font-weight: bold;">High-Pass Filter Circuit</SPAN></B></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Consider again the high-pass filter circuit of Fig. 21.2:</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center">
+                            <TABLE ID="Table1" BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="61">
+                                <TR STYLE="height: auto;">
+                                    <TD WIDTH="353" ID="Text16240">
+                                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                            <TR>
+                                                <TD ALIGN="center"><IMG ID="Picture6" HEIGHT="165" WIDTH="353" SRC="a_Fig21.02_3.gif" BORDER="0" ALT=""></TD>
+                                            </TR>
+                                        </TABLE>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 29px;">
+                                    <TD ID="Text16244">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">Figure 21.2</SPAN></B></P>
+                                    </TD>
+                                </TR>
+                            </TABLE>
+                        </TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Keep in mind that, for an ac circuit, resistors, capacitors and inductors all have an effective ac resistance as given by the magnitude of the corresponding impedance. Thus, looking at the&nbsp; capacitor and resistor as two &#8220;ac resistors&#8221; with resistances |Z<SUB>C</SUB>| and |Z<SUB>R</SUB>|, we see that this circuit is really just an ac<B><SPAN STYLE="font-weight: bold;"> voltage divider circuit </SPAN></B>with |Z<SUB>C</SUB>| playing the role of R<SUB>1</SUB> and |Z<SUB>R</SUB>| playing the&nbsp; role of R<SUB>2</SUB>.&nbsp; Since |Z<SUB>R</SUB>| does not change with frequency, the behavior of the circuit as the frequency is changed will be dictated by the capacitor.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">When the frequency is very <I>low</I> the capacitor effectively stops the current flow, thereby acting like a very <I>large </I>resistance.&nbsp; Thus R<SUB>2</SUB> will be relatively small compared to R<SUB>1</SUB> (that is, |Z<SUB>R</SUB>| will be&nbsp; small compared to |Z<SUB>C</SUB>|), and the gain will be correspondingly small.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">However, when the frequency is very <I>large</I>, the capacitor does not stop the current flow and thus acts like a very <I>small</I> ac resistance.&nbsp; Thus R<SUB>2</SUB> will be very <I>large</I> compared to R<SUB>1</SUB>, and the gain&nbsp; will be approximately equal to <I>1&nbsp;</I>(as given in Eq. 21.19). </SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">It therefore follows that the circuit of Fig. 21.2 attenuates low-frequency signals and passes high-frequency signals&#8212;it is a high-pass filter.</SPAN></P>
+                <P><B><SPAN STYLE="font-size: medium; color: rgb(51,51,255); font-weight: bold;">Low-Pass Filter Circuit</SPAN></B></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">The low-pass filter circuit is basically the same circuit as before, but with the output voltage taken across the capacitor.&nbsp; For convenience this circuit is shown below in Fig. 21.4.</SPAN></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center">
+                            <TABLE ID="Table2" BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="74">
+                                <TR STYLE="height: 159px;">
+                                    <TD WIDTH="422" ID="Text16248">
+                                        <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                                            <TR>
+                                                <TD ALIGN="center"><IMG ID="Picture8" HEIGHT="159" WIDTH="422" SRC="a_Fig21.08.gif" BORDER="0" ALT=""></TD>
+                                            </TR>
+                                        </TABLE>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 29px;">
+                                    <TD ID="Text16252">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><B><SPAN STYLE="font-size: large; color: rgb(0,51,153); font-weight: bold;">Figure 21.4</SPAN></B></P>
+                                    </TD>
+                                </TR>
+                            </TABLE>
+                        </TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">In this case, comparing the circuit above with the voltage-divider circuit, we see that the resistor takes the place of R<SUB>1</SUB> and the capacitor takes the place of R<SUB>2</SUB>.&nbsp; Thus, for low frequencies, R<SUB>2</SUB> (the&nbsp; capacitor) is very large compared to R<SUB>1</SUB> and the gain approximately equals <I>1</I>, while for very high frequencies R<SUB>2</SUB> is very small compared to R<SUB>1</SUB> and the gain approximately equals <I>zero</I>.&nbsp; We thus&nbsp; have a low-pass filter circuit.</SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">For simple circuits such as these you should be able to analyze the circuits mathematically to determine the behavior of the gain as the frequency varies from <I>zero</I> to <I>infinity</I>, as was done in&nbsp; the previous sections of this lecture. In addition, you should now be able to use qualitative arguments similar to those presented in this section to anticipate the limiting behaviors of the circuit&nbsp; as the frequency of the input signal is varied.</SPAN></P>
+                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">&nbsp;</SPAN></P>
+            </TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

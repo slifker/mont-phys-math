@@ -1,0 +1,126 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 8.V</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="577">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="2"><IMG SRC="../../../../clearpixel.gif" WIDTH="2" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="568"><IMG SRC="../../../../clearpixel.gif" WIDTH="568" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="7"><IMG SRC="../../../../clearpixel.gif" WIDTH="7" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-8.V-Examples_NBanner.gif" BORDER="0" ALT="Lecture 8.V Examples" TITLE="Lecture 8.V Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="27"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="575" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Introduction to the Solution of Partial Differential Equations</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <H3><SPAN STYLE="font-size: medium; font-weight: normal;">A <B><SPAN STYLE="font-weight: bold;">Partial Differential Equation</SPAN></B> (PDE) is a differential equation involving partial derivatives of an unknown function with respect to two or more independent variables.</SPAN></H3>
+                <H3><HR ID="HRRule12" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H3>
+                <UL>
+                    <H2>Traveling Waves on a Stretched String</H2>
+                    <UL>
+                        <P>Consider a uniform string of mass m<SUB><SPAN STYLE="font-size: auto;">s</SPAN></SUB> and length L, and therefore having mass-per-unit-length &mu; = m<SUB><SPAN STYLE="font-size: auto;">s</SPAN></SUB> / L.&nbsp; The string sustains a tension F.</P>
+                        <P>Wave speed:</P>
+                    </UL>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture28" HEIGHT="56" WIDTH="66" SRC="8_V_01.gif" BORDER="0" ALT="8_V_01" TITLE="8_V_01"></TD>
+                    </TR>
+                </TABLE>
+                <UL>
+                    <UL>
+                        <P>One solution to the traveling wave equation:</P>
+                    </UL>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture29" HEIGHT="28" WIDTH="181" SRC="8_V_02.gif" BORDER="0" ALT="8_V_02" TITLE="8_V_02"></TD>
+                    </TR>
+                </TABLE>
+                <H2>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture27" HEIGHT="264" WIDTH="448" SRC="PHYSI_A14_02.jpg" BORDER="0" ALT="PHYSI_A14_02" TITLE="PHYSI_A14_02"></TD>
+                        </TR>
+                    </TABLE>
+                </H2>
+                <H2>&nbsp;</H2>
+                <UL>
+                    <H2><B><SPAN STYLE="font-size: large; font-weight: bold;">The Separation of Variables Technique for Partial Differential Equations</SPAN></B></H2>
+                </UL>
+                <H2><HR ID="HRRule13" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H2>
+                <UL>
+                    <H1><I><SPAN STYLE="font-size: medium; color: rgb(204,0,0);">Disclaimer:</SPAN></I></H1>
+                    <UL>
+                        <H4><I><SPAN STYLE="color: rgb(204,0,0);">- this method does not work for all physical systems</SPAN></I></H4>
+                        <H4><I><SPAN STYLE="color: rgb(204,0,0);">- in systems for which it does work, it does not always give all possible solutions</SPAN></I></H4>
+                    </UL>
+                </UL>
+                <H4><I><SPAN STYLE="color: rgb(204,0,0);"><HR ID="HRRule14" WIDTH="77%" ALIGN="CENTER" SIZE="2"></SPAN></I></H4>
+                <UL>
+                    <H1><I><SPAN STYLE="color: rgb(204,0,0);"></SPAN></I>The Procedure</H1>
+                    <UL>
+                        <LI>Assume a product form for the solution.</LI>
+                        <LI>Substitute the assumed form into the original PDE and simplify.</LI>
+                        <LI>Divide both sides of the resulting DE by the assumed solution.</LI>
+                        <LI>Try to separate the variables, getting only <I>one</I> variable on a side of the equation.</LI>
+                        <LI>The two sides of the equation must then be equal to the same constant, called the <I>separation constant</I>.&nbsp; (<I>Think</I> about what to name this constant&#8212;you can save yourself a <I>lot</I> of needless work by choosing a good name!)</LI>
+                        <LI>Use standard techniques to solve the resulting ordinary DE&#8217;s.</LI>
+                        <LI>The <B><SPAN STYLE="font-weight: bold;">general solution</SPAN></B> is then a linear combination of all possible product-form solutions to the PDE, <I>including </I>all possible values of the separation constant!</LI>
+                        <LI>Apply any BC&#8217;s to the <I>general</I> solution.</LI>
+                        <P>&nbsp;</P>
+                    </UL>
+                </UL>
+                <H1>Example 8.16</H1>
+                <P>Solve the 1-D traveling wave equation</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture25" HEIGHT="53" WIDTH="109" SRC="../../../../EX8_V_0103.gif" BORDER="0" ALT="EX8_V_0103" TITLE="EX8_V_0103"></TD>
+                    </TR>
+                </TABLE>
+                <P>for a string of length <B><SPAN STYLE="font-weight: bold;">L</SPAN></B> having both ends fixed.&nbsp; That is, apply the BC&#8217;s </P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture26" HEIGHT="28" WIDTH="212" SRC="../../../../EX8_V_0202.gif" BORDER="0" ALT="EX8_V_0202" TITLE="EX8_V_0202"></TD>
+                    </TR>
+                </TABLE>
+                <P STYLE="text-align: left;">&nbsp;</P>
+                <P STYLE="text-align: left;">&nbsp;</P>
+                <P STYLE="text-align: left;">&nbsp;</P>
+                <P STYLE="text-align: left;">&nbsp;</P>
+                <P STYLE="text-align: left;">&nbsp;</P>
+                <P STYLE="text-align: left;">&nbsp;</P>
+                <P STYLE="text-align: left;">&nbsp;</P>
+                <P><I>Answer:</I></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture30" HEIGHT="57" WIDTH="424" SRC="EX8_V_03.gif" BORDER="0" ALT="EX8_V_03" TITLE="EX8_V_03"></TD>
+                    </TR>
+                </TABLE>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+            </TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

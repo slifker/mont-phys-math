@@ -1,0 +1,233 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 23.2 Solution</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<!-- DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" -->
+<META CONTENT="NetObjects Fusion 5.0.1 for Windows" NAME="Generator">
+<SCRIPT>
+<!--
+function F_loadRollover(){} function F_roll(){}
+//-->
+</SCRIPT>
+<SCRIPT SRC="../../../../../rollover.js" LANGUAGE="JavaScript1.2"></SCRIPT>
+
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../../site.css">
+<STYLE TYPE="text/css">
+:link {
+	color: rgb(0,0,0);
+}:visited {
+	color: rgb(153,0,51);
+}:active {
+	color: rgb(0,0,0);
+}BODY {
+	color: rgb(0,0,0);
+}</STYLE>
+</HEAD>
+<BODY STYLE="background-color: rgb(255,255,255); margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="570">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="13"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" WIDTH="570"><IMG ID="Banner2" HEIGHT="40" WIDTH="570" SRC="../../../../../Solution-to-Example-23.2_NBanner.gif" BORDER="0" ALT="Solution to Example 23.2" TITLE="Solution to Example 23.2"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="12"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD WIDTH="570" ID="Text17768" CLASS="TextObject">
+                <P><SPAN STYLE="color: rgb(0,51,153);"><A NAME="top"></A>Prove DeMorgan&#8217;s first theorem:</SPAN></P>
+                <P STYLE="text-align: center;"><IMG ID="Picture1" HEIGHT="25" WIDTH="337" SRC="../../Eq23_13.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT=""></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">We shall prove this theorem with a truth table.&nbsp; (Again, you can approach the proof of <I>any</I> theorem in digital logic with a truth table if you want to!&nbsp; There may be other more elegant proofs using other theorems that have already been proved, but a truth table is always a viable option!)&nbsp;&nbsp; In this case we will break one big truth table up into two smaller ones, just to help us visualize more easily what&#8217;s going on. The first truth table will use A and B as inputs, and the <I>left-hand side</I> of DeMorgan&#8217;s first theorem as the output.&nbsp; The second table will also have A and B as&nbsp; inputs, but will have the <I>right-hand side</I> of DeMorgan&#8217;s first theorem as the output.&nbsp; The theorem will be proved when we see that the table columns of the two outputs are identical.</SPAN></P>
+                <P><B><SPAN STYLE="color: rgb(0,51,153); font-weight: bold;">Table 1: The Left-Hand Side of DeMorgan&#8217;s First Theorem</SPAN></B></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="5" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center">
+                            <TABLE ID="Table1" BORDER="4" CELLSPACING="5" CELLPADDING="3" WIDTH="59" STYLE="background-color: rgb(255,255,204);">
+                                <TR STYLE="height: 22px;">
+                                    <TD WIDTH="66" ID="Text17772">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">A</SPAN></P>
+                                    </TD>
+                                    <TD WIDTH="66" ID="Text17774">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">B</SPAN></P>
+                                    </TD>
+                                    <TD WIDTH="68" ID="Text17776">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">A * B</SPAN></P>
+                                    </TD>
+                                    <TD WIDTH="75" ID="Text17778">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture2" HEIGHT="22" WIDTH="40" SRC="Eq23_15.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT=""></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD ID="Text17780">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17782">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17784">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17786">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD ID="Text17788">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17790">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17792">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17794">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD ID="Text17796">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17798">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17800">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17802">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD ID="Text17804">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17806">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17808">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17810">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                            </TABLE>
+                        </TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">&nbsp;</SPAN></P>
+                <P><B><SPAN STYLE="color: rgb(0,51,153); font-weight: bold;">Table 2: The Right-Hand Side of DeMorgan&#8217;s First Theorem</SPAN></B></P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="5" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center">
+                            <TABLE ID="Table2" BORDER="4" CELLSPACING="3" CELLPADDING="3" WIDTH="61" STYLE="background-color: rgb(255,255,204);">
+                                <TR STYLE="height: 21px;">
+                                    <TD WIDTH="55" ID="Text17814">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">A</SPAN></P>
+                                    </TD>
+                                    <TD WIDTH="55" ID="Text17816">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">B</SPAN></P>
+                                    </TD>
+                                    <TD WIDTH="56" ID="Text17818">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture3" HEIGHT="21" WIDTH="17" SRC="Eq23_16.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="">&nbsp;</P>
+                                    </TD>
+                                    <TD WIDTH="56" ID="Text17820">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture4" HEIGHT="21" WIDTH="16" SRC="Eq23_17.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="">&nbsp;</P>
+                                    </TD>
+                                    <TD WIDTH="63" ID="Text17822">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><IMG ID="Picture5" HEIGHT="21" WIDTH="44" SRC="Eq23_18.gif" VSPACE="0" HSPACE="0" ALIGN="top" BORDER="0" ALT="">&nbsp;</P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD ID="Text17824">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17826">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17828">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17830">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17832">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD ID="Text17834">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17836">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17838">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17840">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17842">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD ID="Text17844">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17846">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17848">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17850">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17852">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                </TR>
+                                <TR STYLE="height: 19px;">
+                                    <TD ID="Text17854">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17856">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">1</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17858">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17860">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                    <TD ID="Text17862">
+                                        <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">0</SPAN></P>
+                                    </TD>
+                                </TR>
+                            </TABLE>
+                        </TD>
+                    </TR>
+                </TABLE>
+                <P><SPAN STYLE="color: rgb(0,51,153);">Note in the two tables above that the columns under the inputs A and B are the same, as they must be if we wish to compare the output columns.&nbsp; As advertised, the last columns of output&nbsp; values in the two tables above are identical, thus proving DeMorgan&#8217;s first theorem. </SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">You will be proving DeMorgan&#8217;s second theorem in the homework. To do this, you may either construct a truth table (or a pair of truth tables) as we have done here, or you can try a more&nbsp; elegant approach using theorems that we have already proved, including DeMorgan&#8217;s first theorem above. <I>Have fun!</I></SPAN></P>
+                <P><SPAN STYLE="color: rgb(0,51,153);">&nbsp;</SPAN></P>
+                <P STYLE="text-align: center; margin-bottom: 0px;"><SPAN STYLE="color: rgb(0,51,153);">&nbsp;</SPAN></P>
+            </TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 

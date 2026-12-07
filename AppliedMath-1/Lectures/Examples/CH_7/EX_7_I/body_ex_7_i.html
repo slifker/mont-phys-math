@@ -1,0 +1,158 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<HTML>
+<HEAD>
+<TITLE>EX 7.I</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=ISO-8859-1">
+<META NAME="Generator" CONTENT="NetObjects Fusion 8 for Windows">
+<BASE TARGET="_parent">
+<SCRIPT TYPE="text/javascript" SRC="../../../../rollover.js">
+</SCRIPT>
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../fusion.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../style.css">
+<LINK REL="STYLESHEET" TYPE="text/css" HREF="../../../../site.css">
+</HEAD>
+<BODY STYLE="margin: 2px 0px 0px 2px;">
+    <TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" WIDTH="579">
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="8" WIDTH="2"><IMG SRC="../../../../clearpixel.gif" WIDTH="2" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="568"><IMG SRC="../../../../clearpixel.gif" WIDTH="568" HEIGHT="1" BORDER="0" ALT=""></TD>
+            <TD WIDTH="9"><IMG SRC="../../../../clearpixel.gif" WIDTH="9" HEIGHT="1" BORDER="0" ALT=""></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD HEIGHT="40" COLSPAN="2" WIDTH="570"><IMG ID="Banner1" HEIGHT="40" WIDTH="570" SRC="../../../../Lecture-7.I-Examples_NBanner.gif" BORDER="0" ALT="Lecture 7.I Examples" TITLE="Lecture 7.I Examples"></TD>
+            <TD></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD COLSPAN="3" HEIGHT="28"></TD>
+        </TR>
+        <TR VALIGN="TOP" ALIGN="LEFT">
+            <TD></TD>
+            <TD COLSPAN="2" WIDTH="577" ID="Text1" CLASS="TextObject">
+                <H1 STYLE="text-align: center;">Introduction to Fourier Series</H1>
+                <H1 STYLE="text-align: center;"><HR ID="HRRule4" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H1>
+                <UL>
+                    <H2>
+                        <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                            <TR>
+                                <TD><A HREF="EX7_I_AverageValues.pdf"><IMG ID="PlugIn1" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                            </TR>
+                        </TABLE>
+                        Recall: Periodic Functions and Average Values</H2>
+                </UL>
+                <H1>Example 7.1</H1>
+                <P>Compute <SPAN STYLE="font-size: medium;">&lt;</SPAN><B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-size: auto;"> </SPAN>sin(x)<SPAN STYLE="font-size: auto;"> </SPAN></SPAN></B><SPAN STYLE="font-size: medium;">&gt;</SPAN> over the interval <B><SPAN STYLE="font-weight: bold;">0 &lt; x &lt; </SPAN></B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#960;</SPAN>.</P>
+                <H1>Example 7.2</H1>
+                <P>Compute <SPAN STYLE="font-size: medium;">&lt;</SPAN><B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-size: auto;"> </SPAN>sin(x)<SPAN STYLE="font-size: auto;"> </SPAN></SPAN></B><SPAN STYLE="font-size: medium;">&gt;</SPAN> over the interval&nbsp; <B><SPAN STYLE="font-weight: bold;">&#8211;</SPAN></B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#960;</SPAN><B><SPAN STYLE="font-weight: bold;"> &lt; x &lt; </SPAN></B><SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#960;</SPAN>.&nbsp; That is, find <SPAN STYLE="font-size: medium;">&lt;</SPAN><B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-size: auto;"> </SPAN>sin(x)<SPAN STYLE="font-size: auto;"> </SPAN></SPAN></B><SPAN STYLE="font-size: medium;">&gt;</SPAN> over one complete period.</P>
+                <P>&nbsp;</P>
+                <UL>
+                    <P><B><SPAN STYLE="color: rgb(128,0,0); font-weight: bold;">NOTE:&nbsp; The average value of a periodic function is taken to be the average value over one period (or, equivalently, an integral number of periods) unless specified otherwise.</SPAN></B></P>
+                </UL>
+                <H2><HR ID="HRRule6" WIDTH="77%" ALIGN="CENTER" SIZE="2"></H2>
+                <UL>
+                    <P><SPAN STYLE="font-size: large;">rms-value&nbsp; (&#8220;root-mean square&#8221;)</SPAN></P>
+                </UL>
+                <P><HR ID="HRRule7" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <H1>Example 7.3</H1>
+                <P>The current in an RLC circuit with an oscillating voltage source (&#8220;emf&#8221;) of the form </P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture1" HEIGHT="28" WIDTH="165" SRC="../../../../EX7_I_0102.gif" BORDER="0" ALT="EX7_I_0102" TITLE="EX7_I_0102"></TD>
+                    </TR>
+                </TABLE>
+                <P>is given by</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture2" HEIGHT="28" WIDTH="164" SRC="../../../../EX7_I_0202.gif" BORDER="0" ALT="EX7_I_0202" TITLE="EX7_I_0202"></TD>
+                    </TR>
+                </TABLE>
+                <P>where <SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#916;</SPAN><B><SPAN STYLE="font-weight: bold;">V<SUB><SPAN STYLE="font-size: auto;">m</SPAN></SUB> = <SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">m</SPAN></SUB>Z</SPAN></B>.&nbsp; The quantity <B><SPAN STYLE="font-weight: bold;">Z</SPAN></B>, called the total <B><SPAN STYLE="font-weight: bold;">impedance</SPAN></B> of the circuit, is given by</P>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture3" HEIGHT="62" WIDTH="190" SRC="../../../../EX7_I_0302.gif" BORDER="0" ALT="EX7_I_0302" TITLE="EX7_I_0302"></TD>
+                    </TR>
+                </TABLE>
+                <P>for a series circuit.&nbsp; Find an expression for the root-mean-square current, <B><SPAN STYLE="font-weight: bold;"><SPAN STYLE="font-family: 'Times New Roman', Times, Serif;">I</SPAN><SUB><SPAN STYLE="font-size: auto;">rms</SPAN></SUB></SPAN></B>, over one full period.</P>
+                <P><HR ID="HRRule5" WIDTH="77%" ALIGN="CENTER" SIZE="2"></P>
+                <UL>
+                    <H2>
+                        <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                            <TR>
+                                <TD><A HREF="EX7_I_IntroFourierSeries.pdf"><IMG ID="PlugIn2" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                            </TR>
+                        </TABLE>
+                        The Fourier Series Expansion of a Periodic Function</H2>
+                    <P>Any function of periodicity 2<SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#960;</SPAN> an be expanded in a Fourier series of the form</P>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture6" HEIGHT="52" WIDTH="300" SRC="7_I_01.gif" BORDER="0" ALT="7_I_01" TITLE="7_I_01"></TD>
+                    </TR>
+                </TABLE>
+                <UL>
+                    <H2>The Fourier Coefficients</H2>
+                    <P>The coefficients in the Fourier expansion given above are given by</P>
+                </UL>
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture7" HEIGHT="116" WIDTH="336" SRC="7_I_02.gif" BORDER="0" ALT="7_I_02" TITLE="7_I_02"></TD>
+                    </TR>
+                </TABLE>
+                <H3><SPAN STYLE="color: rgb(204,0,0);">Extra Homework 7.A</SPAN></H3>
+                <UL>
+                    <P><SPAN STYLE="font-size: medium; color: rgb(204,0,0);">Prove the following:</SPAN></P>
+                </UL>
+                <H3>
+                    <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                        <TR>
+                            <TD ALIGN="center"><IMG ID="Picture5" HEIGHT="100" WIDTH="304" SRC="../../../../EX7_I_0502.gif" BORDER="0" ALT="EX7_I_0502" TITLE="EX7_I_0502"></TD>
+                        </TR>
+                    </TABLE>
+                </H3>
+                <H1>Example 7.4</H1>
+                <TABLE WIDTH="12" BORDER="0" CELLSPACING="0" CELLPADDING="0" ALIGN="RIGHT">
+                    <TR>
+                        <TD><A HREF="EX7_04_SOL.pdf"><IMG ID="PlugIn3" SRC="../../pdf_icon.jpg" BORDER="0" HEIGHT="12" WIDTH="12"></A></TD>
+                    </TR>
+                </TABLE>
+                Find the Fourier series expansion for the function given by
+                <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0">
+                    <TR>
+                        <TD ALIGN="center"><IMG ID="Picture4" HEIGHT="57" WIDTH="214" SRC="../../../../EX7_I_0402.gif" BORDER="0" ALT="EX7_I_0402" TITLE="EX7_I_0402"></TD>
+                    </TR>
+                </TABLE>
+                <P>which is repeated indefinitely with a period of 2<SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#960;</SPAN>.</P>
+                <UL>
+                    <UL>
+                        <UL>
+                            <UL>
+                                <UL>
+                                    <UL>
+                                        <UL>
+                                            <UL>
+                                                <UL>
+                                                    <UL>
+                                                        <P><SPAN STYLE="font-size: auto;"><A HREF="Graphs/graphs.html">Graphs</A></SPAN></P>
+                                                    </UL>
+                                                </UL>
+                                            </UL>
+                                        </UL>
+                                    </UL>
+                                </UL>
+                            </UL>
+                        </UL>
+                    </UL>
+                    <H2>Dirichlet Conditions and Discontinuities</H2>
+                    <P>If a function has a periodicity of 2<SPAN STYLE="font-family: 'Times New Roman', Times, Serif; font-size: medium;">&#960;</SPAN>, has a finite number of maxima, minima, and discontinuities within a single period, and if it is bounded within that period (that is, it doesn&#8217;t become infinite), then the Fourier series will converge to the given function for all values of <I>x</I> where the function is continuous, and will converge to the <I>average value </I>of the function at any value of <I>x</I> where the function has a discontinuity.</P>
+                </UL>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P>&nbsp;</P>
+                <P STYLE="margin-bottom: 0px;">&nbsp;</P>
+            </TD>
+        </TR>
+    </TABLE>
+</BODY>
+</HTML>
+ 
